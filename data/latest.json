@@ -1,85 +1,85 @@
 {
-  "generated_at": "2026-11-28T19:46:05.237445+00:00",
+  "generated_at": "2026-11-29T06:40:04.692078+00:00",
   "platforms": [
     {
-      "collected_at": "2026-11-28T19:46:05.424639+00:00",
+      "collected_at": "2026-11-29T06:40:04.988463+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "بي اس جي ضد لوريان",
+          "term": "وقود",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "wetter",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "قانون التأمين",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الطقس اليوم",
           "traffic": "2000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "نيس ضد تروا",
-          "traffic": "500+"
+          "term": "أفريقيا",
+          "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "الريال ضد ألافيس",
-          "traffic": "10000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "real madrid vs alavés",
-          "traffic": "5000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "inter vs genoa",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "الإنتر ضد جنوى",
-          "traffic": "500+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "رانيا فريد شوقي",
+          "term": "تصادم",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "al-ahli vs al-taawoun",
-          "traffic": "500+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "england vs new zealand",
+          "term": "درجة الحرارة الان",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "اقتصاد مصر",
-          "traffic": "1000+"
+          "term": "عاصفة رعدية",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الفجر اليوم",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الأتوبيس الترددي السريع",
+          "traffic": "2000+"
         }
       ]
     },
     {
-      "collected_at": "2026-11-28T19:46:05.558667+00:00",
+      "collected_at": "2026-11-29T06:40:05.111849+00:00",
       "platform": "youtube",
       "items": [
         {
           "source": "youtube_trending_eg",
-          "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
-          "channel": "T-Series",
+          "title": "انتا جاي في إيه يا شيخنا دا احنا دوخنا واتنفخنا | الاغنية كاملة (Official audio)",
+          "channel": "السلطان",
           "category_id": "10",
-          "views": "32451964",
-          "likes": "221779",
-          "comments": "13615",
-          "published_at": "2026-11-27T14:27:26Z",
-          "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+          "views": "23897",
+          "likes": "191",
+          "comments": "3",
+          "published_at": "2026-11-28T05:13:14Z",
+          "url": "https://www.youtube.com/watch?v=tPVaPtgyzQk"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Hollow Knight: Silksong - Sea of Sorrow - Launch Trailer",
           "channel": "Team Cherry",
           "category_id": "20",
-          "views": "2510636",
-          "likes": "165565",
-          "comments": "8559",
+          "views": "2899740",
+          "likes": "176967",
+          "comments": "8981",
           "published_at": "2026-11-27T15:13:54Z",
           "url": "https://www.youtube.com/watch?v=7hj4g173FhM"
         },
@@ -88,53 +88,86 @@
           "title": "عندي 90 دقيقة بس عشان أطور حساب جديد",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "248168",
-          "likes": "16736",
-          "comments": "628",
+          "views": "432451",
+          "likes": "21426",
+          "comments": "744",
           "published_at": "2026-11-28T14:16:00Z",
           "url": "https://www.youtube.com/watch?v=yfkzVU4B1cM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "انتا جاي في إيه يا شيخنا دا احنا دوخنا واتنفخنا (أنا مش عامل فيها مولانا 2) | الاغنية كاملة",
-          "channel": "السلطان",
+          "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
+          "channel": "T-Series",
           "category_id": "10",
-          "views": "13292",
-          "likes": "114",
-          "comments": "1",
-          "published_at": "2026-11-28T05:13:14Z",
-          "url": "https://www.youtube.com/watch?v=tPVaPtgyzQk"
+          "views": "33603562",
+          "likes": "232615",
+          "comments": "14068",
+          "published_at": "2026-11-27T14:27:26Z",
+          "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
-          "channel": "MovieTrailers Entertainment",
-          "category_id": "24",
-          "views": "2937366",
-          "likes": "28998",
-          "comments": "622",
-          "published_at": "2026-11-27T14:30:29Z",
-          "url": "https://www.youtube.com/watch?v=FYHvlRJXG2A"
+          "title": "Fortnite Out of Time | End Event Teaser Trailer",
+          "channel": "Fortnite",
+          "category_id": "20",
+          "views": "525808",
+          "likes": "18074",
+          "comments": "1403",
+          "published_at": "2026-11-28T20:00:19Z",
+          "url": "https://www.youtube.com/watch?v=jQmafpcpJ48"
         },
         {
           "source": "youtube_trending_eg",
           "title": "تحدي إنقاذ مانشستر يونايتد بمليار دولار !! 💰🏆",
           "channel": "B3shr - بشر",
           "category_id": "20",
-          "views": "59195",
-          "likes": "4954",
-          "comments": "159",
+          "views": "130809",
+          "likes": "7581",
+          "comments": "196",
           "published_at": "2026-11-28T14:00:55Z",
           "url": "https://www.youtube.com/watch?v=uDMaMPvUHEs"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Almas - Sa3at (Saa’at) | Official Music Video 2026 | الماس - ساعات",
+          "channel": "ALMAS",
+          "category_id": "10",
+          "views": "7329",
+          "likes": "684",
+          "comments": "286",
+          "published_at": "2026-11-28T19:00:07Z",
+          "url": "https://www.youtube.com/watch?v=XHGScjJz8Zw"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
+          "channel": "MovieTrailers Entertainment",
+          "category_id": "24",
+          "views": "3204648",
+          "likes": "31150",
+          "comments": "653",
+          "published_at": "2026-11-27T14:30:29Z",
+          "url": "https://www.youtube.com/watch?v=FYHvlRJXG2A"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "حظر جتا ٦  في مصر . وكوميديا الإعلام ",
+          "channel": "Karim Ibrahim",
+          "category_id": "22",
+          "views": "136624",
+          "likes": "5767",
+          "comments": "728",
+          "published_at": "2026-11-28T16:34:04Z",
+          "url": "https://www.youtube.com/watch?v=m7SgBHqpt_s"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Radwan Mahmoud  | Official Music Video | ❤️ رضوان محمود - حسنة الدنيا | بنت عشرية جنتي هي",
           "channel": "المنشد رضوان محمود || Radwan Mahmoud",
           "category_id": "10",
-          "views": "3488",
-          "likes": "298",
-          "comments": "103",
+          "views": "10308",
+          "likes": "441",
+          "comments": "230",
           "published_at": "2026-11-28T16:00:07Z",
           "url": "https://www.youtube.com/watch?v=jlGKtyBpm24"
         },
@@ -143,9 +176,9 @@
           "title": "Avengers Doomsday | Magneto vs Doom | Get Your Tickets at TGV Now",
           "channel": "TGV Cinemas",
           "category_id": "22",
-          "views": "3095602",
-          "likes": "29087",
-          "comments": "1292",
+          "views": "3152723",
+          "likes": "29340",
+          "comments": "1301",
           "published_at": "2026-11-26T04:00:26Z",
           "url": "https://www.youtube.com/watch?v=DzgorMtx38c"
         },
@@ -154,9 +187,9 @@
           "title": "البحث عن ملوك الدفاع الايطالي🤯عودة ملوك الرجولة الدفاعيه🔥 |efootbal 2027",
           "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "56145",
-          "likes": "6963",
-          "comments": "340",
+          "views": "129444",
+          "likes": "10149",
+          "comments": "422",
           "published_at": "2026-11-28T14:53:43Z",
           "url": "https://www.youtube.com/watch?v=huFHrp-f8aQ"
         },
@@ -165,8 +198,8 @@
           "title": "اسد هيموتو علي وقعتي ( كارف مانا واجهة وانت بعينك شايف ) مصطفي الجن و هادي الصغير - توزيع دولسي",
           "channel": "مصطفي الجن و هادي الصغير - تيم الابداع",
           "category_id": "10",
-          "views": "36903",
-          "likes": "455",
+          "views": "43068",
+          "likes": "476",
           "comments": "12",
           "published_at": "2026-11-26T18:41:30Z",
           "url": "https://www.youtube.com/watch?v=nlUJ4g_Keo0"
@@ -176,175 +209,142 @@
           "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "channel": "Marvel Entertainment",
           "category_id": "24",
-          "views": "71397999",
-          "likes": "1719304",
-          "comments": "98188",
+          "views": "73476152",
+          "likes": "1726469",
+          "comments": "98546",
           "published_at": "2026-11-23T14:00:01Z",
           "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "الزمالك ضد الافريقي Zamalek vs Club Africain | محاكاة لعبة فيديو eFootball™",
-          "channel": "ZD Games ",
-          "category_id": "20",
-          "views": "93020",
-          "likes": "243",
-          "comments": "0",
-          "published_at": "2026-11-28T19:09:15Z",
-          "url": "https://www.youtube.com/watch?v=8pbmC_PhhU4"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Ensani",
-          "channel": "Nabil - Topic",
-          "category_id": "10",
-          "views": "87697",
-          "likes": "1067",
-          "comments": "21",
-          "published_at": "2026-11-25T14:05:10Z",
-          "url": "https://www.youtube.com/watch?v=0YYY1TEGaxM"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
-          "channel": "ONE Media +",
-          "category_id": "24",
-          "views": "1784766",
-          "likes": "10342",
-          "comments": "910",
-          "published_at": "2026-11-26T10:27:50Z",
-          "url": "https://www.youtube.com/watch?v=dnGJmIrdbls"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "حظر جتا ٦  في مصر . وكوميديا الإعلام ",
-          "channel": "Karim Ibrahim",
-          "category_id": "22",
-          "views": "26912",
-          "likes": "2843",
-          "comments": "391",
-          "published_at": "2026-11-28T16:34:04Z",
-          "url": "https://www.youtube.com/watch?v=m7SgBHqpt_s"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "حبيبي هكلمك اما افضالك - مصطفي الجن و كريم كرستيانو و هادي الصغير - توزيع امجد الجوكر",
-          "channel": "Mostafa Elgen - مصطفى الجن",
-          "category_id": "10",
-          "views": "15283",
-          "likes": "618",
-          "comments": "21",
-          "published_at": "2026-11-27T16:00:08Z",
-          "url": "https://www.youtube.com/watch?v=o1-3yCPIHWc"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Mecha Base Trailer | Tower Defense Simulator",
-          "channel": "Paradoxum Games",
-          "category_id": "1",
-          "views": "192735",
-          "likes": "6813",
-          "comments": "1057",
-          "published_at": "2026-11-27T16:00:06Z",
-          "url": "https://www.youtube.com/watch?v=rkhpk8m3Yh4"
         },
         {
           "source": "youtube_trending_eg",
           "title": "القط دا طبيعي جدا و مش ملبوس خالص | The Cat in Yellow",
           "channel": "Moham OverKill",
           "category_id": "20",
-          "views": "37521",
-          "likes": "3948",
-          "comments": "674",
+          "views": "77402",
+          "likes": "5555",
+          "comments": "865",
           "published_at": "2026-11-28T15:00:07Z",
           "url": "https://www.youtube.com/watch?v=T6-rlpwxuhA"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "باندورا",
-          "channel": "Yulyo - Topic",
+          "title": "Ramy Sabry - Elhob Eibna [Muscat Medly 2026] | رامي صبري - الحب عيبنا",
+          "channel": "Ramy Sabry",
           "category_id": "10",
-          "views": "39912",
-          "likes": "1051",
-          "comments": "5",
-          "published_at": "2026-11-04T16:02:22Z",
-          "url": "https://www.youtube.com/watch?v=tOb4OAUMhko"
+          "views": "62081",
+          "likes": "361",
+          "comments": "14",
+          "published_at": "2026-11-22T15:34:12Z",
+          "url": "https://www.youtube.com/watch?v=eSXYxXc7Xu8"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "DLS27 | OFFICIAL TEASER TRAILER",
-          "channel": "firsttouchgames",
-          "category_id": "20",
-          "views": "710346",
-          "likes": "18623",
-          "comments": "1812",
-          "published_at": "2026-11-24T17:00:08Z",
-          "url": "https://www.youtube.com/watch?v=IBpHNWBSJXU"
+          "title": "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
+          "channel": "ONE Media +",
+          "category_id": "24",
+          "views": "1841022",
+          "likes": "10538",
+          "comments": "924",
+          "published_at": "2026-11-26T10:27:50Z",
+          "url": "https://www.youtube.com/watch?v=dnGJmIrdbls"
         },
         {
           "source": "youtube_trending_eg",
           "title": "لاعب شوتايم مجاني والـ 5000 كوينز بتطلع بسهولة 🔥🤯 اخر اخبار بيس موبايل 😱|efootball 2026",
           "channel": "من بره التمنتاشر",
           "category_id": "26",
-          "views": "83673",
-          "likes": "5931",
-          "comments": "418",
+          "views": "112897",
+          "likes": "6763",
+          "comments": "466",
           "published_at": "2026-11-28T12:14:43Z",
           "url": "https://www.youtube.com/watch?v=PJTzhn_cNAM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "محمد ابو شعر & محمد البصيلي - ودعت الكل يلا مع السلامة (حصريا) 2027",
-          "channel": " محمد ابو شعر ",
+          "title": "Ensani",
+          "channel": "Nabil - Topic",
           "category_id": "10",
-          "views": "16012",
-          "likes": "469",
-          "comments": "29",
-          "published_at": "2026-11-27T16:00:08Z",
-          "url": "https://www.youtube.com/watch?v=VrPZKPcGpW4"
+          "views": "95637",
+          "likes": "1126",
+          "comments": "21",
+          "published_at": "2026-11-25T14:05:10Z",
+          "url": "https://www.youtube.com/watch?v=0YYY1TEGaxM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "حياة البطاطساية في روبلوكس! 🥔😂",
-          "channel": "Mkamel GG",
-          "category_id": "20",
-          "views": "84421",
-          "likes": "2902",
-          "comments": "78",
-          "published_at": "2026-11-27T14:00:34Z",
-          "url": "https://www.youtube.com/watch?v=B1pFWzcWLIA"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "كلها عامله اسبيدر",
-          "channel": "Release - Topic",
-          "category_id": "10",
-          "views": "15809",
-          "likes": "180",
-          "comments": "0",
-          "published_at": "2026-11-12T15:35:31Z",
-          "url": "https://www.youtube.com/watch?v=pbdYP_kllGE"
+          "title": "Mecha Base Trailer | Tower Defense Simulator",
+          "channel": "Paradoxum Games",
+          "category_id": "1",
+          "views": "197060",
+          "likes": "6883",
+          "comments": "1067",
+          "published_at": "2026-11-27T16:00:06Z",
+          "url": "https://www.youtube.com/watch?v=rkhpk8m3Yh4"
         },
         {
           "source": "youtube_trending_eg",
           "title": "اصلانو امبراطور الحلاقة 😂 Barber Empire roblox",
           "channel": "Ahmed Aslan",
           "category_id": "20",
-          "views": "14132",
-          "likes": "483",
-          "comments": "6",
+          "views": "20522",
+          "likes": "623",
+          "comments": "14",
           "published_at": "2026-11-28T10:00:08Z",
           "url": "https://www.youtube.com/watch?v=ppzbMuhDfXU"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "حبيبي هكلمك اما افضالك - مصطفي الجن و كريم كرستيانو و هادي الصغير - توزيع امجد الجوكر",
+          "channel": "Mostafa Elgen - مصطفى الجن",
+          "category_id": "10",
+          "views": "19300",
+          "likes": "687",
+          "comments": "21",
+          "published_at": "2026-11-27T16:00:08Z",
+          "url": "https://www.youtube.com/watch?v=o1-3yCPIHWc"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "DLS27 | OFFICIAL TEASER TRAILER",
+          "channel": "firsttouchgames",
+          "category_id": "20",
+          "views": "738281",
+          "likes": "19008",
+          "comments": "1832",
+          "published_at": "2026-11-24T17:00:08Z",
+          "url": "https://www.youtube.com/watch?v=IBpHNWBSJXU"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "50,000 Player Minecraft War: Nether VS Overworld",
+          "channel": "Parrot",
+          "category_id": "20",
+          "views": "3709504",
+          "likes": "164291",
+          "comments": "60043",
+          "published_at": "2026-11-28T16:30:24Z",
+          "url": "https://www.youtube.com/watch?v=-YEo4K3UcRk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "باندورا",
+          "channel": "Yulyo - Topic",
+          "category_id": "10",
+          "views": "42350",
+          "likes": "1104",
+          "comments": "6",
+          "published_at": "2026-11-04T16:02:22Z",
+          "url": "https://www.youtube.com/watch?v=tOb4OAUMhko"
         }
       ]
     },
     {
-      "collected_at": "2026-11-28T19:46:05.559310+00:00",
+      "collected_at": "2026-11-29T06:40:05.112662+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-11-28T19:46:05.962276+00:00",
+      "collected_at": "2026-11-29T06:40:05.381009+00:00",
       "platform": "tiktok",
       "items": []
     }
