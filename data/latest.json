@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-06T06:47:21.102212+00:00",
+  "generated_at": "2026-12-06T20:09:36.514466+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-06T06:47:21.446408+00:00",
+      "collected_at": "2026-12-06T20:09:36.788845+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "مصرف",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "أحمد فتوح",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "2027",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "إسكان",
+          "term": "عالم افتراضي مسلسل",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "حسام البدري",
-          "traffic": "500+"
+          "term": "milan vs parma",
+          "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "pogoda",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "كأس الكونفيدرالية الإفريقية",
+          "term": "برج الفيصلية",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "من هو نضال حسن",
+          "term": "أتلتيكو مدريد ضد ريال بتيس",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "atlético vs betis",
+          "traffic": "1000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "ميلان ضد بارما",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "meteo",
+          "term": "getafe vs valencia",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "الطقس",
-          "traffic": "100000+"
+          "term": "أولمبيك مارسيليا ضد نيس",
+          "traffic": "1000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "omar marmoush",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "turkish league",
+          "traffic": "500+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-06T06:47:21.585393+00:00",
+      "collected_at": "2026-12-06T20:09:36.898745+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "استراحة محارب ورجعت ( كلها عادي بتقوم و بتقع ) عصام صاصا الكروان - توزيع امجد الجوكر Official Video",
           "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "243248",
-          "likes": "8688",
-          "comments": "856",
+          "views": "294264",
+          "likes": "9443",
+          "comments": "888",
           "published_at": "2026-12-04T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=SaYOYLm4_rg"
         },
@@ -77,64 +77,64 @@
           "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
           "channel": "IGN",
           "category_id": "24",
-          "views": "7178711",
-          "likes": "105525",
-          "comments": "2687",
+          "views": "8301337",
+          "likes": "116565",
+          "comments": "2875",
           "published_at": "2026-12-04T23:59:06Z",
           "url": "https://www.youtube.com/watch?v=jvnKh_znwuE"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "أكثر لعبة ندمت اني لعبتها 🤯 | Bad Parenting 2",
-          "channel": "Esraa Gaming ",
-          "category_id": "22",
-          "views": "739286",
-          "likes": "16541",
-          "comments": "2723",
-          "published_at": "2026-12-04T15:51:40Z",
-          "url": "https://www.youtube.com/watch?v=iAmeVojCkQw"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "مسلم - كرهوك [ الفيديو كليب الرسمي ] 2026 MUSLIM - KARHOK [ Official Music Video ]",
-          "channel": "مسلم - Muslim",
-          "category_id": "10",
-          "views": "157338",
-          "likes": "6114",
-          "comments": "611",
-          "published_at": "2026-12-04T17:00:07Z",
-          "url": "https://www.youtube.com/watch?v=Y-WD-ERudts"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Marvel’s Iron Man | Official Reveal Trailer",
-          "channel": "Marvel Entertainment",
-          "category_id": "24",
-          "views": "19404617",
-          "likes": "479252",
-          "comments": "35989",
-          "published_at": "2026-12-03T16:00:13Z",
-          "url": "https://www.youtube.com/watch?v=qb2ngsLuFd8"
         },
         {
           "source": "youtube_trending_eg",
           "title": "خليت كل مراكز التشكيلة ماكس أخيراً",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "320947",
-          "likes": "20614",
-          "comments": "1008",
+          "views": "568654",
+          "likes": "29027",
+          "comments": "1225",
           "published_at": "2026-12-05T17:23:03Z",
           "url": "https://www.youtube.com/watch?v=7P882eqnNLI"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "بتشتم طب عادي ما تشتم ( كشحتك يا بتاع مصلحتك - قول اكتر هنجح اكتر ) حمو المرشدي 2027- توزيع حمو تيفا",
+          "channel": "Hamo ELMorshdy - حمو المرشدي",
+          "category_id": "10",
+          "views": "21603",
+          "likes": "764",
+          "comments": "104",
+          "published_at": "2026-12-06T11:30:11Z",
+          "url": "https://www.youtube.com/watch?v=mmSArh9YOa0"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Marvel’s Iron Man | Official Reveal Trailer",
+          "channel": "Marvel Entertainment",
+          "category_id": "24",
+          "views": "19847866",
+          "likes": "483345",
+          "comments": "36281",
+          "published_at": "2026-12-03T16:00:13Z",
+          "url": "https://www.youtube.com/watch?v=qb2ngsLuFd8"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "أكثر لعبة ندمت اني لعبتها 🤯 | Bad Parenting 2",
+          "channel": "Esraa Gaming ",
+          "category_id": "22",
+          "views": "904818",
+          "likes": "18766",
+          "comments": "3091",
+          "published_at": "2026-12-04T15:51:40Z",
+          "url": "https://www.youtube.com/watch?v=iAmeVojCkQw"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Ramoon & Wegz - AL9ERCH (Official Music Visualizer)",
           "channel": "Ramoon",
           "category_id": "10",
-          "views": "181007",
-          "likes": "7062",
-          "comments": "1096",
+          "views": "213105",
+          "likes": "7657",
+          "comments": "1162",
           "published_at": "2026-12-04T14:42:34Z",
           "url": "https://www.youtube.com/watch?v=oMyd8uFvNM0"
         },
@@ -143,20 +143,119 @@
           "title": "Official Teaser: Sultan الإعلان التشويقي لفيلم: أحلام سلطان المنسي",
           "channel": "Red Star Films",
           "category_id": "1",
-          "views": "18387",
-          "likes": "190",
-          "comments": "7",
+          "views": "23995",
+          "likes": "239",
+          "comments": "9",
           "published_at": "2026-12-02T09:51:53Z",
           "url": "https://www.youtube.com/watch?v=MmgLhd0ueks"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "سيارة رجل المنشار الفقير ضد سيارة رجل المنشار الغنى 😱 فى GTA 5",
+          "channel": "Ahmed Aslan",
+          "category_id": "20",
+          "views": "33568",
+          "likes": "415",
+          "comments": "7",
+          "published_at": "2026-12-06T11:00:35Z",
+          "url": "https://www.youtube.com/watch?v=JlW76gdQ_Mo"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "اسلام كابونجا - انا مش عايز كلام كتير بليز [ 2026 ] Eslam Kabonga - Official Music Audio",
+          "channel": "اسلام كابونجا - الدبابه",
+          "category_id": "10",
+          "views": "10314",
+          "likes": "510",
+          "comments": "59",
+          "published_at": "2026-12-06T15:21:04Z",
+          "url": "https://www.youtube.com/watch?v=AFsKmo1FhZk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Vought Rising – Official Trailer | Prime Video",
+          "channel": "Prime Video",
+          "category_id": "24",
+          "views": "5670996",
+          "likes": "62920",
+          "comments": "3281",
+          "published_at": "2026-12-05T22:34:58Z",
+          "url": "https://www.youtube.com/watch?v=TAGL8r0Ywic"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "هل يفعلها غوكيش ؟؟  | Salesforce FIDE World Championship 2026",
+          "channel": "Chesscom Arabic",
+          "category_id": "20",
+          "views": "174431",
+          "likes": "5103",
+          "comments": "6",
+          "published_at": "2026-12-06T18:39:42Z",
+          "url": "https://www.youtube.com/watch?v=9-164sf006w"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Lege-Cy - AMARA LIVE from YT MUSIC NIGHTS | ليجي-سي - اماره لايف (Live Version)",
+          "channel": "Lege-Cy",
+          "category_id": "10",
+          "views": "12515",
+          "likes": "1481",
+          "comments": "147",
+          "published_at": "2026-12-06T17:00:11Z",
+          "url": "https://www.youtube.com/watch?v=Eu_IqAhFQYk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Official Teaser Trailer (2027)",
+          "channel": "KinoCheck.com",
+          "category_id": "24",
+          "views": "1537934",
+          "likes": "18674",
+          "comments": "1085",
+          "published_at": "2026-12-04T21:12:22Z",
+          "url": "https://www.youtube.com/watch?v=ltSTSLI6PaU"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "اصلانو هياخد اقوي سيارة صغيرة فى روبلوكس 😱 ويهرب من الشرطة !!",
+          "channel": "Aslano",
+          "category_id": "20",
+          "views": "24430",
+          "likes": "446",
+          "comments": "7",
+          "published_at": "2026-12-06T10:45:32Z",
+          "url": "https://www.youtube.com/watch?v=-MtLuDKgpVA"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Arsenik - Rommel [ Official audio ] | أرسينِك - روميل",
+          "channel": "Arsenik - أرسينِك",
+          "category_id": "10",
+          "views": "106780",
+          "likes": "5861",
+          "comments": "634",
+          "published_at": "2026-12-04T22:25:05Z",
+          "url": "https://www.youtube.com/watch?v=LfNdIoefy3k"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "AVENGERS: DOOMSDAY TV SPOT – THE  DOOM WORLD WILL BOW!",
+          "channel": "Be Lovenish",
+          "category_id": "24",
+          "views": "1722365",
+          "likes": "13353",
+          "comments": "459",
+          "published_at": "2026-12-02T16:30:26Z",
+          "url": "https://www.youtube.com/watch?v=utcUFKlCbPA"
         },
         {
           "source": "youtube_trending_eg",
           "title": "GTA 6 Without Breaking Any Laws!",
           "channel": "MrBeast Gaming",
           "category_id": "20",
-          "views": "13080794",
-          "likes": "197678",
-          "comments": "8573",
+          "views": "28543283",
+          "likes": "338619",
+          "comments": "12809",
           "published_at": "2026-12-05T17:00:06Z",
           "url": "https://www.youtube.com/watch?v=YJ6MBae2ODE"
         },
@@ -165,186 +264,87 @@
           "title": "محمد رمضان و حودة - آه من عيونه ( عيني عينك ) / Mohamed Ramadan & Houda - Ah Men 3eyono",
           "channel": "Mohamed Ramadan I محمد رمضان",
           "category_id": "10",
-          "views": "736166",
-          "likes": "14097",
-          "comments": "1134",
+          "views": "813154",
+          "likes": "14845",
+          "comments": "1163",
           "published_at": "2026-12-03T15:00:09Z",
           "url": "https://www.youtube.com/watch?v=8a1YyJ3BkjU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Vought Rising – Official Trailer | Prime Video",
-          "channel": "Prime Video",
-          "category_id": "24",
-          "views": "2853947",
-          "likes": "41260",
-          "comments": "2420",
-          "published_at": "2026-12-05T22:34:58Z",
-          "url": "https://www.youtube.com/watch?v=TAGL8r0Ywic"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "اشتريت بكج برشلونه الجديد🤯عودة اسطورة الضغط الالماني فليك🔥 |efootbal 2027",
-          "channel": "TONY GAMING",
-          "category_id": "20",
-          "views": "118682",
-          "likes": "8573",
-          "comments": "283",
-          "published_at": "2026-12-05T17:19:09Z",
-          "url": "https://www.youtube.com/watch?v=EFr2Yo-Fss8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Arsenik - Rommel [ Official audio ] | أرسينِك - روميل",
-          "channel": "Arsenik - أرسينِك",
-          "category_id": "10",
-          "views": "91429",
-          "likes": "5428",
-          "comments": "609",
-          "published_at": "2026-12-04T22:25:05Z",
-          "url": "https://www.youtube.com/watch?v=LfNdIoefy3k"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Official Teaser Trailer (2027)",
-          "channel": "KinoCheck.com",
-          "category_id": "24",
-          "views": "1362624",
-          "likes": "16987",
-          "comments": "1039",
-          "published_at": "2026-12-04T21:12:22Z",
-          "url": "https://www.youtube.com/watch?v=ltSTSLI6PaU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "تسريبات بكج الاساطير المجانية 🔥🤯 عقد اختيار قادم ومشكلة مهمات دعوة صديق !!😱|efootball 2026",
-          "channel": "من بره التمنتاشر",
-          "category_id": "26",
-          "views": "114414",
-          "likes": "6657",
-          "comments": "277",
-          "published_at": "2026-12-05T15:25:51Z",
-          "url": "https://www.youtube.com/watch?v=8X7H0HHGbgY"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "سامع علي الاسامي ( بصو ف الطبق بتاعي ليه - ناس اشتريتها هما باعوني ) حمو المرشدي - حصرياً 2027",
-          "channel": "Hamo ELMorshdy - حمو المرشدي",
-          "category_id": "10",
-          "views": "85762",
-          "likes": "1641",
-          "comments": "210",
-          "published_at": "2026-12-04T16:00:08Z",
-          "url": "https://www.youtube.com/watch?v=LprC4XjqZr8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "AVENGERS: DOOMSDAY TV SPOT – THE  DOOM WORLD WILL BOW!",
-          "channel": "Be Lovenish",
-          "category_id": "24",
-          "views": "1545950",
-          "likes": "12293",
-          "comments": "430",
-          "published_at": "2026-12-02T16:30:26Z",
-          "url": "https://www.youtube.com/watch?v=utcUFKlCbPA"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "I Explored Beyond the Minecraft Nether",
-          "channel": "Wemmbu",
-          "category_id": "20",
-          "views": "5152706",
-          "likes": "301634",
-          "comments": "55318",
-          "published_at": "2026-12-05T14:20:28Z",
-          "url": "https://www.youtube.com/watch?v=rRcSULCJcAI"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "انا واخد سيطي باحترام ( سبتلكو الدايره اشبعو ) احمد موزه ومصطفي الجن وهادي الصغير - توزيع يوسف اوشا",
-          "channel": "احمد موزه - Ahmed Moza",
-          "category_id": "10",
-          "views": "101418",
-          "likes": "1941",
-          "comments": "67",
-          "published_at": "2026-12-03T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=nqvuwt53jbE"
         },
         {
           "source": "youtube_trending_eg",
           "title": "No Card Feelings - Official Release Trailer",
           "channel": "Euphoric Brothers",
           "category_id": "20",
-          "views": "194046",
-          "likes": "7713",
-          "comments": "864",
+          "views": "204501",
+          "likes": "7888",
+          "comments": "886",
           "published_at": "2026-12-04T15:00:37Z",
           "url": "https://www.youtube.com/watch?v=UdYbyXw5_pQ"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "واخيرا بن تن في فري فاير !! 🔥",
-          "channel": "BEPO FF",
+          "title": "عبده ماندو قرر يطفي النور عن الشمس بواسطه مسدس مياه😱 | Put Out The Sun",
+          "channel": "Abdo Mando - عبده ماندو",
           "category_id": "20",
-          "views": "168465",
-          "likes": "10729",
-          "comments": "339",
-          "published_at": "2026-12-05T14:59:17Z",
-          "url": "https://www.youtube.com/watch?v=ZGOn4ZMf2uc"
+          "views": "21422",
+          "likes": "1614",
+          "comments": "125",
+          "published_at": "2026-12-06T15:45:11Z",
+          "url": "https://www.youtube.com/watch?v=0ABxV2PbJg8"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "اغنية 100راجل ( بنام مرتاح مدام مستور ) محمد سلطان 2026 - Mohamed Soltan - 100 Ragel",
-          "channel": "Muhamed Sultan - محمد سلطان",
+          "title": "Ehab Tawfik - Gai Teqoli Samah | Official Music Video - 2026 | ايهاب توفيق - جاي تقولي سماح",
+          "channel": "Ehab Tawfik",
           "category_id": "10",
-          "views": "34656",
-          "likes": "763",
-          "comments": "50",
-          "published_at": "2026-12-04T16:00:07Z",
-          "url": "https://www.youtube.com/watch?v=FdqaPmto7J0"
+          "views": "10743",
+          "likes": "755",
+          "comments": "176",
+          "published_at": "2026-12-06T15:00:22Z",
+          "url": "https://www.youtube.com/watch?v=e_RQHcNZp0Y"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Panic Carefully | Official Teaser Trailer",
           "channel": "Warner Bros.",
           "category_id": "1",
-          "views": "2778186",
-          "likes": "37210",
-          "comments": "3536",
+          "views": "3081066",
+          "likes": "40783",
+          "comments": "3895",
           "published_at": "2026-12-04T15:00:16Z",
           "url": "https://www.youtube.com/watch?v=sjLK-uc_axg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "اصلانو اصبح بابا نويل وهيوزع الهدايا لكل الناس !!",
-          "channel": "Ahmed Aslan",
+          "title": "اصلانو المغامر فتح سجن جديد !!",
+          "channel": "اصلانو المغامر - Aslano",
           "category_id": "20",
-          "views": "36280",
-          "likes": "776",
-          "comments": "9",
-          "published_at": "2026-12-05T10:30:20Z",
-          "url": "https://www.youtube.com/watch?v=AzlXNI9J0jA"
+          "views": "21144",
+          "likes": "434",
+          "comments": "6",
+          "published_at": "2026-12-06T12:00:00Z",
+          "url": "https://www.youtube.com/watch?v=rWrLnC11qYw"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "BEGAD - EL-WAQT DA | بيجاد - الوقت ده (OFFICIAL AUDIO)",
-          "channel": "BEGAD",
+          "title": "كليب ياهلا ياهلا بلاش انا يلا ( بابا جيلو واحد بس ) احمد فيلو - توزيع مصطفي السيسي - الكليب الرسمي",
+          "channel": "Felo - فيلو",
           "category_id": "10",
-          "views": "27204",
-          "likes": "2530",
-          "comments": "275",
-          "published_at": "2026-12-04T18:00:10Z",
-          "url": "https://www.youtube.com/watch?v=bpKONk2JX1Y"
+          "views": "6275",
+          "likes": "635",
+          "comments": "125",
+          "published_at": "2026-12-06T16:00:10Z",
+          "url": "https://www.youtube.com/watch?v=7TEBWal6k9I"
         }
       ]
     },
     {
-      "collected_at": "2026-12-06T06:47:21.586134+00:00",
+      "collected_at": "2026-12-06T20:09:36.899470+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-06T06:47:22.060532+00:00",
+      "collected_at": "2026-12-06T20:09:37.179516+00:00",
       "platform": "tiktok",
       "items": []
     }
