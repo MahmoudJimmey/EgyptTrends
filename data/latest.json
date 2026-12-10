@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-09T20:19:49.000560+00:00",
+  "generated_at": "2026-12-10T13:54:18.238009+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-09T20:19:49.453545+00:00",
+      "collected_at": "2026-12-10T13:54:18.846464+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "سعر الذهب اليوم",
-          "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "real madrid",
-          "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "tod",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "arsenal",
+          "term": "البنك الفيدرالي الأمريكي سعر الفائدة",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "نفط",
-          "traffic": "200+"
+          "term": "موعد صلاه المغرب",
+          "traffic": "10000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "الدولار",
-          "traffic": "200+"
+          "term": "موعد صلاة المغرب",
+          "traffic": "5000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "dortmund vs inter",
-          "traffic": "200+"
+          "term": "موعد صلاه العصر",
+          "traffic": "2000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مصطفى محمد",
-          "traffic": "200+"
+          "term": "أبها ضد الرياض",
+          "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "دورتموند ضد الإنتر",
+          "term": "جنسن هوانغ",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "شيرين رضا",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "كهرباء",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "تهريب",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "gold price",
-          "traffic": "200+"
+          "term": "الوليد بن طلال بن عبد العزيز آل سعود",
+          "traffic": "100+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-09T20:19:49.557364+00:00",
+      "collected_at": "2026-12-10T13:54:18.968830+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "الجدعنه ودتني جوه حديد حطتني ( اسد يلا مالك في ايه ) مصطفي الجن و هادي الصغير - توزيع دولسي برودكشن",
           "channel": "مصطفي الجن و هادي الصغير - تيم الابداع",
           "category_id": "10",
-          "views": "55229",
-          "likes": "1159",
-          "comments": "30",
+          "views": "83822",
+          "likes": "1421",
+          "comments": "36",
           "published_at": "2026-12-08T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=kNAVsJg6msQ"
         },
@@ -77,20 +77,53 @@
           "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
           "channel": "Paramount Pictures",
           "category_id": "1",
-          "views": "6346570",
-          "likes": "332609",
-          "comments": "41934",
+          "views": "11341738",
+          "likes": "429239",
+          "comments": "50866",
           "published_at": "2026-12-09T14:00:04Z",
           "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "عملت تحدي بناء منزل بجوار منزل الجار النفسيه وسرقت منو العفش بتاعو وفجرتو😱 | hello neighbor",
+          "channel": "Abdo Mando - عبده ماندو",
+          "category_id": "20",
+          "views": "73319",
+          "likes": "2239",
+          "comments": "137",
+          "published_at": "2026-12-09T14:01:32Z",
+          "url": "https://www.youtube.com/watch?v=RXEbcA042VQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "ZIAD ZAZA - HARAMY | زياد ظاظا - حرامي  (Official Music Video)",
+          "channel": "ZIAD ZAZA",
+          "category_id": "10",
+          "views": "143818",
+          "likes": "5676",
+          "comments": "270",
+          "published_at": "2026-12-08T14:00:08Z",
+          "url": "https://www.youtube.com/watch?v=RyitwgQ4ze4"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Avengers: Doomsday | In Theaters December 18",
+          "channel": "Marvel Entertainment",
+          "category_id": "24",
+          "views": "8566546",
+          "likes": "170752",
+          "comments": "4547",
+          "published_at": "2026-12-08T02:57:18Z",
+          "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo"
         },
         {
           "source": "youtube_trending_eg",
           "title": "صنعت لعبة كرة قدم من الصفر بالذكاء الإصطناعي",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "825876",
-          "likes": "28632",
-          "comments": "989",
+          "views": "955304",
+          "likes": "31432",
+          "comments": "1057",
           "published_at": "2026-12-08T12:23:06Z",
           "url": "https://www.youtube.com/watch?v=kraCVYdIeKQ"
         },
@@ -99,64 +132,97 @@
           "title": "هوهو يلا اشتمو",
           "channel": "Eslam Kabonga - Topic",
           "category_id": "10",
-          "views": "24799",
-          "likes": "156",
+          "views": "28717",
+          "likes": "165",
           "comments": "0",
           "published_at": "2026-11-23T10:46:35Z",
           "url": "https://www.youtube.com/watch?v=WJiiiWEMnic"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Avengers: Doomsday | In Theaters December 18",
-          "channel": "Marvel Entertainment",
+          "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+          "channel": "Warner Bros.",
           "category_id": "24",
-          "views": "7709680",
-          "likes": "162418",
-          "comments": "4390",
-          "published_at": "2026-12-08T02:57:18Z",
-          "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo"
+          "views": "19101372",
+          "likes": "253706",
+          "comments": "21542",
+          "published_at": "2026-12-08T16:59:10Z",
+          "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "عملت تحدي بناء منزل بجوار منزل الجار النفسيه وسرقت منو العفش بتاعو وفجرتو😱 | hello neighbor",
-          "channel": "Abdo Mando - عبده ماندو",
+          "title": "عبده ماندو تحول الي بن 10 لمده يوم كامل بعد ماوجد ساعه الأومن تريكس😱 | roblox",
+          "channel": "يوميات عبده ماندو _ Abdo Mando",
           "category_id": "20",
-          "views": "40523",
-          "likes": "1568",
-          "comments": "105",
-          "published_at": "2026-12-09T14:01:32Z",
-          "url": "https://www.youtube.com/watch?v=RXEbcA042VQ"
+          "views": "47989",
+          "likes": "1985",
+          "comments": "109",
+          "published_at": "2026-12-09T17:01:37Z",
+          "url": "https://www.youtube.com/watch?v=LUGZayJdriU"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Faker (Acoustic Remix)",
           "channel": "Elissa - Topic",
           "category_id": "10",
-          "views": "52946",
-          "likes": "309",
+          "views": "64362",
+          "likes": "361",
           "comments": "13",
           "published_at": "2026-12-08T12:09:52Z",
           "url": "https://www.youtube.com/watch?v=SjW86zRdhYg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
-          "channel": "Warner Bros.",
+          "title": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
+          "channel": "HBO Max",
           "category_id": "24",
-          "views": "14278838",
-          "likes": "235062",
-          "comments": "20803",
-          "published_at": "2026-12-08T16:59:10Z",
-          "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM"
+          "views": "18123337",
+          "likes": "89620",
+          "comments": "9705",
+          "published_at": "2026-12-08T16:00:05Z",
+          "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "الهروب من الجار النفسيه عن طريق البناء | hello neighbor !! 😱",
+          "channel": "EstubeGaming",
+          "category_id": "20",
+          "views": "55044",
+          "likes": "1160",
+          "comments": "61",
+          "published_at": "2026-12-09T15:11:37Z",
+          "url": "https://www.youtube.com/watch?v=XxrJ6guQsFk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "جديد 2027 دنيا الالفي واوشا( الشماتين سكاكين بتدبح )اقوي حظ تسمعه | لعشاق الروقان والحظ الشعبي",
+          "channel": "Power Sha3by _ باور شعبي",
+          "category_id": "22",
+          "views": "10358",
+          "likes": "91",
+          "comments": "0",
+          "published_at": "2026-12-09T12:00:21Z",
+          "url": "https://www.youtube.com/watch?v=pz3aZ3pfc70"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Avengers: Doomsday | New Character Teaser Video | Get Tickets Now at GSC starting 16 Dec 2026",
+          "channel": "GSCinemas",
+          "category_id": "24",
+          "views": "1517638",
+          "likes": "9472",
+          "comments": "454",
+          "published_at": "2026-12-09T06:06:51Z",
+          "url": "https://www.youtube.com/watch?v=aZb5w1bOuiU"
         },
         {
           "source": "youtube_trending_eg",
           "title": "لازم اسمع كلام سوزي والا بتقتلنا !!! سوزي تقول",
           "channel": "LeOniDeS - مروان ريحان",
           "category_id": "20",
-          "views": "157290",
-          "likes": "5735",
-          "comments": "357",
+          "views": "193621",
+          "likes": "6413",
+          "comments": "380",
           "published_at": "2026-12-08T15:15:39Z",
           "url": "https://www.youtube.com/watch?v=_DKavC4lzLo"
         },
@@ -165,31 +231,31 @@
           "title": " الدنيا شمال ريمكس محمود العمده مع مينو عزيز | ReMix 2026 (Lyric Video) ",
           "channel": "محمود العمده - Mahmoud El Omda",
           "category_id": "10",
-          "views": "49261",
-          "likes": "699",
-          "comments": "12",
+          "views": "60412",
+          "likes": "890",
+          "comments": "19",
           "published_at": "2026-12-02T11:00:07Z",
           "url": "https://www.youtube.com/watch?v=jOn2UXmAfwQ"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
-          "channel": "HBO Max",
-          "category_id": "24",
-          "views": "12676431",
-          "likes": "80739",
-          "comments": "8620",
-          "published_at": "2026-12-08T16:00:05Z",
-          "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k"
+          "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+          "channel": "Sony Pictures Entertainment",
+          "category_id": "1",
+          "views": "19202672",
+          "likes": "232012",
+          "comments": "10606",
+          "published_at": "2026-12-07T08:01:15Z",
+          "url": "https://www.youtube.com/watch?v=pDFKv81BxFU"
         },
         {
           "source": "youtube_trending_eg",
           "title": "لاعبين وكوينز مجانية وبكجات اسطورية منتظرة 🔥🤯 جميع اضافات يوم الخميس !!😱|efootball 2026",
           "channel": "من بره التمنتاشر",
           "category_id": "26",
-          "views": "99025",
-          "likes": "7104",
-          "comments": "355",
+          "views": "165693",
+          "likes": "8771",
+          "comments": "433",
           "published_at": "2026-12-09T13:04:30Z",
           "url": "https://www.youtube.com/watch?v=WSDQdoC-dj4"
         },
@@ -198,153 +264,87 @@
           "title": "Qusad Einy (Acoustic Remix)",
           "channel": "Amr Diab - Topic",
           "category_id": "10",
-          "views": "99585",
-          "likes": "506",
+          "views": "119194",
+          "likes": "606",
           "comments": "0",
           "published_at": "2026-12-07T12:00:04Z",
           "url": "https://www.youtube.com/watch?v=KyM3vu8FUNA"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Avengers: Doomsday | New Character Teaser Video | Get Tickets Now at GSC starting 16 Dec 2026",
-          "channel": "GSCinemas",
-          "category_id": "24",
-          "views": "1099305",
-          "likes": "6654",
-          "comments": "348",
-          "published_at": "2026-12-09T06:06:51Z",
-          "url": "https://www.youtube.com/watch?v=aZb5w1bOuiU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "الهروب من الجار النفسيه عن طريق البناء | hello neighbor !! 😱",
-          "channel": "EstubeGaming",
-          "category_id": "20",
-          "views": "26788",
-          "likes": "775",
-          "comments": "52",
-          "published_at": "2026-12-09T15:11:37Z",
-          "url": "https://www.youtube.com/watch?v=XxrJ6guQsFk"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "اول حب",
-          "channel": "Bosaina Alaa - Topic",
-          "category_id": "10",
-          "views": "178609",
-          "likes": "464",
-          "comments": "0",
-          "published_at": "2026-12-02T11:41:07Z",
-          "url": "https://www.youtube.com/watch?v=eJjZb5unaD0"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
-          "channel": "Sony Pictures Entertainment",
+          "title": "Leo Messi meets Harry Potter | Harry Potter and the Philosopher's Stone | Spot | HBO Max",
+          "channel": "Harry Potter",
           "category_id": "1",
-          "views": "17116877",
-          "likes": "223627",
-          "comments": "10357",
-          "published_at": "2026-12-07T08:01:15Z",
-          "url": "https://www.youtube.com/watch?v=pDFKv81BxFU"
+          "views": "923036",
+          "likes": "22602",
+          "comments": "1662",
+          "published_at": "2026-12-09T14:00:31Z",
+          "url": "https://www.youtube.com/watch?v=2Hoedxxw_sw"
         },
         {
           "source": "youtube_trending_eg",
           "title": "توم وجيري فى لعبة الجار النفسية 😱 Hello Neighbor",
           "channel": "Ahmed Aslan",
           "category_id": "20",
-          "views": "18263",
-          "likes": "280",
-          "comments": "11",
+          "views": "31569",
+          "likes": "419",
+          "comments": "16",
           "published_at": "2026-12-09T10:30:35Z",
           "url": "https://www.youtube.com/watch?v=rjHyXjpzHrY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "فهمت الناس والعابهم (ايات نبيل)",
-          "channel": "Release - Topic",
+          "title": "اول حب",
+          "channel": "Bosaina Alaa - Topic",
           "category_id": "10",
-          "views": "27175",
-          "likes": "238",
+          "views": "209647",
+          "likes": "561",
           "comments": "0",
-          "published_at": "2026-12-03T20:12:37Z",
-          "url": "https://www.youtube.com/watch?v=bDMwkmqAVS0"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Leo Messi meets Harry Potter | Harry Potter and the Philosopher's Stone | Spot | HBO Max",
-          "channel": "Harry Potter",
-          "category_id": "1",
-          "views": "485283",
-          "likes": "13902",
-          "comments": "1152",
-          "published_at": "2026-12-09T14:00:31Z",
-          "url": "https://www.youtube.com/watch?v=2Hoedxxw_sw"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "عبده ماندو تحول الي بن 10 لمده يوم كامل بعد ماوجد ساعه الأومن تريكس😱 | roblox",
-          "channel": "يوميات عبده ماندو _ Abdo Mando",
-          "category_id": "20",
-          "views": "13740",
-          "likes": "1005",
-          "comments": "59",
-          "published_at": "2026-12-09T17:01:37Z",
-          "url": "https://www.youtube.com/watch?v=LUGZayJdriU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "مش عايز كلام كتير بليز",
-          "channel": "Eslam Kabonga - Topic",
-          "category_id": "10",
-          "views": "11654",
-          "likes": "212",
-          "comments": "5",
-          "published_at": "2026-12-07T19:07:05Z",
-          "url": "https://www.youtube.com/watch?v=olDSDISf_xc"
+          "published_at": "2026-12-02T11:41:07Z",
+          "url": "https://www.youtube.com/watch?v=eJjZb5unaD0"
         },
         {
           "source": "youtube_trending_eg",
           "title": "DEEP FREEZE | Official Trailer",
           "channel": "Minecraft",
           "category_id": "20",
-          "views": "1669943",
-          "likes": "54569",
-          "comments": "2576",
+          "views": "2209262",
+          "likes": "62836",
+          "comments": "2763",
           "published_at": "2026-12-08T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=YabFtogn8AU"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron man vs venom funny Game GTA 5 superhero",
-          "channel": "GTA NEXUSES",
-          "category_id": "10",
-          "views": "999889",
-          "likes": "31914",
-          "comments": "2882",
-          "published_at": "2026-12-09T10:00:10Z",
-          "url": "https://www.youtube.com/watch?v=jSlrQ-ZnOM4"
+          "title": "أول مرة نجرب خريطة إرانغل الثلجية الجديدة ! ❄️ | PUBG MOBILE",
+          "channel": "LiveSa3dola ",
+          "category_id": "20",
+          "views": "38155",
+          "likes": "1344",
+          "comments": "31",
+          "published_at": "2026-12-09T13:00:32Z",
+          "url": "https://www.youtube.com/watch?v=q4Ve1OkAFz0"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "خيبت توقعاتك (ريمكس)",
+          "title": "فهمت الناس والعابهم (ايات نبيل)",
           "channel": "Release - Topic",
           "category_id": "10",
-          "views": "38295",
-          "likes": "313",
+          "views": "32414",
+          "likes": "273",
           "comments": "0",
-          "published_at": "2026-12-06T16:54:19Z",
-          "url": "https://www.youtube.com/watch?v=kreHlzYUDnM"
+          "published_at": "2026-12-03T20:12:37Z",
+          "url": "https://www.youtube.com/watch?v=bDMwkmqAVS0"
         }
       ]
     },
     {
-      "collected_at": "2026-12-09T20:19:49.558255+00:00",
+      "collected_at": "2026-12-10T13:54:18.969533+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-09T20:19:49.937376+00:00",
+      "collected_at": "2026-12-10T13:54:20.156122+00:00",
       "platform": "tiktok",
       "items": []
     }
