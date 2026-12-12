@@ -1,129 +1,228 @@
 {
-  "generated_at": "2026-12-11T09:01:57.466822+00:00",
+  "generated_at": "2026-12-12T05:34:01.233801+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-11T09:01:57.776593+00:00",
+      "collected_at": "2026-12-12T05:34:01.343852+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "عمر مرموش",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "محمد بن سلمان",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "رمضان",
-          "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "pogoda",
+          "term": "نفط",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "big walk",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "برج فلكي",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "game of the year 2026",
+          "term": "погода",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "فائدة",
-          "traffic": "2000+"
+          "term": "خضار",
+          "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "أحمد العش",
+          "term": "منخفض جوي",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "سامي قمصان",
-          "traffic": "200+"
+          "term": "إسرائيل",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الكينج محمد منير",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "netflix",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "برنامج دولة التلاوة اليوم",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "هذا البحر سوف يفيض",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الشرق الأوسط",
+          "traffic": "500+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-11T09:01:57.922515+00:00",
+      "collected_at": "2026-12-12T05:34:01.440775+00:00",
       "platform": "youtube",
       "items": [
         {
           "source": "youtube_trending_eg",
-          "title": "Hamza Namira - Mafeesh Shabahak [Official  Video] | حمزة نمرة - مفيش شبهك",
-          "channel": "Hamza Namira",
+          "title": "كليب كان جمبي ناس ( في الشدة كله شد ) عصام صاصا الكروان - توزيع كلوبيكس - الكليب الرسمي",
+          "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "119254",
-          "likes": "6234",
-          "comments": "460",
-          "published_at": "2026-12-10T18:20:23Z",
-          "url": "https://www.youtube.com/watch?v=IebmvcfDx04"
+          "views": "148997",
+          "likes": "7118",
+          "comments": "811",
+          "published_at": "2026-12-11T16:00:11Z",
+          "url": "https://www.youtube.com/watch?v=5zXuQpK1vQA"
         },
         {
           "source": "youtube_trending_eg",
           "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
           "channel": "IGN",
           "category_id": "20",
-          "views": "1936961",
-          "likes": "77636",
-          "comments": "5713",
+          "views": "6260420",
+          "likes": "155474",
+          "comments": "10818",
           "published_at": "2026-12-11T01:29:45Z",
           "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "تنكرت في شخصية القرد الشرير وانتقمت من كل صحابي في روبلوكس! 💀😂",
+          "channel": "Mkamel GG",
+          "category_id": "20",
+          "views": "80717",
+          "likes": "2383",
+          "comments": "65",
+          "published_at": "2026-12-11T14:15:13Z",
+          "url": "https://www.youtube.com/watch?v=LTy57WUX9qA"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Mohamed Ramadan - Albi Albi Albi ( Music Video ) / محمد رمضان - قلبي قلبي قلبي",
+          "channel": "Mohamed Ramadan I محمد رمضان",
+          "category_id": "10",
+          "views": "163403",
+          "likes": "5821",
+          "comments": "851",
+          "published_at": "2026-12-11T16:31:42Z",
+          "url": "https://www.youtube.com/watch?v=uTVRoTghHcY"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "God of War Laufey - Story Trailer | PS5 Games",
+          "channel": "PlayStation",
+          "category_id": "20",
+          "views": "1139640",
+          "likes": "50188",
+          "comments": "2506",
+          "published_at": "2026-12-11T02:19:48Z",
+          "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg"
         },
         {
           "source": "youtube_trending_eg",
           "title": "جربت أغرب حدث في إف سي موبايل",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "519341",
-          "likes": "32110",
-          "comments": "816",
+          "views": "746122",
+          "likes": "38971",
+          "comments": "941",
           "published_at": "2026-12-10T13:16:01Z",
           "url": "https://www.youtube.com/watch?v=UGoA4mKAWkc"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Ramy Gamal - Dawara Awi El Ayam (Lyrics Video) | رامي جمال - دواره اوي الايام",
-          "channel": "Ramy Gamal",
+          "title": "Hamza Namira - Mafeesh Shabahak [Official  Video] | حمزة نمرة - مفيش شبهك",
+          "channel": "Hamza Namira",
           "category_id": "10",
-          "views": "111861",
-          "likes": "4824",
-          "comments": "387",
-          "published_at": "2026-12-10T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=XlAjp85jvrY"
+          "views": "393772",
+          "likes": "12471",
+          "comments": "761",
+          "published_at": "2026-12-10T18:20:23Z",
+          "url": "https://www.youtube.com/watch?v=IebmvcfDx04"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
-          "channel": "Paramount Pictures",
+          "title": "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
+          "channel": "timeory",
           "category_id": "1",
-          "views": "14597751",
-          "likes": "467785",
-          "comments": "53506",
-          "published_at": "2026-12-09T14:00:04Z",
-          "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw"
+          "views": "1856642",
+          "likes": "24409",
+          "comments": "1353",
+          "published_at": "2026-12-11T13:50:13Z",
+          "url": "https://www.youtube.com/watch?v=peU23nKPHG0"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "خليت كريستيانو يلعب ضد البرتغال مباراة بدون قواعد 😈",
+          "channel": "EL7AREEF",
+          "category_id": "20",
+          "views": "62991",
+          "likes": "4950",
+          "comments": "328",
+          "published_at": "2026-12-11T18:40:51Z",
+          "url": "https://www.youtube.com/watch?v=kxKj8_Crv_Y"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Ramy Gamal - El Sekka El Sahla (Official Lyrics Video) | رامي جمال - السكة السهله",
+          "channel": "Ramy Gamal",
+          "category_id": "10",
+          "views": "22474",
+          "likes": "1418",
+          "comments": "120",
+          "published_at": "2026-12-11T20:51:55Z",
+          "url": "https://www.youtube.com/watch?v=YFNHTHE-9zk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
+          "channel": "Resident Evil",
+          "category_id": "20",
+          "views": "932522",
+          "likes": "39946",
+          "comments": "2642",
+          "published_at": "2026-12-11T04:48:48Z",
+          "url": "https://www.youtube.com/watch?v=vaRgPK7ZuRs"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "الـ لانهاية",
+          "channel": "3li Boltx",
+          "category_id": "20",
+          "views": "113952",
+          "likes": "5809",
+          "comments": "303",
+          "published_at": "2026-12-11T16:00:22Z",
+          "url": "https://www.youtube.com/watch?v=0ao8Pp0FJ_w"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "لو تعرف",
+          "channel": "Ramy Sabry - Topic",
+          "category_id": "10",
+          "views": "24117",
+          "likes": "153",
+          "comments": "0",
+          "published_at": "2026-12-11T00:04:10Z",
+          "url": "https://www.youtube.com/watch?v=KnbwkB4UCDM"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Injustice 3 | Official Reveal Trailer",
+          "channel": "Injustice",
+          "category_id": "20",
+          "views": "3447404",
+          "likes": "107505",
+          "comments": "10864",
+          "published_at": "2026-12-11T03:50:24Z",
+          "url": "https://www.youtube.com/watch?v=gkBKupFHmWc"
         },
         {
           "source": "youtube_trending_eg",
           "title": "المستفز | عودة ملك الكمبرة 3 | ببجى موبايل",
           "channel": "مستفز / Mostafz",
           "category_id": "20",
-          "views": "92392",
-          "likes": "9977",
-          "comments": "578",
+          "views": "207757",
+          "likes": "16907",
+          "comments": "764",
           "published_at": "2026-12-10T20:34:58Z",
           "url": "https://www.youtube.com/watch?v=grG5TSFeccY"
         },
@@ -132,9 +231,9 @@
           "title": "HUSAYN - Karef (Official Music Video) | حُسين - كارف",
           "channel": "HUSAYN - حُسَين",
           "category_id": "10",
-          "views": "29469",
-          "likes": "1848",
-          "comments": "158",
+          "views": "61988",
+          "likes": "2881",
+          "comments": "217",
           "published_at": "2026-12-10T16:07:08Z",
           "url": "https://www.youtube.com/watch?v=GtUSl_21iOc"
         },
@@ -143,208 +242,109 @@
           "title": "How To Train Your Dragon 2 | Official Trailer",
           "channel": "Universal Pictures",
           "category_id": "24",
-          "views": "5860037",
-          "likes": "108795",
-          "comments": "6497",
+          "views": "11132284",
+          "likes": "140502",
+          "comments": "7631",
           "published_at": "2026-12-10T16:02:15Z",
           "url": "https://www.youtube.com/watch?v=M34P44nuRRc"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "تحولت إلى فريدي السريع واكتشفت أسرار مرعبة في لعبة Hello Neighbor!! 🐻😂",
-          "channel": "Mkamel GG",
+          "title": "مليت المنزل كلو مياه وغرقت العفش بابا وماما هينفخوني حرفيا 😅😂 | roblox flood a house!",
+          "channel": "يوميات عبده ماندو _ Abdo Mando",
           "category_id": "20",
-          "views": "90607",
-          "likes": "3257",
-          "comments": "47",
-          "published_at": "2026-12-10T15:45:33Z",
-          "url": "https://www.youtube.com/watch?v=950l3tRfuPI"
+          "views": "32052",
+          "likes": "1548",
+          "comments": "71",
+          "published_at": "2026-12-11T18:01:24Z",
+          "url": "https://www.youtube.com/watch?v=oSNyOxd5g8I"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Hamada Helal - El Tareeq [Official Music Video] | حماده هلال - الطريق - الفيديو كليب الرسمي",
-          "channel": "Hamada Helal - حماده هلال",
+          "title": "ولا في مني ولا ف سني ( ليا ف اي ثينج - الاله نجمه ) حمو المرشدي - حصريا 2027",
+          "channel": "Hamo ELMorshdy - حمو المرشدي",
           "category_id": "10",
-          "views": "54634",
-          "likes": "3419",
-          "comments": "1151",
-          "published_at": "2026-12-10T16:00:07Z",
-          "url": "https://www.youtube.com/watch?v=MI679OFtAuM"
+          "views": "31106",
+          "likes": "1202",
+          "comments": "186",
+          "published_at": "2026-12-11T16:11:17Z",
+          "url": "https://www.youtube.com/watch?v=DmxeCDhQMu4"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "God of War Laufey - Story Trailer | PS5 Games",
-          "channel": "PlayStation",
+          "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
+          "channel": "Paramount Pictures",
+          "category_id": "1",
+          "views": "16179241",
+          "likes": "483582",
+          "comments": "54518",
+          "published_at": "2026-12-09T14:00:04Z",
+          "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "البحث عن رونالدو الظاهرة 🇧🇷 ",
+          "channel": "B3shr Extra",
           "category_id": "20",
-          "views": "388124",
-          "likes": "23165",
-          "comments": "1213",
-          "published_at": "2026-12-11T02:19:48Z",
-          "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "فتحت بكج البايرن الجديد🤯عودة افضل ظهير وجناح في تاريخ البايرن🔥 |efootbal 2027",
-          "channel": "TONY GAMING",
-          "category_id": "20",
-          "views": "124680",
-          "likes": "10126",
-          "comments": "293",
-          "published_at": "2026-12-10T18:05:42Z",
-          "url": "https://www.youtube.com/watch?v=6aix73jz3tM"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "3 اهرامات وحمو رابعهم ( اول الكتاب مكتوب اسم البابا - حب اي خت انا اي ) - حمو المرشدي - حصرياً 2027",
-          "channel": "Karizma Production",
-          "category_id": "22",
-          "views": "49131",
-          "likes": "1340",
-          "comments": "169",
-          "published_at": "2026-12-10T13:10:46Z",
-          "url": "https://www.youtube.com/watch?v=0P0wZsn_cfg"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
-          "channel": "HBO Max",
-          "category_id": "24",
-          "views": "4762698",
-          "likes": "94851",
-          "comments": "4594",
-          "published_at": "2026-12-10T16:00:10Z",
-          "url": "https://www.youtube.com/watch?v=FO7n-DOtRaQ"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "ماين كرافت : تحدي بناء افضل بيت أمن ضد القطة الراقصة العملاقة مع استووورم 🔥😱",
-          "channel": "Mkamel",
-          "category_id": "20",
-          "views": "37368",
-          "likes": "1129",
-          "comments": "60",
-          "published_at": "2026-12-10T16:45:13Z",
-          "url": "https://www.youtube.com/watch?v=omFTeKdcy0o"
+          "views": "40192",
+          "likes": "2219",
+          "comments": "52",
+          "published_at": "2026-12-11T14:54:26Z",
+          "url": "https://www.youtube.com/watch?v=ANqpmyuD3Xk"
         },
         {
           "source": "youtube_trending_eg",
           "title": "متلونه الوشوش ( انا شعري الاسود شاب ) ريشا كوستا - سماره ناو - انس ابو سنينه [Official Video] (2027)",
           "channel": "ريشا كوستا و سماره - Resha wi SamaRa",
           "category_id": "10",
-          "views": "33521",
-          "likes": "1745",
-          "comments": "203",
+          "views": "88755",
+          "likes": "3109",
+          "comments": "268",
           "published_at": "2026-12-10T16:00:10Z",
           "url": "https://www.youtube.com/watch?v=vx5Few976dc"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
-          "channel": "Resident Evil",
-          "category_id": "20",
-          "views": "176670",
-          "likes": "15992",
-          "comments": "1146",
-          "published_at": "2026-12-11T04:48:48Z",
-          "url": "https://www.youtube.com/watch?v=vaRgPK7ZuRs"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "ساعدت الثعلب الي بيحاول يصتاد الطائر الأسرع في التاريخ الرود رانر واخير تم الاصتياد🔥 | Road Runner",
-          "channel": "Abdo Mando - عبده ماندو",
-          "category_id": "20",
-          "views": "48090",
-          "likes": "2431",
-          "comments": "118",
-          "published_at": "2026-12-10T14:06:19Z",
-          "url": "https://www.youtube.com/watch?v=JYgkuoX3nrw"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "جوه وبره اسال عني ( انا مش مدعي ) كريم كرستيانو و مصطفي الجن و هادي الصغير - توزيع دولسي برودكشن",
-          "channel": "الغزال كريم كرستيانو - Elgazal Cristiano",
-          "category_id": "10",
-          "views": "18067",
-          "likes": "866",
-          "comments": "29",
-          "published_at": "2026-12-10T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=Bo3Sw3bwsaU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Avengers: Doomsday | In Theaters December 18",
-          "channel": "Marvel Entertainment",
+          "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
+          "channel": "HBO Max",
           "category_id": "24",
-          "views": "9687279",
-          "likes": "179713",
-          "comments": "4774",
-          "published_at": "2026-12-08T02:57:18Z",
-          "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo"
+          "views": "6980306",
+          "likes": "119536",
+          "comments": "4722",
+          "published_at": "2026-12-10T16:00:10Z",
+          "url": "https://www.youtube.com/watch?v=FO7n-DOtRaQ"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "حيوان اصلانو الأليف الجديد 😱 الدب في لعبة GTA 5",
-          "channel": "Ahmed Aslan",
+          "title": "جربت ثلاثي برشلونة الشوتايم المجاني !! 🤯🔥انصدمت من أقوي لاعب 😍☠️ || eFootball 27",
+          "channel": "OKATO GO",
           "category_id": "20",
-          "views": "42695",
-          "likes": "635",
-          "comments": "3",
-          "published_at": "2026-12-10T14:42:48Z",
-          "url": "https://www.youtube.com/watch?v=IvHgh8EZCLQ"
+          "views": "99055",
+          "likes": "5900",
+          "comments": "219",
+          "published_at": "2026-12-11T12:52:04Z",
+          "url": "https://www.youtube.com/watch?v=efEii8cRnjI"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "تعبت امثل ( بهرب من الواقع ) اشرقت احمد - T3ibat min altamthil - Ashraqat Ahmed",
-          "channel": "Ashraqat - اشرقت ",
-          "category_id": "10",
-          "views": "23332",
-          "likes": "1161",
-          "comments": "122",
-          "published_at": "2026-12-10T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=P6tpIu7JwqQ"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
-          "channel": "Warner Bros.",
-          "category_id": "24",
-          "views": "23847740",
-          "likes": "264615",
-          "comments": "21960",
-          "published_at": "2026-12-08T16:59:10Z",
-          "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "البحث عن اساطير بايرن ميونيخ 🤯 تفجير بكج فرانك ريبيري وفيليب لام وتجربة الدكتور ALEX 🚀 eFootball 27",
-          "channel": "HERO GAMING",
-          "category_id": "20",
-          "views": "53888",
-          "likes": "6235",
-          "comments": "349",
-          "published_at": "2026-12-10T19:13:39Z",
-          "url": "https://www.youtube.com/watch?v=Zuwk87p9Ps8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Mohammed Saeed - Kan Yama Kan | محمد سعيد - كان ياما كان",
-          "channel": "Mohammed Saeed - محمد سعيد",
-          "category_id": "10",
-          "views": "20089",
-          "likes": "1162",
-          "comments": "136",
-          "published_at": "2026-12-10T17:00:09Z",
-          "url": "https://www.youtube.com/watch?v=jOIEGZucIjs"
+          "title": "3 اهرامات وحمو رابعهم ( اول الكتاب مكتوب اسم البابا - حب اي خت انا اي ) - حمو المرشدي - حصرياً 2027",
+          "channel": "Karizma Production",
+          "category_id": "22",
+          "views": "114784",
+          "likes": "1987",
+          "comments": "190",
+          "published_at": "2026-12-10T13:10:46Z",
+          "url": "https://www.youtube.com/watch?v=0P0wZsn_cfg"
         }
       ]
     },
     {
-      "collected_at": "2026-12-11T09:01:57.923299+00:00",
+      "collected_at": "2026-12-12T05:34:01.441606+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-11T09:01:58.195070+00:00",
+      "collected_at": "2026-12-12T05:34:01.888014+00:00",
       "platform": "tiktok",
       "items": []
     }
