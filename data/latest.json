@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-13T12:41:27.399695+00:00",
+  "generated_at": "2026-12-14T07:32:38.943032+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-13T12:41:27.744285+00:00",
+      "collected_at": "2026-12-14T07:32:39.193452+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "جوزتيبي ضد كونياسبور",
+          "term": "مصطفى محمد",
+          "traffic": "1000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "عطل واتساب",
+          "traffic": "1000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الصين",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "serie a",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "الدوري الايطالي",
+          "term": "قانون",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "أتلتيكو مدريد ضد فالنسيا",
+          "term": "غرفة العمليات",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "instagram",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "atlético vs valencia",
-          "traffic": "500+"
+          "term": "we",
+          "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "حسن شحاتة",
-          "traffic": "500+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "lazio vs roma",
+          "term": "عبد الفتاح السيسي",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مطر",
+          "term": "مدرسة",
           "traffic": "5000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "لاتسيو ضد روما",
+          "term": "رغيف",
           "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "تهريب",
-          "traffic": "200+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-13T12:41:27.847416+00:00",
+      "collected_at": "2026-12-14T07:32:39.329830+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,285 +66,285 @@
           "title": "حقي بجيبو لو فين ( فا متكدبوش علشان هاع ) كريم كرستيانو ومصطفي الجن وهادي الصغير توزيع دولسي برودكشن",
           "channel": "كريم كرستيانو - karim Cristiano",
           "category_id": "10",
-          "views": "102466",
-          "likes": "3384",
-          "comments": "190",
+          "views": "255402",
+          "likes": "4954",
+          "comments": "219",
           "published_at": "2026-12-12T16:00:10Z",
           "url": "https://www.youtube.com/watch?v=HifZI0NGu6U"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
-          "channel": "IGN",
-          "category_id": "20",
-          "views": "7626173",
-          "likes": "177120",
-          "comments": "12186",
-          "published_at": "2026-12-11T01:29:45Z",
-          "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+          "title": "Avengers: Doomsday | New TV Spot \"Odinforce\"",
+          "channel": "Hartz Hari",
+          "category_id": "24",
+          "views": "768616",
+          "likes": "6154",
+          "comments": "301",
+          "published_at": "2026-12-13T16:20:00Z",
+          "url": "https://www.youtube.com/watch?v=Xr1DXNN1YHY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "بنينا حمام سباحة جوه بيتنا وغرقنا البيت كله في روبلوكس!! 🌊😂",
-          "channel": "Mkamel GG",
+          "title": "محاولة إخفاء الجثه",
+          "channel": "3li Boltx",
           "category_id": "20",
-          "views": "49838",
-          "likes": "2478",
-          "comments": "77",
-          "published_at": "2026-12-12T15:45:28Z",
-          "url": "https://www.youtube.com/watch?v=-YQvrQt-0j4"
+          "views": "178488",
+          "likes": "10049",
+          "comments": "476",
+          "published_at": "2026-12-13T16:00:24Z",
+          "url": "https://www.youtube.com/watch?v=DcsA2aJ8Qxc"
         },
         {
           "source": "youtube_trending_eg",
           "title": "كليب كان جمبي ناس ( في الشدة كله شد ) عصام صاصا الكروان - توزيع كلوبيكس - الكليب الرسمي",
           "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "313034",
-          "likes": "9832",
-          "comments": "1010",
+          "views": "412118",
+          "likes": "10798",
+          "comments": "1045",
           "published_at": "2026-12-11T16:00:11Z",
           "url": "https://www.youtube.com/watch?v=5zXuQpK1vQA"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "God of War Laufey - Story Trailer | PS5 Games",
-          "channel": "PlayStation",
+          "title": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+          "channel": "Genshin Impact",
           "category_id": "20",
-          "views": "1495292",
-          "likes": "60940",
-          "comments": "3118",
-          "published_at": "2026-12-11T02:19:48Z",
-          "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg"
+          "views": "270958",
+          "likes": "34595",
+          "comments": "2755",
+          "published_at": "2026-12-14T04:00:35Z",
+          "url": "https://www.youtube.com/watch?v=sjFzNk_wbEM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Ruby and Rey Love Story! (Brawl Stars Animation)",
-          "channel": "Brawl Stars",
+          "title": "رسميا عودة هيكا بأقوي تفجير بكدجات في الحدث الجديد🔥🤯",
+          "channel": "HikaSIU",
           "category_id": "20",
-          "views": "16059784",
-          "likes": "445265",
-          "comments": "13271",
-          "published_at": "2026-12-12T08:00:00Z",
-          "url": "https://www.youtube.com/watch?v=BQmJMrhHOK0"
+          "views": "163128",
+          "likes": "10331",
+          "comments": "574",
+          "published_at": "2026-12-13T13:47:22Z",
+          "url": "https://www.youtube.com/watch?v=P-mjE-afdTs"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "الشباب بتجيب في سيرتي ( غارو من الفخامه - حبيبي علي مهلك ) - حمو المرشدي",
+          "channel": "Karizma Production",
+          "category_id": "22",
+          "views": "17386",
+          "likes": "688",
+          "comments": "103",
+          "published_at": "2026-12-13T17:12:08Z",
+          "url": "https://www.youtube.com/watch?v=eQIuga0gYSw"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+          "channel": "IGN",
+          "category_id": "20",
+          "views": "8100067",
+          "likes": "182641",
+          "comments": "12468",
+          "published_at": "2026-12-11T01:29:45Z",
+          "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "عبده ماندو وعم رمضان في منزل الجار النفسيه (نفخنا الجار)😱🔥 | Garry's Mod",
+          "channel": "Abdo Mando - عبده ماندو",
+          "category_id": "20",
+          "views": "54931",
+          "likes": "3835",
+          "comments": "282",
+          "published_at": "2026-12-13T14:35:50Z",
+          "url": "https://www.youtube.com/watch?v=-ylnYKadYOw"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Mohamed Ramadan - Albi Albi Albi ( Music Video ) / محمد رمضان - قلبي قلبي قلبي",
           "channel": "Mohamed Ramadan I محمد رمضان",
           "category_id": "10",
-          "views": "381107",
-          "likes": "8703",
-          "comments": "2608",
+          "views": "2614563",
+          "likes": "35779",
+          "comments": "3697",
           "published_at": "2026-12-11T16:31:42Z",
           "url": "https://www.youtube.com/watch?v=uTVRoTghHcY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "مراجعة تريلر الموسم الثاني | A Knight of The Seven Kingdoms S02",
-          "channel": "Omar Rateb",
-          "category_id": "24",
-          "views": "5810",
-          "likes": "372",
-          "comments": "92",
-          "published_at": "2026-12-12T19:35:10Z",
-          "url": "https://www.youtube.com/watch?v=35de6EyEnnU"
+          "title": "God of War Laufey - Story Trailer | PS5 Games",
+          "channel": "PlayStation",
+          "category_id": "20",
+          "views": "1648704",
+          "likes": "64744",
+          "comments": "3408",
+          "published_at": "2026-12-11T02:19:48Z",
+          "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "سوزي بتقول | Suzy Says",
-          "channel": "Moham OverKill",
+          "title": "تحولت إلى بابا نويل ووزعت الهدايا على الناس وهم نايمين بدون ما حد يكتشف وجودي! 🎅🎁",
+          "channel": "Ahmed Aslan",
           "category_id": "20",
-          "views": "88844",
-          "likes": "4698",
-          "comments": "888",
-          "published_at": "2026-12-12T13:00:17Z",
-          "url": "https://www.youtube.com/watch?v=LVrQwaGcywA"
+          "views": "36774",
+          "likes": "1425",
+          "comments": "5",
+          "published_at": "2026-12-13T15:05:23Z",
+          "url": "https://www.youtube.com/watch?v=FSrseVOT3tw"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Hamza Namira - Mafeesh Shabahak [Official  Video] | حمزة نمرة - مفيش شبهك",
           "channel": "Hamza Namira",
           "category_id": "10",
-          "views": "764641",
-          "likes": "18716",
-          "comments": "1058",
+          "views": "1027479",
+          "likes": "21916",
+          "comments": "1168",
           "published_at": "2026-12-10T18:20:23Z",
           "url": "https://www.youtube.com/watch?v=IebmvcfDx04"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
-          "channel": "Fortnite",
-          "category_id": "20",
-          "views": "689752",
-          "likes": "24264",
-          "comments": "1923",
-          "published_at": "2026-12-12T14:00:22Z",
-          "url": "https://www.youtube.com/watch?v=c-cwALLuNqs"
+          "title": "مراجعة تريلر الموسم الثاني | A Knight of The Seven Kingdoms S02",
+          "channel": "Omar Rateb",
+          "category_id": "24",
+          "views": "10582",
+          "likes": "497",
+          "comments": "101",
+          "published_at": "2026-12-12T19:35:10Z",
+          "url": "https://www.youtube.com/watch?v=35de6EyEnnU"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "ماين كرافت : القطة الراقصة تحولت إلى جودزيلا وبتدمر العالم مع استووورم 🔥😱",
-          "channel": "Mkamel",
+          "title": "عقد اختيار لاعب برشلونه الجديد🤯البحث عن البرازيلي alex🔥 |efootbal 2027",
+          "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "43770",
-          "likes": "1409",
-          "comments": "64",
-          "published_at": "2026-12-12T16:30:40Z",
-          "url": "https://www.youtube.com/watch?v=cafAuooARRI"
+          "views": "133917",
+          "likes": "8798",
+          "comments": "271",
+          "published_at": "2026-12-13T13:56:38Z",
+          "url": "https://www.youtube.com/watch?v=959wQt1ZpEk"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Ramy Gamal - Ana Mesamhak (Official Lyrics Video) | رامي جمال - أنا مسامحك",
           "channel": "Ramy Gamal",
           "category_id": "10",
-          "views": "98960",
-          "likes": "3107",
-          "comments": "237",
+          "views": "141185",
+          "likes": "3555",
+          "comments": "252",
           "published_at": "2026-12-11T20:59:23Z",
           "url": "https://www.youtube.com/watch?v=3-NJdrjIdvc"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
+          "channel": "Fortnite",
+          "category_id": "20",
+          "views": "792180",
+          "likes": "25615",
+          "comments": "2041",
+          "published_at": "2026-12-12T14:00:22Z",
+          "url": "https://www.youtube.com/watch?v=c-cwALLuNqs"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "أصبحنا توم وجيري في لعبة Hello Neighbor واكتشفنا النهاية الجديدة!! 🐱😂",
+          "channel": "Mkamel GG",
+          "category_id": "20",
+          "views": "51401",
+          "likes": "880",
+          "comments": "38",
+          "published_at": "2026-12-13T15:45:31Z",
+          "url": "https://www.youtube.com/watch?v=Agbn2ERYsFQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "معروفين زعامة ( كاسرين الردار ) عمر حفظي و اوشا الصغير و محمد البصيلي - توزيع احمد لوزه",
+          "channel": "عمر حفظي و اوشا الصغير - Omar & Osha",
+          "category_id": "10",
+          "views": "14094",
+          "likes": "640",
+          "comments": "36",
+          "published_at": "2026-12-13T16:00:07Z",
+          "url": "https://www.youtube.com/watch?v=6A313ZidSdc"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
           "channel": "Paramount Pictures",
           "category_id": "1",
-          "views": "17904778",
-          "likes": "495886",
-          "comments": "55503",
+          "views": "18591020",
+          "likes": "500156",
+          "comments": "55839",
           "published_at": "2026-12-09T14:00:04Z",
           "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "فتحت سوبر ماركت فى الواقع الافتراضي 😂 والظابط كان هيقبض عليا",
-          "channel": "Ahmed Aslan",
+          "title": "تحدي نجيب 4 بالبازوكا و نكسب الجيم مع 20 كيل ! 🔥😂 #1  | PUBG MOBILE",
+          "channel": "LiveSa3dola ",
           "category_id": "20",
-          "views": "20534",
-          "likes": "384",
-          "comments": "7",
-          "published_at": "2026-12-12T17:38:04Z",
-          "url": "https://www.youtube.com/watch?v=P6YUzXGCsQE"
+          "views": "31590",
+          "likes": "973",
+          "comments": "8",
+          "published_at": "2026-12-13T13:00:34Z",
+          "url": "https://www.youtube.com/watch?v=nDA-Ol4oDAg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "لو تعرف",
-          "channel": "Ramy Sabry - Topic",
+          "title": "ميدلى كيهك _ يوستينا سمير",
+          "channel": "Youstina samir يوستينا سمير",
           "category_id": "10",
-          "views": "81933",
-          "likes": "506",
-          "comments": "0",
-          "published_at": "2026-12-11T00:04:10Z",
-          "url": "https://www.youtube.com/watch?v=KnbwkB4UCDM"
+          "views": "9629",
+          "likes": "893",
+          "comments": "103",
+          "published_at": "2026-12-13T16:52:20Z",
+          "url": "https://www.youtube.com/watch?v=zcZ2HoKuRvk"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
           "channel": "timeory",
           "category_id": "1",
-          "views": "3914010",
-          "likes": "45829",
-          "comments": "2167",
+          "views": "4609994",
+          "likes": "51133",
+          "comments": "2398",
           "published_at": "2026-12-11T13:50:13Z",
           "url": "https://www.youtube.com/watch?v=peU23nKPHG0"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "خليت كريستيانو يلعب ضد البرتغال مباراة بدون قواعد 😈",
-          "channel": "EL7AREEF",
-          "category_id": "20",
-          "views": "171147",
-          "likes": "8582",
-          "comments": "447",
-          "published_at": "2026-12-11T18:40:51Z",
-          "url": "https://www.youtube.com/watch?v=kxKj8_Crv_Y"
+          "title": "سخنت السكينة لـ 1000 درجة ودوّبت كل حاجة | Heat a Knife !! 😱🔥",
+          "channel": "Solom",
+          "category_id": "24",
+          "views": "19606",
+          "likes": "673",
+          "comments": "44",
+          "published_at": "2026-12-13T17:23:32Z",
+          "url": "https://www.youtube.com/watch?v=iVaAQ4YXx1k"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "ولا في مني ولا ف سني ( ليا ف اي ثينج - الاله نجمه ) حمو المرشدي - حصريا 2027",
-          "channel": "Hamo ELMorshdy - حمو المرشدي",
+          "title": "لما كانت كدابة ( يوم رجوعك عيد )",
+          "channel": "Release - Topic",
           "category_id": "10",
-          "views": "76010",
-          "likes": "1895",
-          "comments": "218",
-          "published_at": "2026-12-11T16:11:17Z",
-          "url": "https://www.youtube.com/watch?v=DmxeCDhQMu4"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
-          "channel": "Resident Evil",
-          "category_id": "20",
-          "views": "1436634",
-          "likes": "51404",
-          "comments": "3089",
-          "published_at": "2026-12-11T04:48:48Z",
-          "url": "https://www.youtube.com/watch?v=vaRgPK7ZuRs"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "بنك بالحظ - جاتا ستة #4 | Grand Theft Auto VI",
-          "channel": "Karim Yl3b",
-          "category_id": "20",
-          "views": "50325",
-          "likes": "2186",
-          "comments": "140",
-          "published_at": "2026-12-12T17:00:06Z",
-          "url": "https://www.youtube.com/watch?v=cKkR6Yhx-kc"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "الله بفرجها - شيخ الطريقة X روني صباحيProd By : Mshakil (Official Music Video)",
-          "channel": "شيخ الطريقة | Shaikh AlTareega",
-          "category_id": "10",
-          "views": "60603",
-          "likes": "2313",
-          "comments": "606",
-          "published_at": "2026-12-12T16:00:10Z",
-          "url": "https://www.youtube.com/watch?v=ZHxutvmp7e4"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Injustice 3 | Official Reveal Trailer",
-          "channel": "Injustice",
-          "category_id": "20",
-          "views": "4189283",
-          "likes": "118171",
-          "comments": "11794",
-          "published_at": "2026-12-11T03:50:24Z",
-          "url": "https://www.youtube.com/watch?v=gkBKupFHmWc"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "مليت المنزل كلو مياه وغرقت العفش بابا وماما هينفخوني حرفيا 😅😂 | roblox flood a house!",
-          "channel": "يوميات عبده ماندو _ Abdo Mando",
-          "category_id": "20",
-          "views": "96572",
-          "likes": "3113",
-          "comments": "98",
-          "published_at": "2026-12-11T18:01:24Z",
-          "url": "https://www.youtube.com/watch?v=oSNyOxd5g8I"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Farid - 3awdy Ala Allah (Official Lyric Video) | فريد - عوضي علي الله",
-          "channel": "Farid - فريد",
-          "category_id": "10",
-          "views": "34402",
-          "likes": "1310",
-          "comments": "130",
-          "published_at": "2026-12-12T17:00:01Z",
-          "url": "https://www.youtube.com/watch?v=TJ6euomBOUs"
+          "views": "3789",
+          "likes": "46",
+          "comments": "0",
+          "published_at": "2026-12-13T14:16:31Z",
+          "url": "https://www.youtube.com/watch?v=VzymbD48GIQ"
         }
       ]
     },
     {
-      "collected_at": "2026-12-13T12:41:27.848309+00:00",
+      "collected_at": "2026-12-14T07:32:39.330666+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-13T12:41:28.157435+00:00",
+      "collected_at": "2026-12-14T07:32:39.648119+00:00",
       "platform": "tiktok",
       "items": []
     }
