@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-19T11:43:52.647564+00:00",
+  "generated_at": "2026-12-19T16:48:06.718217+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-19T11:43:52.972260+00:00",
+      "collected_at": "2026-12-19T16:48:06.951615+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "وزير التعليم",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "كاثرين بولارد",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "كونياسبور ضد أيوب سبور",
+          "term": "ميلان ضد كومو",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مصر القديمة",
+          "term": "milan vs como",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الزمالك",
+          "traffic": "20000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "zamalek",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "yallakora",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "مباريات اليوم مباشر",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "سوق الأسهم",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "شهادات البنك الأهلي المصري",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "luigi mangione",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "وزارة الداخلية",
+          "term": "كريستيانو رونالدو",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مواعيد صرف مرتبات شهر ديسمبر 2026",
+          "term": "valencia vs espanyol",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "al qadsiah vs al-ahli",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "somaliland",
+          "term": "كورة مباريات اليوم مباشر",
           "traffic": "100+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-19T11:43:53.109394+00:00",
+      "collected_at": "2026-12-19T16:48:07.065887+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,31 +66,31 @@
           "title": "يا عيال فرافير ( انا جوه مربع اموت ) عصام صاصا الكروان - توزيع امجد الجوكر Official Video",
           "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "109459",
-          "likes": "5103",
-          "comments": "661",
+          "views": "133980",
+          "likes": "5558",
+          "comments": "677",
           "published_at": "2026-12-18T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=Au4Y8eDiXsM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept",
-          "channel": "Trailer Piercer ",
+          "title": "Kagurabachi | Official Trailer | Crunchyroll",
+          "channel": "Crunchyroll",
           "category_id": "1",
-          "views": "1326365",
-          "likes": "13163",
-          "comments": "222",
-          "published_at": "2026-12-17T13:05:58Z",
-          "url": "https://www.youtube.com/watch?v=TBM17fwnp3U"
+          "views": "1000035",
+          "likes": "41584",
+          "comments": "1579",
+          "published_at": "2026-12-19T04:44:44Z",
+          "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I"
         },
         {
           "source": "youtube_trending_eg",
           "title": "نفذت كل أوامر سوزي 😰 | Suzy Says",
           "channel": "Esraa Gaming ",
           "category_id": "22",
-          "views": "859101",
-          "likes": "16540",
-          "comments": "3576",
+          "views": "926786",
+          "likes": "17200",
+          "comments": "3761",
           "published_at": "2026-12-17T12:00:37Z",
           "url": "https://www.youtube.com/watch?v=3yK7TkFYiKE"
         },
@@ -99,31 +99,31 @@
           "title": "Tamer Hosny & Adam - Ya Helou (Live from Kuwait) / تامر حسني وآدم - يا حلو (من حفل الكويت)",
           "channel": "Tamer Hosny",
           "category_id": "10",
-          "views": "168638",
-          "likes": "3617",
-          "comments": "303",
+          "views": "286016",
+          "likes": "5021",
+          "comments": "329",
           "published_at": "2026-12-18T13:45:19Z",
           "url": "https://www.youtube.com/watch?v=4fAEEHcrsQw"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-          "channel": "Red Chillies Entertainment",
-          "category_id": "24",
-          "views": "111123506",
-          "likes": "795527",
-          "comments": "89021",
-          "published_at": "2026-12-15T06:45:15Z",
-          "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
+          "title": "Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept",
+          "channel": "Trailer Piercer ",
+          "category_id": "1",
+          "views": "1510169",
+          "likes": "15298",
+          "comments": "244",
+          "published_at": "2026-12-17T13:05:58Z",
+          "url": "https://www.youtube.com/watch?v=TBM17fwnp3U"
         },
         {
           "source": "youtube_trending_eg",
           "title": "جربت أسوء ألعاب دكتور علي الموبايل ",
           "channel": "EL7AREEF",
           "category_id": "20",
-          "views": "73617",
-          "likes": "4871",
-          "comments": "315",
+          "views": "87364",
+          "likes": "5378",
+          "comments": "333",
           "published_at": "2026-12-18T17:05:36Z",
           "url": "https://www.youtube.com/watch?v=q9HIK0rk2fw"
         },
@@ -132,86 +132,119 @@
           "title": "Matensaneesh",
           "channel": "Bahaa Sultan - Topic",
           "category_id": "10",
-          "views": "767261",
-          "likes": "13351",
-          "comments": "458",
+          "views": "839251",
+          "likes": "14100",
+          "comments": "472",
           "published_at": "2026-12-15T15:05:20Z",
           "url": "https://www.youtube.com/watch?v=tLLh5y7yUek"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Winterfest 2026 | Gameplay Trailer",
-          "channel": "Fortnite",
-          "category_id": "20",
-          "views": "238886",
-          "likes": "7524",
-          "comments": "474",
-          "published_at": "2026-12-17T11:00:27Z",
-          "url": "https://www.youtube.com/watch?v=M6yf0So6L34"
+          "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+          "channel": "Red Chillies Entertainment",
+          "category_id": "24",
+          "views": "116004550",
+          "likes": "801922",
+          "comments": "89335",
+          "published_at": "2026-12-15T06:45:15Z",
+          "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
         },
         {
           "source": "youtube_trending_eg",
           "title": "اخيرا تم اصتياد اكبر مخلوق عملاق في اعماق المحيط وتم تختيم اللعبه 😱 | Maja Island",
           "channel": "Abdo Mando - عبده ماندو",
           "category_id": "20",
-          "views": "43430",
-          "likes": "1781",
-          "comments": "93",
+          "views": "55462",
+          "likes": "2090",
+          "comments": "103",
           "published_at": "2026-12-18T17:06:44Z",
           "url": "https://www.youtube.com/watch?v=hWR_iMyCdYE"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "انا مش فاهم حد - حمو الطيخا 2026 - توزيع ماندو العالمى - Hamo Eltekha - Ana Mesh Fahem Had",
-          "channel": "حمو الطيخا - Hamo Eltekha",
-          "category_id": "10",
-          "views": "46219",
-          "likes": "2685",
-          "comments": "251",
-          "published_at": "2026-12-17T16:00:10Z",
-          "url": "https://www.youtube.com/watch?v=aZ_WELUhgKE"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
-          "channel": "Warner Bros.",
-          "category_id": "1",
-          "views": "17695890",
-          "likes": "344818",
-          "comments": "23513",
-          "published_at": "2026-12-14T17:00:32Z",
-          "url": "https://www.youtube.com/watch?v=xzusELQ8lJU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "فتحت بكج مانشستر يونايتد الاسطوري🤯عودة الفتى الذهبي الانجليزي🔥 |efootbal 2027",
-          "channel": "TONY GAMING",
-          "category_id": "20",
-          "views": "234076",
-          "likes": "15739",
-          "comments": "535",
-          "published_at": "2026-12-17T19:29:46Z",
-          "url": "https://www.youtube.com/watch?v=Ad_FgT7GOjQ"
         },
         {
           "source": "youtube_trending_eg",
           "title": "ارمي الحديدة يافريدة ( انا مش ماسك علي ايدي حاجة ) مصطفي الجن و هادي الصغير - توزيع امجد الجوكر",
           "channel": "Mostafa Elgen - مصطفى الجن",
           "category_id": "10",
-          "views": "14086",
-          "likes": "417",
-          "comments": "7",
+          "views": "17771",
+          "likes": "465",
+          "comments": "11",
           "published_at": "2026-12-18T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=fdBMNBaURYQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Winterfest 2026 | Gameplay Trailer",
+          "channel": "Fortnite",
+          "category_id": "20",
+          "views": "240233",
+          "likes": "7543",
+          "comments": "480",
+          "published_at": "2026-12-17T11:00:27Z",
+          "url": "https://www.youtube.com/watch?v=M6yf0So6L34"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "الجدة الشريرة جراني مخبيه مقبرة سرية فى منزلها | Granny !! 😱😭",
+          "channel": "EstubeGaming",
+          "category_id": "20",
+          "views": "61436",
+          "likes": "1963",
+          "comments": "97",
+          "published_at": "2026-12-18T18:33:15Z",
+          "url": "https://www.youtube.com/watch?v=2_kbfqBY094"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "ارمي الحديدة يافريدة ( انا مش ماسك علي ايدي حاجة )",
+          "channel": "مصطفي الجن وهادي الصغير - تيم الابداع - Topic",
+          "category_id": "10",
+          "views": "9530",
+          "likes": "149",
+          "comments": "0",
+          "published_at": "2026-12-18T16:00:37Z",
+          "url": "https://www.youtube.com/watch?v=SlUcgoJBo70"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+          "channel": "Warner Bros.",
+          "category_id": "1",
+          "views": "17918587",
+          "likes": "346368",
+          "comments": "23595",
+          "published_at": "2026-12-14T17:00:32Z",
+          "url": "https://www.youtube.com/watch?v=xzusELQ8lJU"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "كسرت جبل جليد ضخم عشان أنقذ الماموس المتجمد لمليارات السنين! 🧊😱",
+          "channel": "Mkamel GG",
+          "category_id": "20",
+          "views": "48153",
+          "likes": "2532",
+          "comments": "73",
+          "published_at": "2026-12-18T16:48:04Z",
+          "url": "https://www.youtube.com/watch?v=I-y_QKrlrqQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "انا مش فاهم حد - حمو الطيخا 2026 - توزيع ماندو العالمى - Hamo Eltekha - Ana Mesh Fahem Had",
+          "channel": "حمو الطيخا - Hamo Eltekha",
+          "category_id": "10",
+          "views": "49755",
+          "likes": "2787",
+          "comments": "252",
+          "published_at": "2026-12-17T16:00:10Z",
+          "url": "https://www.youtube.com/watch?v=aZ_WELUhgKE"
         },
         {
           "source": "youtube_trending_eg",
           "title": "قفلنا الباكدج الجديد بـ 35 ألف UC! 🔥😂 | PUBG MOBILE",
           "channel": "GhNewa",
           "category_id": "20",
-          "views": "48521",
-          "likes": "1704",
-          "comments": "31",
+          "views": "56402",
+          "likes": "1859",
+          "comments": "32",
           "published_at": "2026-12-18T11:00:29Z",
           "url": "https://www.youtube.com/watch?v=jTTOwnr4s6Q"
         },
@@ -220,131 +253,98 @@
           "title": "عمر كمال - دلوعة الجيل (من ألبوم سبنا بعض ليه) 2027",
           "channel": "Omar Kamal",
           "category_id": "10",
-          "views": "336360",
-          "likes": "1550",
-          "comments": "205",
+          "views": "353175",
+          "likes": "1621",
+          "comments": "226",
           "published_at": "2026-12-16T15:59:13Z",
           "url": "https://www.youtube.com/watch?v=ov5k7MzwkSs"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "كسرت جبل جليد ضخم عشان أنقذ الماموس المتجمد لمليارات السنين! 🧊😱",
-          "channel": "Mkamel GG",
+          "title": "فتحت بكج مانشستر يونايتد الاسطوري🤯عودة الفتى الذهبي الانجليزي🔥 |efootbal 2027",
+          "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "37388",
-          "likes": "2093",
-          "comments": "60",
-          "published_at": "2026-12-18T16:48:04Z",
-          "url": "https://www.youtube.com/watch?v=I-y_QKrlrqQ"
+          "views": "246100",
+          "likes": "16077",
+          "comments": "541",
+          "published_at": "2026-12-17T19:29:46Z",
+          "url": "https://www.youtube.com/watch?v=Ad_FgT7GOjQ"
         },
         {
           "source": "youtube_trending_eg",
           "title": "وحش الدواير",
           "channel": "Release - Topic",
           "category_id": "10",
-          "views": "25883",
-          "likes": "228",
+          "views": "27450",
+          "likes": "237",
           "comments": "0",
           "published_at": "2026-12-15T10:02:34Z",
           "url": "https://www.youtube.com/watch?v=b6Ui4Lyce54"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "عوده حدث الشتاء مع اقوي تفجير بكدجات🤯(جبت البرازيلي🇧🇷)",
-          "channel": "HikaSIU",
+          "title": "أخطر مهمة في روبلوكس: الطريق إلى المنطقة 51 😱 | road to area 51 roblox",
+          "channel": "يوميات عبده ماندو _ Abdo Mando",
           "category_id": "20",
-          "views": "257851",
-          "likes": "12358",
-          "comments": "614",
-          "published_at": "2026-12-17T15:20:16Z",
-          "url": "https://www.youtube.com/watch?v=1B39zkQDvj0"
+          "views": "39454",
+          "likes": "1577",
+          "comments": "50",
+          "published_at": "2026-12-18T18:30:19Z",
+          "url": "https://www.youtube.com/watch?v=qTro2GgdPhY"
         },
         {
           "source": "youtube_trending_eg",
           "title": "شوفتك علي حقيقتك ( نلغي الاولاني ) حمو المرشدي 2027 - توزيع اشرف مزيكا",
           "channel": "Hamo ELMorshdy - حمو المرشدي",
           "category_id": "10",
-          "views": "163114",
-          "likes": "3089",
-          "comments": "325",
+          "views": "173179",
+          "likes": "3211",
+          "comments": "327",
           "published_at": "2026-12-16T14:00:09Z",
           "url": "https://www.youtube.com/watch?v=1HHNXOEOXpI"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "الجدة الشريرة جراني مخبيه مقبرة سرية فى منزلها | Granny !! 😱😭",
-          "channel": "EstubeGaming",
+          "title": "أطول سلم مقالب | TROLL Hug Stairs !! 😭🤣",
+          "channel": "Solom",
           "category_id": "20",
-          "views": "40256",
-          "likes": "1557",
-          "comments": "85",
-          "published_at": "2026-12-18T18:33:15Z",
-          "url": "https://www.youtube.com/watch?v=2_kbfqBY094"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "الكارت هنا واحد ( كل الحصنه دكت ) مصطفي الجن و احمد موزه و هادي الصغير - توزيع دولسي برودكشن",
-          "channel": "مصطفي الجن و هادي الصغير - تيم الابداع",
-          "category_id": "10",
-          "views": "299104",
-          "likes": "3702",
-          "comments": "88",
-          "published_at": "2026-12-15T16:00:08Z",
-          "url": "https://www.youtube.com/watch?v=FYUJNXkPhqs"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "ماين كرافت : تحولت الي شيطان بسبب صديقي وانتقمت من كل شيء في العالم ( قتلت كل شيء بضربة واحدة ).!!؟؟",
-          "channel": "احمد - ستورم",
-          "category_id": "20",
-          "views": "23547",
-          "likes": "1147",
-          "comments": "48",
-          "published_at": "2026-12-18T14:30:05Z",
-          "url": "https://www.youtube.com/watch?v=iygy9TVBM2s"
+          "views": "33114",
+          "likes": "868",
+          "comments": "30",
+          "published_at": "2026-12-18T18:49:57Z",
+          "url": "https://www.youtube.com/watch?v=7zXXj3hOiUM"
         },
         {
           "source": "youtube_trending_eg",
           "title": "NASSER - KARHAK WALAKEN | ناصر - كارهك ولكن",
           "channel": "Nasser",
           "category_id": "10",
-          "views": "37842",
-          "likes": "1649",
-          "comments": "139",
+          "views": "40709",
+          "likes": "1713",
+          "comments": "138",
           "published_at": "2026-12-17T15:30:10Z",
           "url": "https://www.youtube.com/watch?v=DLyWpL6TWUM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "جربت جميع لاعبين بكج الايبك المجاني! 🤯🔥 مين يستحق الاختيار؟🤔 eFootball 2027",
-          "channel": "MO WALEED - مو وليد",
+          "title": "عوده حدث الشتاء مع اقوي تفجير بكدجات🤯(جبت البرازيلي🇧🇷)",
+          "channel": "HikaSIU",
           "category_id": "20",
-          "views": "109223",
-          "likes": "5612",
-          "comments": "204",
-          "published_at": "2026-12-18T13:03:33Z",
-          "url": "https://www.youtube.com/watch?v=HNdAM5IJQkA"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Al Shami - Eja el Leil [Official Lyric Video] (2026) / الشامي - إجا الليل",
-          "channel": "Al Shami - الشامي",
-          "category_id": "10",
-          "views": "3594154",
-          "likes": "90916",
-          "comments": "14311",
-          "published_at": "2026-12-15T15:00:08Z",
-          "url": "https://www.youtube.com/watch?v=bjgcPUIGkes"
+          "views": "274987",
+          "likes": "12772",
+          "comments": "640",
+          "published_at": "2026-12-17T15:20:16Z",
+          "url": "https://www.youtube.com/watch?v=1B39zkQDvj0"
         }
       ]
     },
     {
-      "collected_at": "2026-12-19T11:43:53.110151+00:00",
+      "collected_at": "2026-12-19T16:48:07.066671+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-19T11:43:53.422529+00:00",
+      "collected_at": "2026-12-19T16:48:07.363816+00:00",
       "platform": "tiktok",
       "items": []
     }
