@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-21T04:52:08.685858+00:00",
+  "generated_at": "2026-12-21T14:42:23.816044+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-21T04:52:09.072722+00:00",
+      "collected_at": "2026-12-21T14:42:24.170838+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "مصطفى أحمد شوبير",
-          "traffic": "200000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "أذكار الصباح",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "محمد طارق",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "الفجر اليوم",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "neel nanda",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "شتاء",
+          "term": "المغرب",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "ميسي",
+          "term": "اذان المغرب اليوم",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "كأس السوبر المصري",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "al-riyadh vs al-hilal",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "deportivo de la coruna vs real madrid standings",
-          "traffic": "5000+"
+          "term": "الرياض ضد الهلال",
+          "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "منتصر الزيات",
+          "term": "أرز",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "نادي سيراميكا كليوباترا لكرة القدم",
-          "traffic": "100+"
+          "term": "وزير التعليم",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "أوبن أيه آي",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "كهرباء",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "صدام حفتر",
+          "traffic": "200+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-21T04:52:09.273734+00:00",
+      "collected_at": "2026-12-21T14:42:24.362077+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "الحسن عادل - مات [2026] | Alhassan Adel - Maat",
           "channel": "Alhassan adel ",
           "category_id": "10",
-          "views": "155513",
-          "likes": "13770",
-          "comments": "2482",
+          "views": "199670",
+          "likes": "15963",
+          "comments": "2767",
           "published_at": "2026-12-20T14:00:07Z",
           "url": "https://www.youtube.com/watch?v=MlNrGc0oPGI"
         },
@@ -77,9 +77,9 @@
           "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
           "channel": "MAPPA CHANNEL",
           "category_id": "1",
-          "views": "6978857",
-          "likes": "226169",
-          "comments": "7142",
+          "views": "7941178",
+          "likes": "242815",
+          "comments": "7543",
           "published_at": "2026-12-20T03:29:35Z",
           "url": "https://www.youtube.com/watch?v=FN42T38Ok4k"
         },
@@ -88,9 +88,9 @@
           "title": "المستفز| وقعت مع عريس الجنة | ستريم سنايب",
           "channel": "مستفز / Mostafz",
           "category_id": "20",
-          "views": "82924",
-          "likes": "8612",
-          "comments": "505",
+          "views": "134824",
+          "likes": "12631",
+          "comments": "604",
           "published_at": "2026-12-20T20:12:19Z",
           "url": "https://www.youtube.com/watch?v=rreiZNOpiCw"
         },
@@ -99,9 +99,9 @@
           "title": "MOHAMED RAMADAN & ZIAD ZAZA - GUCCI ( MUSIC VIDEO ) / محمد رمضان وزياد ظاظا - جوتشي",
           "channel": "Mohamed Ramadan I محمد رمضان",
           "category_id": "10",
-          "views": "655522",
-          "likes": "15300",
-          "comments": "1375",
+          "views": "984681",
+          "likes": "14924",
+          "comments": "1423",
           "published_at": "2026-12-19T22:01:00Z",
           "url": "https://www.youtube.com/watch?v=yXoSavC5p8k"
         },
@@ -110,9 +110,9 @@
           "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
           "channel": "ONE PIECE Official - ENG",
           "category_id": "1",
-          "views": "2469086",
-          "likes": "57025",
-          "comments": "2015",
+          "views": "3060702",
+          "likes": "66487",
+          "comments": "2239",
           "published_at": "2026-12-20T08:45:06Z",
           "url": "https://www.youtube.com/watch?v=civowa4OAF8"
         },
@@ -121,86 +121,86 @@
           "title": "أكتر ميمز مضحكة في النت 😂 (نسخة القرد الشرير😱)",
           "channel": "Mkamel GG",
           "category_id": "20",
-          "views": "38895",
-          "likes": "1810",
-          "comments": "191",
+          "views": "52958",
+          "likes": "2468",
+          "comments": "255",
           "published_at": "2026-12-20T16:00:21Z",
           "url": "https://www.youtube.com/watch?v=L9ZCl45cvqY"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "MARWAN MOUSSA - WATHA2EQY | مروان موسى - وثائقي",
-          "channel": "Marwan Moussa",
-          "category_id": "10",
-          "views": "134472",
-          "likes": "8188",
-          "comments": "685",
-          "published_at": "2026-12-19T17:00:49Z",
-          "url": "https://www.youtube.com/watch?v=uyfNcPdM-Fs"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Kagurabachi | Official Trailer | Crunchyroll",
-          "channel": "Crunchyroll",
-          "category_id": "1",
-          "views": "3530637",
-          "likes": "90751",
-          "comments": "2631",
-          "published_at": "2026-12-19T04:44:44Z",
-          "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "جربت لاعبين البكج المجاني الجديد🤯عودة الفيلسوف الذهبي🔥 |efootbal 2027",
-          "channel": "TONY GAMING",
-          "category_id": "20",
-          "views": "256612",
-          "likes": "14189",
-          "comments": "354",
-          "published_at": "2026-12-19T19:52:02Z",
-          "url": "https://www.youtube.com/watch?v=qYrrLDsC2pQ"
         },
         {
           "source": "youtube_trending_eg",
           "title": "استارت جيم ( انا عندي كلب وسميتو دنجر - باتمان ف بحر خيانه غرقان ) حمو المرشدي - توزيع اشرف مزيكا",
           "channel": "Hamo ELMorshdy - حمو المرشدي",
           "category_id": "10",
-          "views": "34650",
-          "likes": "1340",
-          "comments": "247",
+          "views": "45078",
+          "likes": "1527",
+          "comments": "260",
           "published_at": "2026-12-20T14:00:07Z",
           "url": "https://www.youtube.com/watch?v=ZnSsC2BuYgQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Kagurabachi | Official Trailer | Crunchyroll",
+          "channel": "Crunchyroll",
+          "category_id": "1",
+          "views": "3765532",
+          "likes": "94433",
+          "comments": "2740",
+          "published_at": "2026-12-19T04:44:44Z",
+          "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "وصوووول زلاتان إبراهيموفيتش وآخرون 🥶😱🔥 اللعبة دي أنا سلطانهاااا 👑☝️🔥 | eFootball 2027",
+          "channel": "JIGGSo_ar",
+          "category_id": "20",
+          "views": "27401",
+          "likes": "3857",
+          "comments": "691",
+          "published_at": "2026-12-21T10:48:40Z",
+          "url": "https://www.youtube.com/watch?v=xlV5SAfAFFU"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "MARWAN MOUSSA - WATHA2EQY | مروان موسى - وثائقي",
+          "channel": "Marwan Moussa",
+          "category_id": "10",
+          "views": "146337",
+          "likes": "8612",
+          "comments": "695",
+          "published_at": "2026-12-19T17:00:49Z",
+          "url": "https://www.youtube.com/watch?v=uyfNcPdM-Fs"
         },
         {
           "source": "youtube_trending_eg",
           "title": "التريلر الرسمي لفيلم ممسوس | تركي آل الشيخ",
           "channel": "Mix Store",
           "category_id": "22",
-          "views": "14031",
-          "likes": "186",
-          "comments": "10",
+          "views": "17021",
+          "likes": "233",
+          "comments": "12",
           "published_at": "2026-12-16T16:23:33Z",
           "url": "https://www.youtube.com/watch?v=TBW0pU4SiD8"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "دمرنا بطوله الاستريمرز ب22 كيل في الروم الرابعة 🔥💀#2 |  PUBG MOBILE",
-          "channel": "LiveSa3dola ",
+          "title": "تفجير بكج مهاجمين الاندية الاوروبية🤯و عودة سلطان اللعبة من جديد🔥| efootball 2027",
+          "channel": "كابتن ماجد Gaming",
           "category_id": "20",
-          "views": "32681",
-          "likes": "1094",
-          "comments": "30",
-          "published_at": "2026-12-20T15:00:11Z",
-          "url": "https://www.youtube.com/watch?v=2HYDIu-yj4k"
+          "views": "66844",
+          "likes": "6014",
+          "comments": "228",
+          "published_at": "2026-12-21T06:43:16Z",
+          "url": "https://www.youtube.com/watch?v=SYgnKqxCSsc"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Bessan Ismail - Sadouni (Official Music Video) | بيسان اسماعيل - صادوني",
           "channel": "Bessan Ismail Music",
           "category_id": "10",
-          "views": "2680089",
-          "likes": "77621",
-          "comments": "16527",
+          "views": "2843872",
+          "likes": "82399",
+          "comments": "17150",
           "published_at": "2026-12-19T15:00:09Z",
           "url": "https://www.youtube.com/watch?v=H2xENQAZHRo"
         },
@@ -209,142 +209,142 @@
           "title": "Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept",
           "channel": "Trailer Piercer ",
           "category_id": "1",
-          "views": "2464654",
-          "likes": "23046",
-          "comments": "354",
+          "views": "2776019",
+          "likes": "25460",
+          "comments": "390",
           "published_at": "2026-12-17T13:05:58Z",
           "url": "https://www.youtube.com/watch?v=TBM17fwnp3U"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "دخلت غابه عملاقه للبحث عن اكبر مخلوقات الغابه واصتيادها (لعبه بتعلمك الصيد )😱 | How to Hunt",
-          "channel": "Abdo Mando - عبده ماندو",
+          "title": "دمرنا بطوله الاستريمرز ب22 كيل في الروم الرابعة 🔥💀#2 |  PUBG MOBILE",
+          "channel": "LiveSa3dola ",
           "category_id": "20",
-          "views": "27536",
-          "likes": "1486",
-          "comments": "108",
-          "published_at": "2026-12-20T16:05:39Z",
-          "url": "https://www.youtube.com/watch?v=dfeX9NKc3BQ"
+          "views": "42143",
+          "likes": "1304",
+          "comments": "33",
+          "published_at": "2026-12-20T15:00:11Z",
+          "url": "https://www.youtube.com/watch?v=2HYDIu-yj4k"
         },
         {
           "source": "youtube_trending_eg",
           "title": "يا عيال فرافير ( انا جوه مربع اموت ) عصام صاصا الكروان - توزيع امجد الجوكر Official Video",
           "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "258412",
-          "likes": "7022",
-          "comments": "718",
+          "views": "274309",
+          "likes": "7216",
+          "comments": "725",
           "published_at": "2026-12-18T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=Au4Y8eDiXsM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "فريت العالم بالكرفان ! ",
-          "channel": "صالح - oPiiLz",
-          "category_id": "24",
-          "views": "823083",
-          "likes": "41636",
-          "comments": "1662",
-          "published_at": "2026-12-20T10:00:34Z",
-          "url": "https://www.youtube.com/watch?v=HwvbEMWFXc4"
+          "title": "دخلت غابه عملاقه للبحث عن اكبر مخلوقات الغابه واصتيادها (لعبه بتعلمك الصيد )😱 | How to Hunt",
+          "channel": "Abdo Mando - عبده ماندو",
+          "category_id": "20",
+          "views": "39009",
+          "likes": "1895",
+          "comments": "130",
+          "published_at": "2026-12-20T16:05:39Z",
+          "url": "https://www.youtube.com/watch?v=dfeX9NKc3BQ"
         },
         {
           "source": "youtube_trending_eg",
           "title": "أنا بعشقك",
           "channel": "Nostalgia Tarab - Topic",
           "category_id": "10",
-          "views": "16197",
-          "likes": "132",
+          "views": "27527",
+          "likes": "196",
           "comments": "0",
           "published_at": "2026-12-16T10:54:11Z",
           "url": "https://www.youtube.com/watch?v=lIe8RO0xPoE"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "ماين كرافت: اكتشاف كوكب القطة الراقصة العملاقة وأسرار مرعبة مع ستورم!! 🔥😱",
-          "channel": "Mkamel",
+          "title": "جربت لاعبين البكج المجاني الجديد🤯عودة الفيلسوف الذهبي🔥 |efootbal 2027",
+          "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "68902",
-          "likes": "4213",
-          "comments": "74",
-          "published_at": "2026-12-19T17:15:25Z",
-          "url": "https://www.youtube.com/watch?v=rhgswuZja_0"
+          "views": "275439",
+          "likes": "14662",
+          "comments": "361",
+          "published_at": "2026-12-19T19:52:02Z",
+          "url": "https://www.youtube.com/watch?v=qYrrLDsC2pQ"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Ziad Ayman - Zat Yawm (One Day) | زياد أيمن - ذات يوم",
           "channel": "Ziad Ayman | زياد أيمن",
           "category_id": "10",
-          "views": "9338",
-          "likes": "844",
-          "comments": "191",
+          "views": "14959",
+          "likes": "1080",
+          "comments": "235",
           "published_at": "2026-12-20T18:00:06Z",
           "url": "https://www.youtube.com/watch?v=hNOWsuykiTk"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "مروان و اصلانو هربو من رجل البيتزا",
+          "title": "تحولت الى سبونج بوب فى لعبة الجار 😱 Hello Neighbor",
           "channel": "Ahmed Aslan",
           "category_id": "20",
-          "views": "49970",
-          "likes": "555",
-          "comments": "3",
-          "published_at": "2026-12-19T15:56:13Z",
-          "url": "https://www.youtube.com/watch?v=yMKrl085eSU"
+          "views": "7703",
+          "likes": "153",
+          "comments": "11",
+          "published_at": "2026-12-21T10:00:10Z",
+          "url": "https://www.youtube.com/watch?v=EiQOXk67_60"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Attar - Zeint El Ghadarin | Official Music Video - 2026 | عطار - زينة الغدارين",
+          "channel": "Attar - عطار",
+          "category_id": "10",
+          "views": "15419",
+          "likes": "604",
+          "comments": "34",
+          "published_at": "2026-12-20T16:00:09Z",
+          "url": "https://www.youtube.com/watch?v=Ff7Ef_83YsQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "فيلم روبلوكس : لو قدرت تتحكم فى موشر الخوف وخليتة صفر..تفتكر هتقدر تعمل اي؟!🔥😱لوفى ضد مناتو",
+          "channel": "Migo9",
+          "category_id": "20",
+          "views": "23445",
+          "likes": "1086",
+          "comments": "173",
+          "published_at": "2026-12-21T01:29:26Z",
+          "url": "https://www.youtube.com/watch?v=zeV92zk5PiY"
         },
         {
           "source": "youtube_trending_eg",
           "title": "تامر عاشور - نزلت اتمشت لايف - حفلة الكويت ٢٠٢٦",
           "channel": "Tamer Ashour",
           "category_id": "10",
-          "views": "17061",
-          "likes": "432",
-          "comments": "35",
+          "views": "21995",
+          "likes": "512",
+          "comments": "38",
           "published_at": "2026-12-20T15:37:40Z",
           "url": "https://www.youtube.com/watch?v=LJLGTXi1qkk"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "الطفل الشرير رجع وانتقم مني في الكريسماس | The Baby In Yellow !! 😱🎄",
-          "channel": "EstubeGaming",
-          "category_id": "20",
-          "views": "24992",
-          "likes": "1027",
-          "comments": "90",
-          "published_at": "2026-12-20T14:24:31Z",
-          "url": "https://www.youtube.com/watch?v=1jcYXQeowOs"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Tamer Hosny & Adam - Ya Helou (Live from Kuwait) / تامر حسني وآدم - يا حلو (من حفل الكويت)",
-          "channel": "Tamer Hosny",
-          "category_id": "10",
-          "views": "879259",
-          "likes": "13123",
-          "comments": "1032",
-          "published_at": "2026-12-18T13:45:19Z",
-          "url": "https://www.youtube.com/watch?v=4fAEEHcrsQw"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "اجرت مدربي الجديد ام كامل لمدة 24 ساعة داخل اكبر جيم في روبلوكس! 💀😂",
-          "channel": "احمد - ستورم",
-          "category_id": "20",
-          "views": "20533",
-          "likes": "1041",
-          "comments": "32",
-          "published_at": "2026-12-20T14:30:05Z",
-          "url": "https://www.youtube.com/watch?v=0PLk1UO6lu8"
+          "title": "فريت العالم بالكرفان ! ",
+          "channel": "صالح - oPiiLz",
+          "category_id": "24",
+          "views": "1034858",
+          "likes": "47687",
+          "comments": "1939",
+          "published_at": "2026-12-20T10:00:34Z",
+          "url": "https://www.youtube.com/watch?v=HwvbEMWFXc4"
         }
       ]
     },
     {
-      "collected_at": "2026-12-21T04:52:09.274455+00:00",
+      "collected_at": "2026-12-21T14:42:24.362928+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-21T04:52:09.645801+00:00",
+      "collected_at": "2026-12-21T14:42:24.697742+00:00",
       "platform": "tiktok",
       "items": []
     }
