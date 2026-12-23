@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-22T22:51:57.853023+00:00",
+  "generated_at": "2026-12-23T05:30:05.078875+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-22T22:51:58.025966+00:00",
+      "collected_at": "2026-12-23T05:30:05.239761+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "inter milan",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "harry potter",
+          "term": "شيرين",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "supercoppa italiana",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "عمرو قلاوة",
-          "traffic": "1000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "ramesses ii",
+          "term": "وزارة البيئة",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "بلوزداد ضد شبيبة القبائل",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "kuwait",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "barnet vs leicester city",
+          "term": "محمد صلاح عربي",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "كاظم الساهر",
+          "term": "حسام حسن",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "اذان الفجر",
+          "traffic": "20000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "هيئة الارصاد الجوية حالة الطقس",
+          "traffic": "100000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "clint eastwood",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "سيد مراد",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "الإنتر ضد لاتسيو",
-          "traffic": "5000+"
+          "term": "كامل الوزير",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "المريخ",
+          "traffic": "100+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-22T22:51:58.164415+00:00",
+      "collected_at": "2026-12-23T05:30:05.357488+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "رقم واحد اسمى (  بقيت المونستر بقيت بطلها - قصه نجاحي انا مستغربها ) حمو المرشدي - توزيع حمو التيفا",
           "channel": "Hamo ELMorshdy - حمو المرشدي",
           "category_id": "10",
-          "views": "45689",
-          "likes": "1650",
-          "comments": "504",
+          "views": "65850",
+          "likes": "1856",
+          "comments": "513",
           "published_at": "2026-12-22T14:25:00Z",
           "url": "https://www.youtube.com/watch?v=S0Y1dI6fR3g"
         },
@@ -77,9 +77,9 @@
           "title": "Lee Know \"KNOW\" Trailer",
           "channel": "JYP Entertainment",
           "category_id": "10",
-          "views": "1032147",
-          "likes": "216476",
-          "comments": "13848",
+          "views": "1341511",
+          "likes": "246641",
+          "comments": "14964",
           "published_at": "2026-12-22T15:00:02Z",
           "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ"
         },
@@ -88,31 +88,31 @@
           "title": "عشت 365 يوم كحارس مرمى (بالمنظور الأول)",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "501272",
-          "likes": "23630",
-          "comments": "612",
+          "views": "593717",
+          "likes": "25821",
+          "comments": "651",
           "published_at": "2026-12-22T13:25:03Z",
           "url": "https://www.youtube.com/watch?v=1t3ODCBSXKs"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "اعمل عبيط وخش نام",
-          "channel": "السلطان - Topic",
+          "title": "اعمل عبيط وخش نام (وقعت بس هقوم هقوم) - السلطان وأمينه | (Official Video)",
+          "channel": "السلطان",
           "category_id": "10",
-          "views": "57809",
-          "likes": "1350",
-          "comments": "1",
-          "published_at": "2026-12-21T20:37:13Z",
-          "url": "https://www.youtube.com/watch?v=OUI6dUey6qc"
+          "views": "40491",
+          "likes": "1171",
+          "comments": "45",
+          "published_at": "2026-12-22T17:00:25Z",
+          "url": "https://www.youtube.com/watch?v=OqNa4PWgs4g"
         },
         {
           "source": "youtube_trending_eg",
           "title": "The Legend of Zelda – Official Trailer",
           "channel": "Nintendo of America",
           "category_id": "1",
-          "views": "7856077",
-          "likes": "276976",
-          "comments": "26365",
+          "views": "10649264",
+          "likes": "322133",
+          "comments": "29869",
           "published_at": "2026-12-22T14:07:52Z",
           "url": "https://www.youtube.com/watch?v=nij2SeF120M"
         },
@@ -121,9 +121,9 @@
           "title": "جربت لعبه خناقات الشوارع المصريه 🤣🩴 ٣ العاب مصرية رهيبة",
           "channel": "LeOniDeS - مروان ريحان",
           "category_id": "20",
-          "views": "79287",
-          "likes": "4499",
-          "comments": "235",
+          "views": "122757",
+          "likes": "5459",
+          "comments": "269",
           "published_at": "2026-12-22T15:15:39Z",
           "url": "https://www.youtube.com/watch?v=aIyo8hL1dtU"
         },
@@ -132,9 +132,9 @@
           "title": "MARWAN MOUSSA -  DOKKAN SHEHATA FLOW| مروان موسى - فلو دكان شحاتة ",
           "channel": "Marwan Moussa",
           "category_id": "10",
-          "views": "50995",
-          "likes": "3538",
-          "comments": "375",
+          "views": "75061",
+          "likes": "4198",
+          "comments": "409",
           "published_at": "2026-12-22T16:56:30Z",
           "url": "https://www.youtube.com/watch?v=o7OA9cAX1ro"
         },
@@ -143,9 +143,9 @@
           "title": "الإعلان الرسمي لفيلم ممسوس | في السينما ٧ يناير",
           "channel": "Orient Films - أفلام أورينت",
           "category_id": "1",
-          "views": "4057",
-          "likes": "65",
-          "comments": "4",
+          "views": "4636",
+          "likes": "68",
+          "comments": "7",
           "published_at": "2026-12-21T13:35:59Z",
           "url": "https://www.youtube.com/watch?v=_ushxeDT0qc"
         },
@@ -154,9 +154,9 @@
           "title": "تسريبات خطيرة من كونامي عن احداث رأس السنة 🔥🤯 مرادونا وبكج الشوتايم المجاني 😱|efootball 2027",
           "channel": "من بره التمنتاشر",
           "category_id": "26",
-          "views": "114263",
-          "likes": "8376",
-          "comments": "347",
+          "views": "134051",
+          "likes": "8907",
+          "comments": "363",
           "published_at": "2026-12-22T13:19:09Z",
           "url": "https://www.youtube.com/watch?v=By-8iCtY4ME"
         },
@@ -165,8 +165,8 @@
           "title": "رد الغلط بالغلط ( هاتو المليح عندكو ) مصطفي الجن و هادي الصغير - توزيع امجد الجوكر",
           "channel": "مصطفي الجن و هادي الصغير - تيم الابداع",
           "category_id": "10",
-          "views": "10513",
-          "likes": "366",
+          "views": "16552",
+          "likes": "455",
           "comments": "25",
           "published_at": "2026-12-22T16:00:09Z",
           "url": "https://www.youtube.com/watch?v=m4ySfCDEmRo"
@@ -176,9 +176,9 @@
           "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
           "channel": "MAPPA CHANNEL",
           "category_id": "1",
-          "views": "10319412",
-          "likes": "284487",
-          "comments": "8263",
+          "views": "10641387",
+          "likes": "290113",
+          "comments": "8364",
           "published_at": "2026-12-20T03:29:35Z",
           "url": "https://www.youtube.com/watch?v=FN42T38Ok4k"
         },
@@ -187,164 +187,164 @@
           "title": "وجدت باندا من المستقبل سنة 2030 في لعبة الدب الخارق Super Bear Adventure!! 😨😱",
           "channel": "Mkamel GG",
           "category_id": "20",
-          "views": "53456",
-          "likes": "2182",
-          "comments": "59",
+          "views": "62183",
+          "likes": "2355",
+          "comments": "62",
           "published_at": "2026-12-22T15:30:25Z",
           "url": "https://www.youtube.com/watch?v=ksB0-0z-9pU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "الحسن عادل - مات [2026] | Alhassan Adel - Maat",
-          "channel": "Alhassan adel ",
-          "category_id": "10",
-          "views": "370796",
-          "likes": "20679",
-          "comments": "3406",
-          "published_at": "2026-12-20T14:00:07Z",
-          "url": "https://www.youtube.com/watch?v=MlNrGc0oPGI"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
-          "channel": "ONE PIECE Official - ENG",
-          "category_id": "1",
-          "views": "4298254",
-          "likes": "83925",
-          "comments": "2547",
-          "published_at": "2026-12-20T08:45:06Z",
-          "url": "https://www.youtube.com/watch?v=civowa4OAF8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "انا والسلطان ابراهيموفيتش في الديفجن🤯ثنائية التاريخ🔥 |efootbal 2027",
-          "channel": "TONY GAMING",
-          "category_id": "20",
-          "views": "289906",
-          "likes": "19096",
-          "comments": "791",
-          "published_at": "2026-12-21T13:43:09Z",
-          "url": "https://www.youtube.com/watch?v=gucfUuKoYzs"
         },
         {
           "source": "youtube_trending_eg",
           "title": "عشت زي الديب ( قولي ساب اكدبي وقولي انه خاب ) كريم كرستيانو و نور التوت - توزيع فيجو الدخلاوي",
           "channel": "كريم كرستيانو - karim Cristiano",
           "category_id": "10",
-          "views": "39247",
-          "likes": "1221",
+          "views": "44837",
+          "likes": "1284",
           "comments": "79",
           "published_at": "2026-12-21T16:00:09Z",
           "url": "https://www.youtube.com/watch?v=Ea7EZqvUweg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Kagurabachi | Official Trailer | Crunchyroll",
-          "channel": "Crunchyroll",
+          "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
+          "channel": "ONE PIECE Official - ENG",
           "category_id": "1",
-          "views": "4704234",
-          "likes": "109546",
-          "comments": "3031",
-          "published_at": "2026-12-19T04:44:44Z",
-          "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-          "channel": "Gamer Robot",
-          "category_id": "20",
-          "views": "5319269",
-          "likes": "200970",
-          "comments": "42583",
-          "published_at": "2026-12-22T03:00:09Z",
-          "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "قانون الذئاب ( خليك سلاح في وش اللي يبقي بادي ) محمد البصيلي - توزيع احمد لوزه Official Video",
-          "channel": "محمد البصيلي - Mohamed Elbosely",
-          "category_id": "10",
-          "views": "44915",
-          "likes": "1291",
-          "comments": "106",
-          "published_at": "2026-12-21T16:00:28Z",
-          "url": "https://www.youtube.com/watch?v=nJlpZ8MeUIY"
+          "views": "4367756",
+          "likes": "84933",
+          "comments": "2566",
+          "published_at": "2026-12-20T08:45:06Z",
+          "url": "https://www.youtube.com/watch?v=civowa4OAF8"
         },
         {
           "source": "youtube_trending_eg",
           "title": "من الصفر #19 هل ينفجر الحظ علي تشافي🤯مع رحلة الوصول لديفيجن ون🔥|efootball 2027",
           "channel": "كابتن ماجد Gaming",
           "category_id": "20",
-          "views": "75743",
-          "likes": "7053",
-          "comments": "321",
+          "views": "91854",
+          "likes": "7565",
+          "comments": "327",
           "published_at": "2026-12-22T14:15:03Z",
           "url": "https://www.youtube.com/watch?v=1wHcplBaWvE"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "كليب ذكريات ( وليه بيوحشونا رغم ان فاتونا للعذاب رمونا ) جودى الليبيه 2027 - Gody ELlibya - Zekryat",
-          "channel": "جودي الليبيه - Gody Ellibya",
+          "title": "الحسن عادل - مات [2026] | Alhassan Adel - Maat",
+          "channel": "Alhassan adel ",
           "category_id": "10",
-          "views": "8112",
-          "likes": "435",
-          "comments": "27",
-          "published_at": "2026-12-22T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=5odnWxE28rM"
+          "views": "382296",
+          "likes": "20907",
+          "comments": "3429",
+          "published_at": "2026-12-20T14:00:07Z",
+          "url": "https://www.youtube.com/watch?v=MlNrGc0oPGI"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Kagurabachi | Official Trailer | Crunchyroll",
+          "channel": "Crunchyroll",
+          "category_id": "1",
+          "views": "4895025",
+          "likes": "112080",
+          "comments": "3076",
+          "published_at": "2026-12-19T04:44:44Z",
+          "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I"
         },
         {
           "source": "youtube_trending_eg",
           "title": "ماين كرافت : أم كامل عملي مفاجأة في البلوكة الواحدة واكتشفت مكان سمسمة السري (البلوكة الواحدة #3) 🔥",
           "channel": "احمد - ستورم",
           "category_id": "20",
-          "views": "19345",
-          "likes": "1736",
+          "views": "24615",
+          "likes": "1924",
           "comments": "68",
           "published_at": "2026-12-22T14:30:12Z",
           "url": "https://www.youtube.com/watch?v=8YcaHpvOiXk"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "MOHAMED RAMADAN & ZIAD ZAZA - GUCCI ( MUSIC VIDEO ) / محمد رمضان وزياد ظاظا - جوتشي",
-          "channel": "Mohamed Ramadan I محمد رمضان",
+          "title": "كليب ذكريات ( وليه بيوحشونا رغم ان فاتونا للعذاب رمونا ) جودى الليبيه 2027 - Gody ELlibya - Zekryat",
+          "channel": "جودي الليبيه - Gody Ellibya",
           "category_id": "10",
-          "views": "3479340",
-          "likes": "38745",
-          "comments": "1551",
-          "published_at": "2026-12-19T22:01:00Z",
-          "url": "https://www.youtube.com/watch?v=yXoSavC5p8k"
+          "views": "13329",
+          "likes": "548",
+          "comments": "32",
+          "published_at": "2026-12-22T16:00:09Z",
+          "url": "https://www.youtube.com/watch?v=5odnWxE28rM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "اصلانو ومالك ومروان فى محاولة للهروب من بابا نويل الشرير !!",
-          "channel": "Ahmed Aslan",
+          "title": "انا والسلطان ابراهيموفيتش في الديفجن🤯ثنائية التاريخ🔥 |efootbal 2027",
+          "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "18842",
-          "likes": "159",
-          "comments": "3",
-          "published_at": "2026-12-22T12:46:39Z",
-          "url": "https://www.youtube.com/watch?v=4-gyxDi4sBs"
+          "views": "304090",
+          "likes": "19387",
+          "comments": "799",
+          "published_at": "2026-12-21T13:43:09Z",
+          "url": "https://www.youtube.com/watch?v=gucfUuKoYzs"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "قانون الذئاب ( خليك سلاح في وش اللي يبقي بادي ) محمد البصيلي - توزيع احمد لوزه Official Video",
+          "channel": "محمد البصيلي - Mohamed Elbosely",
+          "category_id": "10",
+          "views": "50453",
+          "likes": "1359",
+          "comments": "107",
+          "published_at": "2026-12-21T16:00:28Z",
+          "url": "https://www.youtube.com/watch?v=nJlpZ8MeUIY"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+          "channel": "Gamer Robot",
+          "category_id": "20",
+          "views": "5667280",
+          "likes": "207019",
+          "comments": "43673",
+          "published_at": "2026-12-22T03:00:09Z",
+          "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
         },
         {
           "source": "youtube_trending_eg",
           "title": "اغنية لعبة الحياة ( اللى طالع من بيوت فيها حب وفيها خير - مدينة لما ناس كتير علينا ) محمد سلطان 2027",
           "channel": "Muhamed Sultan - محمد سلطان",
           "category_id": "10",
-          "views": "4844",
-          "likes": "250",
-          "comments": "19",
+          "views": "7531",
+          "likes": "316",
+          "comments": "21",
           "published_at": "2026-12-22T16:00:09Z",
           "url": "https://www.youtube.com/watch?v=hbxmbtyPQr4"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "اصلانو ومالك ومروان فى محاولة للهروب من بابا نويل الشرير !!",
+          "channel": "Ahmed Aslan",
+          "category_id": "20",
+          "views": "21933",
+          "likes": "175",
+          "comments": "3",
+          "published_at": "2026-12-22T12:46:39Z",
+          "url": "https://www.youtube.com/watch?v=4-gyxDi4sBs"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "MOHAMED RAMADAN & ZIAD ZAZA - GUCCI ( MUSIC VIDEO ) / محمد رمضان وزياد ظاظا - جوتشي",
+          "channel": "Mohamed Ramadan I محمد رمضان",
+          "category_id": "10",
+          "views": "3504302",
+          "likes": "47547",
+          "comments": "1573",
+          "published_at": "2026-12-19T22:01:00Z",
+          "url": "https://www.youtube.com/watch?v=yXoSavC5p8k"
         }
       ]
     },
     {
-      "collected_at": "2026-12-22T22:51:58.165190+00:00",
+      "collected_at": "2026-12-23T05:30:05.358031+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-22T22:51:58.491979+00:00",
+      "collected_at": "2026-12-23T05:30:05.585026+00:00",
       "platform": "tiktok",
       "items": []
     }
