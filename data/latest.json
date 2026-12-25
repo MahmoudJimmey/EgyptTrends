@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-25T05:20:27.602054+00:00",
+  "generated_at": "2026-12-25T13:23:47.407065+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-25T05:20:27.760676+00:00",
+      "collected_at": "2026-12-25T13:23:47.744940+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "اصاله نصري محمد منير",
+          "term": "مرض",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "عماد متعب",
+          "term": "هلال رمضان",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "jake paul",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "tree",
+          "term": "طارق الأمير",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "القمر العملاق",
-          "traffic": "100+"
+          "term": "الذهب",
+          "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مباراة الزمالك القادمة",
+          "term": "مرتضى أحمد محمد منصور",
+          "traffic": "2000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "خادم الحرمين الشريفين",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "محمد بسام",
-          "traffic": "5000+"
+          "term": "مسلسل harry potter",
+          "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مباراة الاهلي القادمة",
+          "term": "est",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "منتخب مصر",
-          "traffic": "100+"
+          "term": "أقطاي عبد الله",
+          "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "egyptian premier league standings",
-          "traffic": "100+"
+          "term": "طقس",
+          "traffic": "2000+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-25T05:20:27.863469+00:00",
+      "collected_at": "2026-12-25T13:23:47.909063+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "Aysel Khaled - Happy New year | أيسل خالد - أمنياتي",
           "channel": "Aysel Khaled",
           "category_id": "10",
-          "views": "319541",
-          "likes": "6636",
-          "comments": "858",
+          "views": "417113",
+          "likes": "7583",
+          "comments": "937",
           "published_at": "2026-12-24T13:05:39Z",
           "url": "https://www.youtube.com/watch?v=JsUA3uGVJ6s"
         },
@@ -77,9 +77,9 @@
           "title": "Hollow Knight: Silksong - Steelslayer Teaser",
           "channel": "Team Cherry",
           "category_id": "20",
-          "views": "5094716",
-          "likes": "302973",
-          "comments": "21314",
+          "views": "5186033",
+          "likes": "304583",
+          "comments": "21378",
           "published_at": "2026-12-23T05:11:30Z",
           "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
         },
@@ -88,9 +88,9 @@
           "title": "طورت لاعب 1 من كل مركز لأعلى ترقية في اللعبة",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "412400",
-          "likes": "32421",
-          "comments": "1039",
+          "views": "540840",
+          "likes": "40328",
+          "comments": "1174",
           "published_at": "2026-12-24T16:39:26Z",
           "url": "https://www.youtube.com/watch?v=U8EVYSFXD6A"
         },
@@ -99,9 +99,9 @@
           "title": "Khadija Amr - Eshmaana Akhoya | خديجة عمرو - اشمعني اخويا",
           "channel": "Khadija Amr",
           "category_id": "10",
-          "views": "163818",
-          "likes": "2188",
-          "comments": "227",
+          "views": "217846",
+          "likes": "2533",
+          "comments": "241",
           "published_at": "2026-12-24T12:00:26Z",
           "url": "https://www.youtube.com/watch?v=KSlUny0eJyk"
         },
@@ -110,9 +110,9 @@
           "title": "Lee Know \"KNOW\" Trailer",
           "channel": "JYP Entertainment",
           "category_id": "10",
-          "views": "2041933",
-          "likes": "302578",
-          "comments": "16623",
+          "views": "2071607",
+          "likes": "304399",
+          "comments": "16673",
           "published_at": "2026-12-22T15:00:02Z",
           "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ"
         },
@@ -121,31 +121,31 @@
           "title": "تحدي عمل تشكيلة من كل احداث لعبه فيفا موبايل🤯😱",
           "channel": "HikaSIU",
           "category_id": "20",
-          "views": "165358",
-          "likes": "9931",
-          "comments": "1583",
+          "views": "198740",
+          "likes": "11246",
+          "comments": "1732",
           "published_at": "2026-12-24T13:31:11Z",
           "url": "https://www.youtube.com/watch?v=T93Y037XYZA"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "In The Love Of the King Mohamed Mounir | في حب الملك محمد منير",
-          "channel": "Mazzika - مزيكا",
+          "title": "تكريماً لمشوار الكينج محمد منير مع فري ميوزيك \"حفل نادر يعرض لأول مرة\" | 2000",
+          "channel": "Free Music \"Nasr Mahrous\"",
           "category_id": "10",
-          "views": "66123",
-          "likes": "284",
-          "comments": "27",
-          "published_at": "2026-12-23T18:32:53Z",
-          "url": "https://www.youtube.com/watch?v=c4WuDu8-cwg"
+          "views": "30322",
+          "likes": "994",
+          "comments": "78",
+          "published_at": "2026-12-24T15:00:43Z",
+          "url": "https://www.youtube.com/watch?v=w4vR-NkpNZY"
         },
         {
           "source": "youtube_trending_eg",
           "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
           "channel": "Focus Features",
           "category_id": "1",
-          "views": "5941295",
-          "likes": "65355",
-          "comments": "2748",
+          "views": "6044191",
+          "likes": "66353",
+          "comments": "2778",
           "published_at": "2026-12-23T13:24:00Z",
           "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM"
         },
@@ -154,108 +154,108 @@
           "title": "امبراطورية النمل 😂",
           "channel": "Aslano",
           "category_id": "20",
-          "views": "32311",
-          "likes": "332",
+          "views": "42556",
+          "likes": "448",
           "comments": "4",
           "published_at": "2026-12-24T13:09:03Z",
           "url": "https://www.youtube.com/watch?v=eteH0-J49c4"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "تكريماً لمشوار الكينج محمد منير مع فري ميوزيك \"حفل نادر يعرض لأول مرة\" | 2000",
-          "channel": "Free Music \"Nasr Mahrous\"",
+          "title": "In The Love Of the King Mohamed Mounir | في حب الملك محمد منير",
+          "channel": "Mazzika - مزيكا",
           "category_id": "10",
-          "views": "20530",
-          "likes": "744",
-          "comments": "67",
-          "published_at": "2026-12-24T15:00:43Z",
-          "url": "https://www.youtube.com/watch?v=w4vR-NkpNZY"
+          "views": "78702",
+          "likes": "316",
+          "comments": "35",
+          "published_at": "2026-12-23T18:32:53Z",
+          "url": "https://www.youtube.com/watch?v=c4WuDu8-cwg"
         },
         {
           "source": "youtube_trending_eg",
           "title": "The Legend of Zelda – Official Trailer",
           "channel": "Nintendo of America",
           "category_id": "1",
-          "views": "15782523",
-          "likes": "405123",
-          "comments": "36989",
+          "views": "15998543",
+          "likes": "407230",
+          "comments": "37168",
           "published_at": "2026-12-22T14:07:52Z",
           "url": "https://www.youtube.com/watch?v=nij2SeF120M"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "كونامي فجرتها بجميع هدايا واحداث رأس السنة 🔥🤯 تسريبات رسمية من داخل اللعبة 😱|efootball 2027",
-          "channel": "من بره التمنتاشر",
-          "category_id": "26",
-          "views": "154021",
-          "likes": "9081",
-          "comments": "415",
-          "published_at": "2026-12-24T11:45:09Z",
-          "url": "https://www.youtube.com/watch?v=RvwO7ICDDMc"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "رقم واحد اسمى (  بقيت المونستر بقيت بطلها - قصه نجاحي انا مستغربها ) حمو المرشدي - توزيع حمو التيفا",
-          "channel": "Hamo ELMorshdy - حمو المرشدي",
-          "category_id": "10",
-          "views": "216045",
-          "likes": "3009",
-          "comments": "598",
-          "published_at": "2026-12-22T14:25:00Z",
-          "url": "https://www.youtube.com/watch?v=S0Y1dI6fR3g"
         },
         {
           "source": "youtube_trending_eg",
           "title": "جربت المهارة الجديدة .. وصدمتني !! 🤯🔥جليتش جديد في باك نجوم الأسبوع 😍☠️ || eFootball 27",
           "channel": "OKATO GO",
           "category_id": "20",
-          "views": "107091",
-          "likes": "6931",
-          "comments": "186",
+          "views": "119228",
+          "likes": "7577",
+          "comments": "194",
           "published_at": "2026-12-24T15:50:45Z",
           "url": "https://www.youtube.com/watch?v=wMsuDu8cH10"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-          "channel": "Travis Scott",
-          "category_id": "1",
-          "views": "5418307",
-          "likes": "320281",
-          "comments": "17114",
-          "published_at": "2026-12-23T20:00:07Z",
-          "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
+          "title": "رقم واحد اسمى (  بقيت المونستر بقيت بطلها - قصه نجاحي انا مستغربها ) حمو المرشدي - توزيع حمو التيفا",
+          "channel": "Hamo ELMorshdy - حمو المرشدي",
+          "category_id": "10",
+          "views": "226353",
+          "likes": "3102",
+          "comments": "602",
+          "published_at": "2026-12-22T14:25:00Z",
+          "url": "https://www.youtube.com/watch?v=S0Y1dI6fR3g"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "بابا نويل ركب معايا التاكسي 😂 TAXI DRIVER VR",
-          "channel": "اصلانو المغامر - Aslano",
-          "category_id": "20",
-          "views": "40347",
-          "likes": "601",
-          "comments": "5",
-          "published_at": "2026-12-24T10:30:08Z",
-          "url": "https://www.youtube.com/watch?v=O2KtuqNC5j0"
+          "title": "روحنا اغني يخت في لعبة Gta 6 وكلمنا احداث Chapter 1🔥💸| كركر",
+          "channel": "KRKR GAMING",
+          "category_id": "22",
+          "views": "63325",
+          "likes": "1969",
+          "comments": "401",
+          "published_at": "2026-12-24T15:00:20Z",
+          "url": "https://www.youtube.com/watch?v=mQ_I-Gp0-Dg"
         },
         {
           "source": "youtube_trending_eg",
           "title": "انا جاحد (feat. Shawa7a)",
           "channel": "حلقولوا - Topic",
           "category_id": "10",
-          "views": "6952",
-          "likes": "61",
+          "views": "8752",
+          "likes": "82",
           "comments": "2",
           "published_at": "2026-12-11T00:24:06Z",
           "url": "https://www.youtube.com/watch?v=JR-QiSUAqGE"
         },
         {
           "source": "youtube_trending_eg",
+          "title": "بابا نويل ركب معايا التاكسي 😂 TAXI DRIVER VR",
+          "channel": "اصلانو المغامر - Aslano",
+          "category_id": "20",
+          "views": "47787",
+          "likes": "732",
+          "comments": "6",
+          "published_at": "2026-12-24T10:30:08Z",
+          "url": "https://www.youtube.com/watch?v=O2KtuqNC5j0"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+          "channel": "Travis Scott",
+          "category_id": "1",
+          "views": "6148938",
+          "likes": "343420",
+          "comments": "17727",
+          "published_at": "2026-12-23T20:00:07Z",
+          "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
+        },
+        {
+          "source": "youtube_trending_eg",
           "title": "لعبه غريبه بتحكي عن قصه سانتا الشرير بيحاول يقتحم منزل انا مربي فيه لطفل غريب😱 | santa doesn't knock",
           "channel": "Abdo Mando - عبده ماندو",
           "category_id": "20",
-          "views": "34317",
-          "likes": "1584",
-          "comments": "160",
+          "views": "47650",
+          "likes": "2015",
+          "comments": "185",
           "published_at": "2026-12-24T16:45:24Z",
           "url": "https://www.youtube.com/watch?v=KPe_G-EJQrs"
         },
@@ -264,87 +264,87 @@
           "title": "جديد 2027  | حمدالله بسيس  \"عشر وجوه\"   ",
           "channel": "الشاعر /حمدالله بسيس",
           "category_id": "22",
-          "views": "32451",
-          "likes": "810",
-          "comments": "18",
+          "views": "37215",
+          "likes": "1006",
+          "comments": "23",
           "published_at": "2026-12-23T03:48:23Z",
           "url": "https://www.youtube.com/watch?v=bUkOmma3J4g"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "كسرت 20.000 ألف قفل واكتشفت السر اللي جوه الخزنة!! 😱🔐",
-          "channel": "Mkamel GG",
-          "category_id": "20",
-          "views": "41087",
-          "likes": "1372",
-          "comments": "45",
-          "published_at": "2026-12-24T15:00:12Z",
-          "url": "https://www.youtube.com/watch?v=F3OFOAZf_d0"
+          "title": "كونامي فجرتها بجميع هدايا واحداث رأس السنة 🔥🤯 تسريبات رسمية من داخل اللعبة 😱|efootball 2027",
+          "channel": "من بره التمنتاشر",
+          "category_id": "26",
+          "views": "162476",
+          "likes": "9312",
+          "comments": "428",
+          "published_at": "2026-12-24T11:45:09Z",
+          "url": "https://www.youtube.com/watch?v=RvwO7ICDDMc"
         },
         {
           "source": "youtube_trending_eg",
           "title": "هو انت صاحبى - كريم كرستيانو و اسلام كابونجا - توزيع قط كرموز - 2027",
           "channel": "قط كرموز - Ot Karmoz",
           "category_id": "10",
-          "views": "9849",
-          "likes": "325",
-          "comments": "12",
+          "views": "12792",
+          "likes": "415",
+          "comments": "13",
           "published_at": "2026-12-24T16:00:07Z",
           "url": "https://www.youtube.com/watch?v=TdCxjaiZnQY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "أم كامل تحداني أتحول إلى شخصية القرد الشرير وانتقمت منه في روبلوكس !!!؟؟💀😂",
-          "channel": "احمد - ستورم",
+          "title": "كسرت 20.000 ألف قفل واكتشفت السر اللي جوه الخزنة!! 😱🔐",
+          "channel": "Mkamel GG",
           "category_id": "20",
-          "views": "22862",
-          "likes": "1266",
-          "comments": "20",
-          "published_at": "2026-12-24T14:30:27Z",
-          "url": "https://www.youtube.com/watch?v=zAee_BuPJ8k"
+          "views": "55921",
+          "likes": "1780",
+          "comments": "49",
+          "published_at": "2026-12-24T15:00:12Z",
+          "url": "https://www.youtube.com/watch?v=F3OFOAZf_d0"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "اعمل عبيط وخش نام",
+          "channel": "السلطان - Topic",
+          "category_id": "10",
+          "views": "223673",
+          "likes": "3054",
+          "comments": "36",
+          "published_at": "2026-12-21T20:37:13Z",
+          "url": "https://www.youtube.com/watch?v=OUI6dUey6qc"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "البشر فقط مسموح لهم بالدخول | The Last Elevator !! 😱",
+          "channel": "EstubeGaming",
+          "category_id": "20",
+          "views": "36703",
+          "likes": "1284",
+          "comments": "81",
+          "published_at": "2026-12-24T16:31:22Z",
+          "url": "https://www.youtube.com/watch?v=MOWXn8eZ8bs"
         },
         {
           "source": "youtube_trending_eg",
           "title": "كليب عالم مريضه ( نفضلهم ومتهتمش) مصطفي زين - توزيع مصطفى مانو (بوله مصر) 2027",
           "channel": "مصطفى زين - Mostafa Zain",
           "category_id": "10",
-          "views": "17395",
-          "likes": "245",
+          "views": "18480",
+          "likes": "251",
           "comments": "30",
           "published_at": "2026-12-18T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=MrkjhVxPIgI"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "روحنا اغني يخت في لعبة Gta 6 وكلمنا احداث Chapter 1🔥💸| كركر",
-          "channel": "KRKR GAMING",
-          "category_id": "22",
-          "views": "41213",
-          "likes": "1423",
-          "comments": "337",
-          "published_at": "2026-12-24T15:00:20Z",
-          "url": "https://www.youtube.com/watch?v=mQ_I-Gp0-Dg"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Akhras x Wadih El Cheikh - ATARI (Official Music Video) أخرس ووديع الشيخ - أتاري",
-          "channel": "akhras - الاخرس",
-          "category_id": "10",
-          "views": "208710",
-          "likes": "6838",
-          "comments": "390",
-          "published_at": "2026-12-24T16:00:07Z",
-          "url": "https://www.youtube.com/watch?v=vrm_739Sl7s"
         }
       ]
     },
     {
-      "collected_at": "2026-12-25T05:20:27.864253+00:00",
+      "collected_at": "2026-12-25T13:23:47.909846+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-25T05:20:28.336713+00:00",
+      "collected_at": "2026-12-25T13:23:48.344216+00:00",
       "platform": "tiktok",
       "items": []
     }
