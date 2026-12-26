@@ -1,85 +1,85 @@
 {
-  "generated_at": "2026-12-25T22:38:24.698121+00:00",
+  "generated_at": "2026-12-26T05:17:39.204332+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-25T22:38:24.991790+00:00",
+      "collected_at": "2026-12-26T05:17:39.580261+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "أسوان",
+          "term": "ماذا قالت اصاله عن محمد منير",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "hamza abdelkarim",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "knicks vs spurs",
+          "term": "بي بي سي",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "pogoda jutro",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "عيد الميلاد",
+          "term": "حد أدنى للأجور",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "météo demain",
+          "term": "ai",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "wetter morgen",
+          "term": "الفيوم",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "اذان الفجر اليوم",
+          "traffic": "10000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "محمد عبد المنعم",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "الاتحاد السكندري",
+          "term": "أندرويد",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "meteo di domani",
+          "term": "lakers vs 76ers",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "last christmas",
-          "traffic": "200+"
+          "term": "فيلم كينج شاروخان",
+          "traffic": "100+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-25T22:38:25.143213+00:00",
+      "collected_at": "2026-12-26T05:17:39.732916+00:00",
       "platform": "youtube",
       "items": [
         {
           "source": "youtube_trending_eg",
-          "title": "Aysel Khaled - Happy New year | أيسل خالد - أمنياتي",
-          "channel": "Aysel Khaled",
+          "title": "الرجاله بيدلدقو ( عمد ايه ومعلمين وده باشا وده بيه ) احمد موزه السلطان - توزيع دولسي برودكشن",
+          "channel": "احمد موزه - Ahmed Moza",
           "category_id": "10",
-          "views": "584198",
-          "likes": "8759",
-          "comments": "1033",
-          "published_at": "2026-12-24T13:05:39Z",
-          "url": "https://www.youtube.com/watch?v=JsUA3uGVJ6s"
+          "views": "49802",
+          "likes": "1839",
+          "comments": "101",
+          "published_at": "2026-12-25T16:00:09Z",
+          "url": "https://www.youtube.com/watch?v=dpzNMXvZGR4"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Hollow Knight: Silksong - Steelslayer Teaser",
           "channel": "Team Cherry",
           "category_id": "20",
-          "views": "5298789",
-          "likes": "306932",
-          "comments": "21453",
+          "views": "5358844",
+          "likes": "308142",
+          "comments": "21497",
           "published_at": "2026-12-23T05:11:30Z",
           "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
         },
@@ -88,31 +88,31 @@
           "title": "طورت لاعب 1 من كل مركز لأعلى ترقية في اللعبة",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "700545",
-          "likes": "47229",
-          "comments": "1318",
+          "views": "738534",
+          "likes": "48300",
+          "comments": "1337",
           "published_at": "2026-12-24T16:39:26Z",
           "url": "https://www.youtube.com/watch?v=U8EVYSFXD6A"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "الرجاله بيدلدقو ( عمد ايه ومعلمين وده باشا وده بيه ) احمد موزه السلطان - توزيع دولسي برودكشن",
-          "channel": "احمد موزه - Ahmed Moza",
+          "title": "Aysel Khaled - Happy New year | أيسل خالد - أمنياتي",
+          "channel": "Aysel Khaled",
           "category_id": "10",
-          "views": "28780",
-          "likes": "1474",
-          "comments": "85",
-          "published_at": "2026-12-25T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=dpzNMXvZGR4"
+          "views": "615359",
+          "likes": "8962",
+          "comments": "1041",
+          "published_at": "2026-12-24T13:05:39Z",
+          "url": "https://www.youtube.com/watch?v=JsUA3uGVJ6s"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Lee Know \"KNOW\" Trailer",
           "channel": "JYP Entertainment",
           "category_id": "10",
-          "views": "2115259",
-          "likes": "307085",
-          "comments": "16750",
+          "views": "2135805",
+          "likes": "308397",
+          "comments": "16789",
           "published_at": "2026-12-22T15:00:02Z",
           "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ"
         },
@@ -121,207 +121,207 @@
           "title": "فتحت بكج مواهب الدفاع الجديد🤯مهارة جديده مقلب ولا جباره🔥 |efootbal 2027",
           "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "122301",
-          "likes": "10160",
-          "comments": "579",
+          "views": "160770",
+          "likes": "11477",
+          "comments": "629",
           "published_at": "2026-12-25T13:08:36Z",
           "url": "https://www.youtube.com/watch?v=ya3kRqRIEEA"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Khadija Amr - Eshmaana Akhoya | خديجة عمرو - اشمعني اخويا",
-          "channel": "Khadija Amr",
-          "category_id": "10",
-          "views": "305011",
-          "likes": "2930",
-          "comments": "270",
-          "published_at": "2026-12-24T12:00:26Z",
-          "url": "https://www.youtube.com/watch?v=KSlUny0eJyk"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-          "channel": "Focus Features",
-          "category_id": "1",
-          "views": "6177451",
-          "likes": "67730",
-          "comments": "2784",
-          "published_at": "2026-12-23T13:24:00Z",
-          "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "تحدي عمل تشكيلة من كل احداث لعبه فيفا موبايل🤯😱",
-          "channel": "HikaSIU",
-          "category_id": "20",
-          "views": "254292",
-          "likes": "12918",
-          "comments": "1889",
-          "published_at": "2026-12-24T13:31:11Z",
-          "url": "https://www.youtube.com/watch?v=T93Y037XYZA"
         },
         {
           "source": "youtube_trending_eg",
           "title": "بشوف ملامحي في المرايا ( انا اللي كاره الحياه ) عصام صاصا و كيمو الديب - توزيع كيمو الديب",
           "channel": "كيمو الديب - kimo ElDeeb",
           "category_id": "10",
-          "views": "28947",
-          "likes": "1693",
-          "comments": "180",
+          "views": "50587",
+          "likes": "2179",
+          "comments": "200",
           "published_at": "2026-12-25T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=-Sl7jWMmkkI"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "The Legend of Zelda – Official Trailer",
-          "channel": "Nintendo of America",
+          "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
+          "channel": "Focus Features",
           "category_id": "1",
-          "views": "16288215",
-          "likes": "410458",
-          "comments": "37392",
-          "published_at": "2026-12-22T14:07:52Z",
-          "url": "https://www.youtube.com/watch?v=nij2SeF120M"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "تحولت إلى الطفل الشرير ودخلت بيت الجار 😂 في Hello Neighbor!!",
-          "channel": "Ahmed Aslan",
-          "category_id": "20",
-          "views": "37141",
-          "likes": "1213",
-          "comments": "17",
-          "published_at": "2026-12-25T10:30:01Z",
-          "url": "https://www.youtube.com/watch?v=eBYfglAv8tY"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "وفراقك اثر علي فكرة ( ياراحة البال فين أراضيكي ) المنشد احمد حسن الاقصري - حصري 2027",
-          "channel": "المنشد احمد حسن الاقصري",
-          "category_id": "10",
-          "views": "38517",
-          "likes": "2031",
-          "comments": "425",
-          "published_at": "2026-12-25T15:04:20Z",
-          "url": "https://www.youtube.com/watch?v=GSVghqsa8Jg"
+          "views": "6266810",
+          "likes": "68452",
+          "comments": "2813",
+          "published_at": "2026-12-23T13:24:00Z",
+          "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM"
         },
         {
           "source": "youtube_trending_eg",
           "title": "ازاي تصطاد حوت بركاني بيطير وبيضرب نار ؟",
           "channel": "EL7AREEF",
           "category_id": "20",
-          "views": "35283",
-          "likes": "3658",
-          "comments": "318",
+          "views": "57892",
+          "likes": "4484",
+          "comments": "363",
           "published_at": "2026-12-25T17:21:04Z",
           "url": "https://www.youtube.com/watch?v=vtYynz-uOS4"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "فيديو كليب - لو راكبه افخم عربيه - اسلام كابونجا -Eslam Kabonga - Lw Rakba Af5am 3rbia ",
-          "channel": "اسلام كابونجا - Eslam Kabonga ",
+          "title": "Khadija Amr - Eshmaana Akhoya | خديجة عمرو - اشمعني اخويا",
+          "channel": "Khadija Amr",
           "category_id": "10",
-          "views": "15684",
-          "likes": "672",
-          "comments": "83",
-          "published_at": "2026-12-25T15:00:08Z",
-          "url": "https://www.youtube.com/watch?v=yLm6eGHKhqM"
+          "views": "319139",
+          "likes": "2992",
+          "comments": "272",
+          "published_at": "2026-12-24T12:00:26Z",
+          "url": "https://www.youtube.com/watch?v=KSlUny0eJyk"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "امبراطورية النمل 😂",
-          "channel": "Aslano",
-          "category_id": "20",
-          "views": "56188",
-          "likes": "542",
-          "comments": "5",
-          "published_at": "2026-12-24T13:09:03Z",
-          "url": "https://www.youtube.com/watch?v=eteH0-J49c4"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Mohamed Ramadan - Elsot Karawan ( Lyrics Video ) / محمد رمضان - الصوت كروان",
-          "channel": "Mohamed Ramadan I محمد رمضان",
-          "category_id": "10",
-          "views": "800625",
-          "likes": "7630",
-          "comments": "944",
-          "published_at": "2026-12-24T15:00:00Z",
-          "url": "https://www.youtube.com/watch?v=ygpmrrs0Ahg"
+          "title": "The Legend of Zelda – Official Trailer",
+          "channel": "Nintendo of America",
+          "category_id": "1",
+          "views": "16496885",
+          "likes": "412438",
+          "comments": "37525",
+          "published_at": "2026-12-22T14:07:52Z",
+          "url": "https://www.youtube.com/watch?v=nij2SeF120M"
         },
         {
           "source": "youtube_trending_eg",
           "title": "محاكي زراعه الصحراء بالكامل الي غابات استوائيه بواسطه ملعقه وخرطوم😱 | desert to forest",
           "channel": "Abdo Mando - عبده ماندو",
           "category_id": "20",
-          "views": "19135",
-          "likes": "1424",
-          "comments": "114",
+          "views": "32494",
+          "likes": "1726",
+          "comments": "127",
           "published_at": "2026-12-25T18:11:33Z",
           "url": "https://www.youtube.com/watch?v=h9sdV6D-NeY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "تكريماً لمشوار الكينج محمد منير مع فري ميوزيك \"حفل نادر يعرض لأول مرة\" | 2000",
-          "channel": "Free Music \"Nasr Mahrous\"",
+          "title": "وفراقك اثر علي فكرة ( ياراحة البال فين أراضيكي ) المنشد احمد حسن الاقصري - حصري 2027",
+          "channel": "المنشد احمد حسن الاقصري",
           "category_id": "10",
-          "views": "46942",
-          "likes": "1346",
-          "comments": "102",
-          "published_at": "2026-12-24T15:00:43Z",
-          "url": "https://www.youtube.com/watch?v=w4vR-NkpNZY"
+          "views": "55554",
+          "likes": "2314",
+          "comments": "471",
+          "published_at": "2026-12-25T15:04:20Z",
+          "url": "https://www.youtube.com/watch?v=GSVghqsa8Jg"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "تحدي عمل تشكيلة من كل احداث لعبه فيفا موبايل🤯😱",
+          "channel": "HikaSIU",
+          "category_id": "20",
+          "views": "270512",
+          "likes": "13226",
+          "comments": "1924",
+          "published_at": "2026-12-24T13:31:11Z",
+          "url": "https://www.youtube.com/watch?v=T93Y037XYZA"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "فيديو كليب - لو راكبه افخم عربيه - اسلام كابونجا -Eslam Kabonga - Lw Rakba Af5am 3rbia ",
+          "channel": "اسلام كابونجا - Eslam Kabonga ",
+          "category_id": "10",
+          "views": "22730",
+          "likes": "811",
+          "comments": "85",
+          "published_at": "2026-12-25T15:00:08Z",
+          "url": "https://www.youtube.com/watch?v=yLm6eGHKhqM"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "تحولت إلى الطفل الشرير ودخلت بيت الجار 😂 في Hello Neighbor!!",
+          "channel": "Ahmed Aslan",
+          "category_id": "20",
+          "views": "43737",
+          "likes": "1320",
+          "comments": "18",
+          "published_at": "2026-12-25T10:30:01Z",
+          "url": "https://www.youtube.com/watch?v=eBYfglAv8tY"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Mohamed Ramadan - Elsot Karawan ( Lyrics Video ) / محمد رمضان - الصوت كروان",
+          "channel": "Mohamed Ramadan I محمد رمضان",
+          "category_id": "10",
+          "views": "810796",
+          "likes": "7707",
+          "comments": "950",
+          "published_at": "2026-12-24T15:00:00Z",
+          "url": "https://www.youtube.com/watch?v=ygpmrrs0Ahg"
         },
         {
           "source": "youtube_trending_eg",
           "title": "ماين كرافت: الهروب من باركور القطة الراقصة! لعنة القطط أصابتنا أنا وستورم!! 😱🔥",
           "channel": "Mkamel",
           "category_id": "20",
-          "views": "17691",
-          "likes": "733",
-          "comments": "26",
+          "views": "24110",
+          "likes": "860",
+          "comments": "27",
           "published_at": "2026-12-25T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=0dmwxj0iv7k"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "انا جاحد (feat. Shawa7a)",
-          "channel": "حلقولوا - Topic",
+          "title": "تكريماً لمشوار الكينج محمد منير مع فري ميوزيك \"حفل نادر يعرض لأول مرة\" | 2000",
+          "channel": "Free Music \"Nasr Mahrous\"",
           "category_id": "10",
-          "views": "17173",
-          "likes": "147",
-          "comments": "3",
-          "published_at": "2026-12-11T00:24:06Z",
-          "url": "https://www.youtube.com/watch?v=JR-QiSUAqGE"
+          "views": "52684",
+          "likes": "1429",
+          "comments": "116",
+          "published_at": "2026-12-24T15:00:43Z",
+          "url": "https://www.youtube.com/watch?v=w4vR-NkpNZY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "أصبحت ماشا في لعبة الدب الخارق Super Bear Adventure!! 🐻😱",
-          "channel": "Mkamel GG",
+          "title": "بكل وقاحة : مين اصعب الاكت التالت ولا بحر الظلمات || Hollow Knight Silk Song",
+          "channel": "The Kareka",
           "category_id": "20",
-          "views": "52841",
-          "likes": "926",
-          "comments": "47",
-          "published_at": "2026-12-25T14:00:24Z",
-          "url": "https://www.youtube.com/watch?v=mUGcHbsOdN4"
+          "views": "44283",
+          "likes": "4005",
+          "comments": "250",
+          "published_at": "2026-12-25T17:00:09Z",
+          "url": "https://www.youtube.com/watch?v=30dXEE8N9xE"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Mohamed Mounir❤ محمد منير❤الكينج👑أجمل الأغاني🎧ساعة كاملة من الذكريات🎼وداعاً",
           "channel": "Rawa2an Music - روقان ميوزك",
           "category_id": "22",
-          "views": "31350",
-          "likes": "199",
-          "comments": "5",
+          "views": "36923",
+          "likes": "214",
+          "comments": "6",
           "published_at": "2026-12-24T15:00:10Z",
           "url": "https://www.youtube.com/watch?v=fBAOfOMOTyQ"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "تجربه كل لاعبين البكج المجاني , ديدا , ديكو , روبسون بليتز , تشافي ..الخ🔥تختار مين 🤔!",
+          "channel": "MessiGaming10",
+          "category_id": "20",
+          "views": "119109",
+          "likes": "7154",
+          "comments": "536",
+          "published_at": "2026-12-25T20:06:56Z",
+          "url": "https://www.youtube.com/watch?v=ktybYJoU8j0"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "انا جاحد (feat. Shawa7a)",
+          "channel": "حلقولوا - Topic",
+          "category_id": "10",
+          "views": "19499",
+          "likes": "158",
+          "comments": "3",
+          "published_at": "2026-12-11T00:24:06Z",
+          "url": "https://www.youtube.com/watch?v=JR-QiSUAqGE"
         },
         {
           "source": "youtube_trending_eg",
           "title": "ماين كرافت : تحديت صديقي أحمد وأربيست في تحدي شراء الأبطال الخارقين.. بطل خارق ضد بطل خارق ؟! 🔥",
           "channel": "احمد - ستورم",
           "category_id": "20",
-          "views": "14737",
-          "likes": "725",
-          "comments": "24",
+          "views": "19616",
+          "likes": "828",
+          "comments": "28",
           "published_at": "2026-12-25T14:30:27Z",
           "url": "https://www.youtube.com/watch?v=rV_MLZV6AfE"
         },
@@ -330,21 +330,21 @@
           "title": "In The Love Of the King Mohamed Mounir | في حب الملك محمد منير",
           "channel": "Mazzika - مزيكا",
           "category_id": "10",
-          "views": "106739",
-          "likes": "365",
-          "comments": "37",
+          "views": "114995",
+          "likes": "373",
+          "comments": "38",
           "published_at": "2026-12-23T18:32:53Z",
           "url": "https://www.youtube.com/watch?v=c4WuDu8-cwg"
         }
       ]
     },
     {
-      "collected_at": "2026-12-25T22:38:25.143682+00:00",
+      "collected_at": "2026-12-26T05:17:39.733662+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-25T22:38:25.473008+00:00",
+      "collected_at": "2026-12-26T05:17:40.122080+00:00",
       "platform": "tiktok",
       "items": []
     }
