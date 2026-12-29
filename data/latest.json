@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-29T14:46:50.776978+00:00",
+  "generated_at": "2026-12-29T23:17:33.665615+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-29T14:46:50.919983+00:00",
+      "collected_at": "2026-12-29T23:17:34.037200+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "خضار",
+          "term": "البنك الاهلى المصرى",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "مصطفى مدبولي",
+          "term": "بيزيرا",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "سفينة",
-          "traffic": "200+"
+          "term": "بنفيكا ضد سبورتينغ",
+          "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "سيارة",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "متحور",
-          "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "موزمبيق",
+          "term": "هاري بوتر",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "anne hathaway",
+          "term": "ترتيبات الدوري الإنجليزي",
           "traffic": "100+"
         },
         {
           "source": "google_trends_rss",
-          "term": "عامل",
-          "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "دينار كويتي",
+          "term": "مطار القاهرة الدولي",
           "traffic": "200+"
         },
         {
           "source": "google_trends_rss",
-          "term": "البنك الأهلي المصري",
-          "traffic": "2000+"
+          "term": "كأس السوبر التركي",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "مباريات الدوري الإنجليزي",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "pl",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "توقعات الأبراج",
+          "traffic": "100+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-29T14:46:51.044424+00:00",
+      "collected_at": "2026-12-29T23:17:34.161506+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,140 +66,250 @@
           "title": "كليب الشارع بالدكاكين ( مانجايه بلدي 2 ) عصام صاصا الكروان - توزيع امجد الجوكر - Official Video",
           "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "337909",
-          "likes": "10752",
-          "comments": "1248",
+          "views": "415339",
+          "likes": "11506",
+          "comments": "1290",
           "published_at": "2026-12-27T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=aSSYeZzBq1A"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "اكتشفت اخطر سر في حل الغاز المكعبات ولكني ندمت اني اكتشفتو 😱 | block puzzle",
+          "channel": "Abdo Mando - عبده ماندو",
+          "category_id": "20",
+          "views": "41275",
+          "likes": "2915",
+          "comments": "133",
+          "published_at": "2026-12-29T16:53:34Z",
+          "url": "https://www.youtube.com/watch?v=0WsqcLPCSBM"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "خد ياعبيط سيط مين يابو سيط ( حس الها ) مصطفي الجن و هادي الصغير - توزيع امجد الجوكر",
+          "channel": "مصطفي الجن و هادي الصغير - تيم الابداع",
+          "category_id": "10",
+          "views": "17565",
+          "likes": "771",
+          "comments": "26",
+          "published_at": "2026-12-29T16:00:08Z",
+          "url": "https://www.youtube.com/watch?v=JisVISrA-dk"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "بناء طريق لدراجة اصلانو الجديدة 😱 Build a Bike Park",
+          "channel": "Aslano",
+          "category_id": "20",
+          "views": "25452",
+          "likes": "376",
+          "comments": "7",
+          "published_at": "2026-12-29T16:33:48Z",
+          "url": "https://www.youtube.com/watch?v=4Bu3GGIz07o"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Mohamed Ramadan - 3arfa ( Lyrics Video ) / محمد رمضان - عارفة !؟",
+          "channel": "Mohamed Ramadan I محمد رمضان",
+          "category_id": "10",
+          "views": "46759",
+          "likes": "1737",
+          "comments": "289",
+          "published_at": "2026-12-29T15:00:01Z",
+          "url": "https://www.youtube.com/watch?v=BWG5giifxSE"
         },
         {
           "source": "youtube_trending_eg",
           "title": "كل فوز = بكج 1 خارق في دريم ليج 2027",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "486684",
-          "likes": "24154",
-          "comments": "962",
+          "views": "616696",
+          "likes": "27423",
+          "comments": "1046",
           "published_at": "2026-12-28T14:06:02Z",
           "url": "https://www.youtube.com/watch?v=UNIi5rpCEfE"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Tommyy - Ya Omry (Official Music Video) | تومي - يا عمري",
-          "channel": "Tommyy",
+          "title": "Hossam Habib - Meen Ramak (Official Music Video) | حسام حبيب - مين رماك",
+          "channel": "PMG Egypt",
           "category_id": "10",
-          "views": "58674",
-          "likes": "2897",
-          "comments": "211",
-          "published_at": "2026-12-28T18:00:07Z",
-          "url": "https://www.youtube.com/watch?v=Dyd4c2Zm3YY"
+          "views": "19441",
+          "likes": "1157",
+          "comments": "500",
+          "published_at": "2026-12-29T16:00:00Z",
+          "url": "https://www.youtube.com/watch?v=Mat3sKlvT2M"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "صدمة كونامي مفيش تحديث يوم الخميس لرأس السنة🔥🤯 اهم واخر الاخبار والتسريبات 😱|efootball 2027",
+          "channel": "من بره التمنتاشر",
+          "category_id": "26",
+          "views": "145189",
+          "likes": "9535",
+          "comments": "306",
+          "published_at": "2026-12-29T11:24:14Z",
+          "url": "https://www.youtube.com/watch?v=ZjmQhlRcf3o"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "BEGAD - 23 | بيجاد - ٢٣ (OFFICIAL MUSIC VIDEO)",
+          "channel": "BEGAD",
+          "category_id": "10",
+          "views": "15155",
+          "likes": "2162",
+          "comments": "300",
+          "published_at": "2026-12-29T18:30:06Z",
+          "url": "https://www.youtube.com/watch?v=hhvwxz96_sY"
         },
         {
           "source": "youtube_trending_eg",
           "title": "رجعت مصر علشان حظي في تفجير البكدجات يرجع زي زمان🇪🇬🔥",
           "channel": "HikaSIU",
           "category_id": "20",
-          "views": "192482",
-          "likes": "14545",
-          "comments": "685",
+          "views": "234272",
+          "likes": "16213",
+          "comments": "747",
           "published_at": "2026-12-28T14:05:29Z",
           "url": "https://www.youtube.com/watch?v=o2kKwyH5Xjg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "حضور وكاريزما ( لو كنت لعيب كوره ف اتمني ) حمو المرشدي - توزيع حمو التيفا - حصرياً 2027",
-          "channel": "Hamo ELMorshdy - حمو المرشدي",
+          "title": "Tommyy - Ya Omry (Official Music Video) | تومي - يا عمري",
+          "channel": "Tommyy",
           "category_id": "10",
-          "views": "63978",
-          "likes": "1658",
-          "comments": "248",
-          "published_at": "2026-12-28T14:00:07Z",
-          "url": "https://www.youtube.com/watch?v=08kUtUZ8xNQ"
+          "views": "104944",
+          "likes": "3914",
+          "comments": "247",
+          "published_at": "2026-12-28T18:00:07Z",
+          "url": "https://www.youtube.com/watch?v=Dyd4c2Zm3YY"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "غسلت مليون قطعة ملابس بنسبة 100% في يوم واحد!! 😱🧺",
+          "channel": "Mkamel GG",
+          "category_id": "20",
+          "views": "31847",
+          "likes": "1139",
+          "comments": "70",
+          "published_at": "2026-12-29T15:45:30Z",
+          "url": "https://www.youtube.com/watch?v=rrh0iNo5Waw"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "كلو يابا عارف تمامو والخايب وقع كلامو ( الازاز والبو لعنه ) كريم كرستيانو - توزيع دولسي و الجوكر",
+          "channel": "كريم كرستيانو - karim Cristiano",
+          "category_id": "10",
+          "views": "18599",
+          "likes": "862",
+          "comments": "50",
+          "published_at": "2026-12-29T16:00:07Z",
+          "url": "https://www.youtube.com/watch?v=viDpyBSrs4M"
         },
         {
           "source": "youtube_trending_eg",
           "title": "جبت ثلاثي الدفاع الايطالي في تحدي ايقاف اقوى اللاعبين في اللعبه 🤯🔥 |efootbal 2027",
           "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "160928",
-          "likes": "13599",
-          "comments": "631",
+          "views": "212136",
+          "likes": "15768",
+          "comments": "689",
           "published_at": "2026-12-28T20:22:44Z",
           "url": "https://www.youtube.com/watch?v=p-DmQWtXKMg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "رضا البحراوي جديد ـ اغنيه ( بطل ع الابطال ) جديد HIGH MUSIC ",
-          "channel": "رضا البحراوي / Reda Elbahrawy",
+          "title": "حضور وكاريزما ( لو كنت لعيب كوره ف اتمني ) حمو المرشدي - توزيع حمو التيفا - حصرياً 2027",
+          "channel": "Hamo ELMorshdy - حمو المرشدي",
           "category_id": "10",
-          "views": "122689",
-          "likes": "2547",
-          "comments": "132",
-          "published_at": "2026-12-27T14:47:44Z",
-          "url": "https://www.youtube.com/watch?v=oVm49hBHgtU"
+          "views": "89364",
+          "likes": "1939",
+          "comments": "267",
+          "published_at": "2026-12-28T14:00:07Z",
+          "url": "https://www.youtube.com/watch?v=08kUtUZ8xNQ"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "دخلت المصعد وندمت.. أقوى لعبة رعب جربتها! 🧟‍♂️| the last elevator",
-          "channel": "Abdo Mando - عبده ماندو",
+          "title": "من الصفر #20 هدوء ما قبل العاصفة🤯تحدي الوصول لريت 2000🔥|efootball 2027",
+          "channel": "كابتن ماجد Gaming",
           "category_id": "20",
-          "views": "67718",
-          "likes": "2819",
-          "comments": "126",
-          "published_at": "2026-12-28T16:30:21Z",
-          "url": "https://www.youtube.com/watch?v=uQ6fl2ZD6Lo"
+          "views": "72985",
+          "likes": "7362",
+          "comments": "320",
+          "published_at": "2026-12-29T14:15:00Z",
+          "url": "https://www.youtube.com/watch?v=2flFACOhW3c"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "كلها مستنظره عايزني ارجع ورا - عصام صاصا Kolha Mstanzara - Essam Sasa - 2027",
-          "channel": "Ahmed Nabil",
+          "title": "كليب كله فركش كله يكن - احمد موزه و حاتم المصري - توزيع زيزو المايسترو - الكليب الرسمي 2027",
+          "channel": "احمد موزه - Ahmed Moza",
           "category_id": "10",
-          "views": "35201",
-          "likes": "152",
-          "comments": "2",
-          "published_at": "2026-12-28T14:00:34Z",
-          "url": "https://www.youtube.com/watch?v=JZRfWotkPxM"
+          "views": "15931",
+          "likes": "727",
+          "comments": "57",
+          "published_at": "2026-12-29T16:00:10Z",
+          "url": "https://www.youtube.com/watch?v=KKW2Zku3aic"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "جبت ثلاثي اليوفينتوس بأقوي حظ في تاريخ اللعبة !! 🤯🔥 تورام 111☠️ بوفون و زامبروتا 108😍|| eFootball 27",
-          "channel": "OKATO GO",
-          "category_id": "20",
-          "views": "118910",
-          "likes": "10951",
-          "comments": "432",
-          "published_at": "2026-12-28T16:02:40Z",
-          "url": "https://www.youtube.com/watch?v=Op-4vWlpvz0"
+          "title": "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron man vs venom funny Game GTA 5 superhero",
+          "channel": "GTA HYPE",
+          "category_id": "10",
+          "views": "1565837",
+          "likes": "93490",
+          "comments": "4918",
+          "published_at": "2026-12-29T10:00:09Z",
+          "url": "https://www.youtube.com/watch?v=O-rYX56siJk"
         },
         {
           "source": "youtube_trending_eg",
           "title": "Pousi - Hankallem Meen (Lyric Video) | 2026 | بوسي - هنكلم مين",
           "channel": "Craft Media | كرافت ميديا",
           "category_id": "10",
-          "views": "109640",
-          "likes": "2412",
-          "comments": "111",
+          "views": "180709",
+          "likes": "3310",
+          "comments": "146",
           "published_at": "2026-12-28T15:00:15Z",
           "url": "https://www.youtube.com/watch?v=8ryn5gwZmtM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "سرقة البنك فى روبلوكس 😱 Rob a Bank",
-          "channel": "Aslano",
+          "title": "جبت ثلاثي اليوفينتوس بأقوي حظ في تاريخ اللعبة !! 🤯🔥 تورام 111☠️ بوفون و زامبروتا 108😍|| eFootball 27",
+          "channel": "OKATO GO",
           "category_id": "20",
-          "views": "40567",
-          "likes": "1664",
-          "comments": "9",
-          "published_at": "2026-12-28T12:00:14Z",
-          "url": "https://www.youtube.com/watch?v=ovJg7bLOEWc"
+          "views": "139511",
+          "likes": "11868",
+          "comments": "448",
+          "published_at": "2026-12-28T16:02:40Z",
+          "url": "https://www.youtube.com/watch?v=Op-4vWlpvz0"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "كلها مستنظره عايزني ارجع ورا - عصام صاصا Kolha Mstanzara - Essam Sasa - 2027",
+          "channel": "Ahmed Nabil",
+          "category_id": "10",
+          "views": "55634",
+          "likes": "211",
+          "comments": "3",
+          "published_at": "2026-12-28T14:00:34Z",
+          "url": "https://www.youtube.com/watch?v=JZRfWotkPxM"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "قابلنا ستريمر بالصدفة في اخر جيم  تحدي ال5💲 لكل كيل 😂💀#3 | الدو الذهبي 🔥😂",
+          "channel": "LiveSa3dola ",
+          "category_id": "20",
+          "views": "28191",
+          "likes": "1171",
+          "comments": "16",
+          "published_at": "2026-12-29T12:00:32Z",
+          "url": "https://www.youtube.com/watch?v=BWAJY3cK5NA"
         },
         {
           "source": "youtube_trending_eg",
           "title": "الشارع بالدكاكين ( مانجايه بلدي 2 )",
           "channel": "Essam Sasa - Topic",
           "category_id": "10",
-          "views": "10255",
-          "likes": "124",
+          "views": "21142",
+          "likes": "262",
           "comments": "0",
           "published_at": "2026-12-28T16:03:01Z",
           "url": "https://www.youtube.com/watch?v=NcyChDxyVvo"
@@ -209,142 +319,32 @@
           "title": "أخيرًا عودة أقوى مدافع.! تورام 111💀 تفتيح بكج أساطير يوفنتوس التاريخي🔥",
           "channel": "نينجا جيمنج NINJA Gaming l",
           "category_id": "20",
-          "views": "96646",
-          "likes": "9179",
-          "comments": "592",
+          "views": "113273",
+          "likes": "10035",
+          "comments": "620",
           "published_at": "2026-12-28T14:20:29Z",
           "url": "https://www.youtube.com/watch?v=pt9Bkc2BEzs"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "أغاني الكينج محمد منير | ذكريات بتعيش وصوت مابيتنسيش👑❤️",
-          "channel": "Free Music \"Nasr Mahrous\"",
+          "title": "رضا البحراوي جديد ـ اغنيه ( بطل ع الابطال ) جديد HIGH MUSIC ",
+          "channel": "رضا البحراوي / Reda Elbahrawy",
           "category_id": "10",
-          "views": "18325",
-          "likes": "271",
-          "comments": "40",
-          "published_at": "2026-12-28T14:00:09Z",
-          "url": "https://www.youtube.com/watch?v=8YyV_rRfz2s"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "صدمة كونامي مفيش تحديث يوم الخميس لرأس السنة🔥🤯 اهم واخر الاخبار والتسريبات 😱|efootball 2027",
-          "channel": "من بره التمنتاشر",
-          "category_id": "26",
-          "views": "46110",
-          "likes": "6040",
-          "comments": "218",
-          "published_at": "2026-12-29T11:24:14Z",
-          "url": "https://www.youtube.com/watch?v=ZjmQhlRcf3o"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "استلم السنة | يوسف بيتر | Estlem El Sana",
-          "channel": "Youssef Peter",
-          "category_id": "10",
-          "views": "7517",
-          "likes": "581",
-          "comments": "88",
-          "published_at": "2026-12-28T17:00:32Z",
-          "url": "https://www.youtube.com/watch?v=9-NqEQvCcFY"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "البحث عن تورام ال111 في قلب الدفاع و 109 اعلي ريت ل RB🔥 عوده بوفون وزامبروتا 🤯!",
-          "channel": "MessiGaming10",
-          "category_id": "20",
-          "views": "226310",
-          "likes": "11478",
-          "comments": "682",
-          "published_at": "2026-12-28T14:17:22Z",
-          "url": "https://www.youtube.com/watch?v=g19Ya6_VoEQ"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "الرجاله بيدلدقو ( عمد ايه ومعلمين وده باشا وده بيه ) احمد موزه السلطان - توزيع دولسي برودكشن",
-          "channel": "احمد موزه - Ahmed Moza",
-          "category_id": "10",
-          "views": "303117",
-          "likes": "4104",
-          "comments": "139",
-          "published_at": "2026-12-25T16:00:09Z",
-          "url": "https://www.youtube.com/watch?v=dpzNMXvZGR4"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "تفجير أقوى بكج دفاعي مرعب في اللعبة 🥶😱😈 تورام مع مستر زامبروتا مبيهزرش 😂🔥 | eFootball 2027",
-          "channel": "JIGGSo_ar",
-          "category_id": "20",
-          "views": "89758",
-          "likes": "5746",
-          "comments": "348",
-          "published_at": "2026-12-28T12:15:04Z",
-          "url": "https://www.youtube.com/watch?v=Ri9Fdx9vkBU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "كل دا بتاعنا و الباقي تبعنا ( انا عارف انك مش شايفاهم )",
-          "channel": "مصطفي الجن وهادي الصغير - تيم الابداع - Topic",
-          "category_id": "10",
-          "views": "16837",
-          "likes": "181",
-          "comments": "0",
-          "published_at": "2026-12-27T16:00:32Z",
-          "url": "https://www.youtube.com/watch?v=EZTLfmcIdtI"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "تم تختيم Chapter 1 بنجاح في لعبة Gta6🔥😂( نهاية صادمه😱) | كركر",
-          "channel": "KRKR GAMING",
-          "category_id": "22",
-          "views": "60988",
-          "likes": "2152",
-          "comments": "433",
-          "published_at": "2026-12-28T15:00:38Z",
-          "url": "https://www.youtube.com/watch?v=T84l825Q39g"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "3AYEZ AMSHI -AMIRA ADEEB X YOUNG GIZA  (Official Visualiser)",
-          "channel": "Amira Adeeb",
-          "category_id": "24",
-          "views": "12284",
-          "likes": "653",
-          "comments": "76",
-          "published_at": "2026-12-28T16:00:08Z",
-          "url": "https://www.youtube.com/watch?v=P8njv3_aKPw"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "حوّلت عربية خشب لأسرع عربية في العالم | Racing Legends !! 😱🔥",
-          "channel": "Solom",
-          "category_id": "24",
-          "views": "41527",
-          "likes": "1023",
-          "comments": "22",
-          "published_at": "2026-12-28T16:23:31Z",
-          "url": "https://www.youtube.com/watch?v=rsrupRaLBC8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Ramy Sabry – Msh Bansak (Official AI Music Video) | رامي صبري - مش بنساك",
-          "channel": "Ramy Sabry",
-          "category_id": "10",
-          "views": "264094",
-          "likes": "5058",
-          "comments": "274",
-          "published_at": "2026-12-26T16:11:50Z",
-          "url": "https://www.youtube.com/watch?v=P6tY8o9-qwU"
+          "views": "158171",
+          "likes": "2893",
+          "comments": "137",
+          "published_at": "2026-12-27T14:47:44Z",
+          "url": "https://www.youtube.com/watch?v=oVm49hBHgtU"
         }
       ]
     },
     {
-      "collected_at": "2026-12-29T14:46:51.045123+00:00",
+      "collected_at": "2026-12-29T23:17:34.162249+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-29T14:46:51.315211+00:00",
+      "collected_at": "2026-12-29T23:17:34.472905+00:00",
       "platform": "tiktok",
       "items": []
     }
