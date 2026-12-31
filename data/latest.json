@@ -1,10 +1,45 @@
 {
-  "generated_at": "2026-12-30T23:26:20.656793+00:00",
+  "generated_at": "2026-12-31T05:44:05.033054+00:00",
   "platforms": [
     {
-      "collected_at": "2026-12-30T23:26:20.915051+00:00",
+      "collected_at": "2026-12-31T05:44:05.428758+00:00",
       "platform": "google_trends",
       "items": [
+        {
+          "source": "google_trends_rss",
+          "term": "أحمد داش",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "اسعار الذهب",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "القاهرة",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "موت",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "صابرين",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "طائرة",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "عمرو سعد",
+          "traffic": "100+"
+        },
         {
           "source": "google_trends_rss",
           "term": "fantasy",
@@ -13,52 +48,17 @@
         {
           "source": "google_trends_rss",
           "term": "ليلة رأس السنة",
-          "traffic": "5000+"
+          "traffic": "20000+"
         },
         {
           "source": "google_trends_rss",
           "term": "new year's eve",
-          "traffic": "5000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "liverpool",
-          "traffic": "500+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "fantasy premier league",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "برج العقرب 2027",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "fpl",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "السبائك الذهبية",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "ترتيب الدوري الانجليزي",
-          "traffic": "2000+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "premier league standings",
-          "traffic": "200+"
+          "traffic": "20000+"
         }
       ]
     },
     {
-      "collected_at": "2026-12-30T23:26:21.024396+00:00",
+      "collected_at": "2026-12-31T05:44:05.544932+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "Wegz - El Hazz (Official Video) | ويجز - الحظ",
           "channel": "Wegz - ويجز",
           "category_id": "10",
-          "views": "203113",
-          "likes": "14469",
-          "comments": "1147",
+          "views": "285041",
+          "likes": "16783",
+          "comments": "1234",
           "published_at": "2026-12-30T16:00:10Z",
           "url": "https://www.youtube.com/watch?v=5FtbcHckOH4"
         },
@@ -77,9 +77,9 @@
           "title": "اﻹﻋﻼن اﻟﺘﺸﻮﻳﻘﻲ اﻷول ﻟﻔﻴﻠﻢ «ﻣﻌﺎد ﻋﺸﺎ» | إﺧﺮاج راﻣﻲ إﻣﺎم | ﻫﺪى اﻟﻤﻔﺘﻲ وأﺣﻤﺪ ﻋﺒﺪ اﻟﻮﻫﺎب | 2027",
           "channel": "Right Brain Media Production",
           "category_id": "22",
-          "views": "8187",
-          "likes": "102",
-          "comments": "3",
+          "views": "15560",
+          "likes": "140",
+          "comments": "5",
           "published_at": "2026-12-30T14:00:32Z",
           "url": "https://www.youtube.com/watch?v=lhbspLQ_uSU"
         },
@@ -88,9 +88,9 @@
           "title": "تحدي أكل الكوكب: الأرض تحولت لكيكة عملاقة! 🌎😋 | eat the earth",
           "channel": "Abdo Mando - عبده ماندو",
           "category_id": "20",
-          "views": "74025",
-          "likes": "3547",
-          "comments": "187",
+          "views": "91828",
+          "likes": "3934",
+          "comments": "210",
           "published_at": "2026-12-30T15:32:45Z",
           "url": "https://www.youtube.com/watch?v=ejIhmHRGfSg"
         },
@@ -99,9 +99,9 @@
           "title": "خد ياعبيط سيط مين يابو سيط ( حس الها ) مصطفي الجن و هادي الصغير - توزيع امجد الجوكر",
           "channel": "مصطفي الجن و هادي الصغير - تيم الابداع",
           "category_id": "10",
-          "views": "60579",
-          "likes": "1314",
-          "comments": "31",
+          "views": "67558",
+          "likes": "1370",
+          "comments": "32",
           "published_at": "2026-12-29T16:00:08Z",
           "url": "https://www.youtube.com/watch?v=JisVISrA-dk"
         },
@@ -110,8 +110,8 @@
           "title": "Happy Birthday Official Trailer | إعلان فيلم هابي بيرث داي",
           "channel": "SkyLimit Production",
           "category_id": "22",
-          "views": "7185",
-          "likes": "87",
+          "views": "9463",
+          "likes": "104",
           "comments": "4",
           "published_at": "2026-12-30T13:12:26Z",
           "url": "https://www.youtube.com/watch?v=1h0iDdoqNbM"
@@ -121,9 +121,9 @@
           "title": "كونامي هتفجرها غدا بأقوي خميس في السنة 🔥🤯 هدايا رأس السنة واضافات رهيبة !!😱|efootball 2027",
           "channel": "من بره التمنتاشر",
           "category_id": "26",
-          "views": "193891",
-          "likes": "12873",
-          "comments": "505",
+          "views": "229864",
+          "likes": "13558",
+          "comments": "540",
           "published_at": "2026-12-30T13:05:00Z",
           "url": "https://www.youtube.com/watch?v=VU71s1CFWvM"
         },
@@ -132,9 +132,9 @@
           "title": "Hossam Habib - Meen Ramak (Official Music Video) | حسام حبيب - مين رماك",
           "channel": "PMG Egypt",
           "category_id": "10",
-          "views": "87763",
-          "likes": "3065",
-          "comments": "1168",
+          "views": "101649",
+          "likes": "3320",
+          "comments": "1273",
           "published_at": "2026-12-29T16:00:00Z",
           "url": "https://www.youtube.com/watch?v=Mat3sKlvT2M"
         },
@@ -143,9 +143,9 @@
           "title": "اشتغلت قناص للاعبين في لعبه روبلوكس وعملت درع اسطوري يحميني😂 | roblox",
           "channel": "يوميات عبده ماندو _ Abdo Mando",
           "category_id": "20",
-          "views": "23223",
-          "likes": "1766",
-          "comments": "81",
+          "views": "35643",
+          "likes": "2138",
+          "comments": "93",
           "published_at": "2026-12-30T18:43:22Z",
           "url": "https://www.youtube.com/watch?v=V8YKFWVecTA"
         },
@@ -154,9 +154,9 @@
           "title": "Mohamed Ramadan - 3arfa ( Lyrics Video ) / محمد رمضان - عارفة !؟",
           "channel": "Mohamed Ramadan I محمد رمضان",
           "category_id": "10",
-          "views": "103359",
-          "likes": "2590",
-          "comments": "365",
+          "views": "110281",
+          "likes": "2663",
+          "comments": "372",
           "published_at": "2026-12-29T15:00:01Z",
           "url": "https://www.youtube.com/watch?v=BWG5giifxSE"
         },
@@ -165,8 +165,8 @@
           "title": "ماين كرافت : تحدي بناء افضل بيت أمن ضد الدب من عام 2030 المرعب مع استووورم 🔥😱",
           "channel": "Mkamel",
           "category_id": "20",
-          "views": "23236",
-          "likes": "1109",
+          "views": "28152",
+          "likes": "1248",
           "comments": "28",
           "published_at": "2026-12-30T16:00:14Z",
           "url": "https://www.youtube.com/watch?v=LKO2lv6Oy7U"
@@ -176,30 +176,30 @@
           "title": "كلو يابا عارف تمامو والخايب وقع كلامو ( الازاز والبو لعنه ) كريم كرستيانو - توزيع دولسي و الجوكر",
           "channel": "كريم كرستيانو - karim Cristiano",
           "category_id": "10",
-          "views": "63874",
-          "likes": "1592",
-          "comments": "63",
+          "views": "71761",
+          "likes": "1684",
+          "comments": "64",
           "published_at": "2026-12-29T16:00:07Z",
           "url": "https://www.youtube.com/watch?v=viDpyBSrs4M"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "بناء طريق لدراجة اصلانو الجديدة 😱 Build a Bike Park",
-          "channel": "Aslano",
+          "title": "أغرب 100 خدعة ما يعرفها الا المحترفين في ماين كرافت",
+          "channel": "Ury - يري",
           "category_id": "20",
-          "views": "63921",
-          "likes": "841",
-          "comments": "13",
-          "published_at": "2026-12-29T16:33:48Z",
-          "url": "https://www.youtube.com/watch?v=4Bu3GGIz07o"
+          "views": "227398",
+          "likes": "16030",
+          "comments": "1873",
+          "published_at": "2026-12-30T18:11:28Z",
+          "url": "https://www.youtube.com/watch?v=u5Yz5o-CVFU"
         },
         {
           "source": "youtube_trending_eg",
           "title": "BEGAD - 23 | بيجاد - ٢٣ (OFFICIAL MUSIC VIDEO)",
           "channel": "BEGAD",
           "category_id": "10",
-          "views": "47502",
-          "likes": "3569",
+          "views": "51140",
+          "likes": "3649",
           "comments": "347",
           "published_at": "2026-12-29T18:30:06Z",
           "url": "https://www.youtube.com/watch?v=hhvwxz96_sY"
@@ -209,20 +209,42 @@
           "title": "عصرت مليار ليمونة بإيدي.. عشان أسدد ديوني!! 🍋😱",
           "channel": "Mkamel GG",
           "category_id": "20",
-          "views": "33379",
-          "likes": "1114",
-          "comments": "157",
+          "views": "39271",
+          "likes": "1224",
+          "comments": "168",
           "published_at": "2026-12-30T15:00:06Z",
           "url": "https://www.youtube.com/watch?v=tOtd2zXRBiU"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "ترنيمة يوم ميلادك يايسوع _ صموئيل فاروق _ كيرلس مجدي _مدحت رشدي",
+          "channel": "ترانيم صموئيل فاروق ",
+          "category_id": "1",
+          "views": "6729",
+          "likes": "732",
+          "comments": "46",
+          "published_at": "2026-12-30T19:34:31Z",
+          "url": "https://www.youtube.com/watch?v=kCxcbGPDFIE"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "بناء طريق لدراجة اصلانو الجديدة 😱 Build a Bike Park",
+          "channel": "Aslano",
+          "category_id": "20",
+          "views": "67140",
+          "likes": "866",
+          "comments": "15",
+          "published_at": "2026-12-29T16:33:48Z",
+          "url": "https://www.youtube.com/watch?v=4Bu3GGIz07o"
         },
         {
           "source": "youtube_trending_eg",
           "title": "كليب كله فركش كله يكن - احمد موزه و حاتم المصري - توزيع زيزو المايسترو - الكليب الرسمي 2027",
           "channel": "احمد موزه - Ahmed Moza",
           "category_id": "10",
-          "views": "45513",
-          "likes": "1236",
-          "comments": "67",
+          "views": "50684",
+          "likes": "1303",
+          "comments": "68",
           "published_at": "2026-12-29T16:00:10Z",
           "url": "https://www.youtube.com/watch?v=KKW2Zku3aic"
         },
@@ -231,8 +253,8 @@
           "title": "لا تسبح فى الماء !!",
           "channel": "اصلانو المغامر - Aslano",
           "category_id": "20",
-          "views": "22810",
-          "likes": "527",
+          "views": "25295",
+          "likes": "567",
           "comments": "6",
           "published_at": "2026-12-30T11:30:14Z",
           "url": "https://www.youtube.com/watch?v=o1ohS8VEQDw"
@@ -242,63 +264,19 @@
           "title": "كليب الشارع بالدكاكين ( مانجايه بلدي 2 ) عصام صاصا الكروان - توزيع امجد الجوكر - Official Video",
           "channel": "عصام صاصا - Essam Saasa",
           "category_id": "10",
-          "views": "554783",
-          "likes": "12761",
-          "comments": "1319",
+          "views": "579236",
+          "likes": "12943",
+          "comments": "1329",
           "published_at": "2026-12-27T16:00:06Z",
           "url": "https://www.youtube.com/watch?v=aSSYeZzBq1A"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "أغرب 100 خدعة ما يعرفها الا المحترفين في ماين كرافت",
-          "channel": "Ury - يري",
-          "category_id": "20",
-          "views": "148238",
-          "likes": "13835",
-          "comments": "1728",
-          "published_at": "2026-12-30T18:11:28Z",
-          "url": "https://www.youtube.com/watch?v=u5Yz5o-CVFU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "ترنيمة يوم ميلادك يايسوع _ صموئيل فاروق _ كيرلس مجدي _مدحت رشدي",
-          "channel": "ترانيم صموئيل فاروق ",
-          "category_id": "1",
-          "views": "3004",
-          "likes": "522",
-          "comments": "34",
-          "published_at": "2026-12-30T19:34:31Z",
-          "url": "https://www.youtube.com/watch?v=kCxcbGPDFIE"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "اوعى تتزحلق فى المياة 😱",
-          "channel": "Ahmed Aslan",
-          "category_id": "20",
-          "views": "15483",
-          "likes": "179",
-          "comments": "9",
-          "published_at": "2026-12-30T10:00:32Z",
-          "url": "https://www.youtube.com/watch?v=vvBMvjFZliQ"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "Tamer Hosny - Drama Medley - Live from Madinaty 2026 | تامر حسني - ميدلي دراما - لايف من حفل مدينتي",
-          "channel": "Tamer Hosny",
-          "category_id": "10",
-          "views": "149199",
-          "likes": "5025",
-          "comments": "161",
-          "published_at": "2026-12-29T17:19:14Z",
-          "url": "https://www.youtube.com/watch?v=h0EJRjeAgX4"
         },
         {
           "source": "youtube_trending_eg",
           "title": "أحلى جيم لعبته في المدينة لحد ما حصلت اللحظة دي ...😂💀 | الدو الذهبي 🔥😂",
           "channel": "LiveSa3dola ",
           "category_id": "20",
-          "views": "13871",
-          "likes": "720",
+          "views": "17150",
+          "likes": "801",
           "comments": "14",
           "published_at": "2026-12-30T13:00:23Z",
           "url": "https://www.youtube.com/watch?v=S3dThSYcrgQ"
@@ -308,43 +286,65 @@
           "title": "Tommyy - Ya Omry (Official Music Video) | تومي - يا عمري",
           "channel": "Tommyy",
           "category_id": "10",
-          "views": "172872",
-          "likes": "5365",
-          "comments": "282",
+          "views": "185727",
+          "likes": "5562",
+          "comments": "287",
           "published_at": "2026-12-28T18:00:07Z",
           "url": "https://www.youtube.com/watch?v=Dyd4c2Zm3YY"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "كل فوز = بكج 1 خارق في دريم ليج 2027",
-          "channel": "Abdo 2xd",
+          "title": "تضحية وزير للتاريخ | الشطرنج قاااسي | استسلم وهوا بيكسب !!",
+          "channel": "AKRAMe4e5",
           "category_id": "20",
-          "views": "764710",
-          "likes": "31311",
-          "comments": "1164",
-          "published_at": "2026-12-28T14:06:02Z",
-          "url": "https://www.youtube.com/watch?v=UNIi5rpCEfE"
+          "views": "53532",
+          "likes": "2044",
+          "comments": "112",
+          "published_at": "2026-12-30T20:11:55Z",
+          "url": "https://www.youtube.com/watch?v=k9SdEYIBNYA"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Tamer Hosny - Drama Medley - Live from Madinaty 2026 | تامر حسني - ميدلي دراما - لايف من حفل مدينتي",
+          "channel": "Tamer Hosny",
+          "category_id": "10",
+          "views": "169552",
+          "likes": "5132",
+          "comments": "168",
+          "published_at": "2026-12-29T17:19:14Z",
+          "url": "https://www.youtube.com/watch?v=h0EJRjeAgX4"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "اوعى تتزحلق فى المياة 😱",
+          "channel": "Ahmed Aslan",
+          "category_id": "20",
+          "views": "17190",
+          "likes": "191",
+          "comments": "11",
+          "published_at": "2026-12-30T10:00:32Z",
+          "url": "https://www.youtube.com/watch?v=vvBMvjFZliQ"
         },
         {
           "source": "youtube_trending_eg",
           "title": "محمد رمضان و عصام صاصا - أخوك واجهة 2027  Mohamed Ramadan - Essam Sasa - Akhok Wagha",
           "channel": "Ahmed Nabil",
           "category_id": "10",
-          "views": "25812",
-          "likes": "125",
-          "comments": "5",
+          "views": "28086",
+          "likes": "135",
+          "comments": "8",
           "published_at": "2026-12-29T14:00:21Z",
           "url": "https://www.youtube.com/watch?v=B3b-BAE4QJw"
         }
       ]
     },
     {
-      "collected_at": "2026-12-30T23:26:21.025189+00:00",
+      "collected_at": "2026-12-31T05:44:05.546027+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2026-12-30T23:26:21.388827+00:00",
+      "collected_at": "2026-12-31T05:44:05.964993+00:00",
       "platform": "tiktok",
       "items": []
     }
