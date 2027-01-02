@@ -1,64 +1,64 @@
 {
-  "generated_at": "2027-01-01T19:38:26.285683+00:00",
+  "generated_at": "2027-01-02T05:33:55.420520+00:00",
   "platforms": [
     {
-      "collected_at": "2027-01-01T19:38:26.518544+00:00",
+      "collected_at": "2027-01-02T05:33:55.576775+00:00",
       "platform": "google_trends",
       "items": [
         {
           "source": "google_trends_rss",
-          "term": "ليدز ضد إيفرتون",
+          "term": "وزارة النقل",
+          "traffic": "500+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "موعد صلاه الفجر",
+          "traffic": "20000+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "عبد الفتاح السيسي",
           "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "leeds vs everton",
-          "traffic": "500+"
+          "term": "اخبار",
+          "traffic": "1000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "المجلس القومي للأجور",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "السيسي",
-          "traffic": "100+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "رئيس",
-          "traffic": "500+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "avengers doomsday movie",
-          "traffic": "500+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "أشرف زكي",
-          "traffic": "200+"
-        },
-        {
-          "source": "google_trends_rss",
-          "term": "محمد صلاح",
+          "term": "سعر الدولار",
           "traffic": "5000+"
         },
         {
           "source": "google_trends_rss",
-          "term": "الهجوم السيبراني",
+          "term": "الجزيرة",
+          "traffic": "200+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "رمضان 2027",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "الجزيرة مباشر",
           "traffic": "500+"
         },
         {
           "source": "google_trends_rss",
-          "term": "نادي ليفربول",
-          "traffic": "2000+"
+          "term": "zara",
+          "traffic": "100+"
+        },
+        {
+          "source": "google_trends_rss",
+          "term": "iran",
+          "traffic": "1000+"
         }
       ]
     },
     {
-      "collected_at": "2027-01-01T19:38:26.642255+00:00",
+      "collected_at": "2027-01-02T05:33:55.669313+00:00",
       "platform": "youtube",
       "items": [
         {
@@ -66,9 +66,9 @@
           "title": "Wegz - El Hazz (Official Video) | ويجز - الحظ",
           "channel": "Wegz - ويجز",
           "category_id": "10",
-          "views": "613115",
-          "likes": "25116",
-          "comments": "1528",
+          "views": "673784",
+          "likes": "26011",
+          "comments": "1552",
           "published_at": "2026-12-30T16:00:10Z",
           "url": "https://www.youtube.com/watch?v=5FtbcHckOH4"
         },
@@ -77,174 +77,218 @@
           "title": "اﻹﻋﻼن اﻟﺘﺸﻮﻳﻘﻲ اﻷول ﻟﻔﻴﻠﻢ «ﻣﻌﺎد ﻋﺸﺎ» | إﺧﺮاج راﻣﻲ إﻣﺎم | ﻫﺪى اﻟﻤﻔﺘﻲ وأﺣﻤﺪ ﻋﺒﺪ اﻟﻮﻫﺎب | 2027",
           "channel": "Right Brain Media Production",
           "category_id": "22",
-          "views": "43484",
-          "likes": "309",
+          "views": "47461",
+          "likes": "322",
           "comments": "11",
           "published_at": "2026-12-30T14:00:32Z",
           "url": "https://www.youtube.com/watch?v=lhbspLQ_uSU"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "تحدي أجيب أقوى حارس في اللعبة",
+          "title": "إزاي بقيت أحسن لاعب في العالم ؟",
           "channel": "Abdo 2xd",
           "category_id": "20",
-          "views": "713527",
-          "likes": "43351",
-          "comments": "1179",
-          "published_at": "2026-12-31T13:25:00Z",
-          "url": "https://www.youtube.com/watch?v=D8GrkUGe3VQ"
+          "views": "565454",
+          "likes": "23465",
+          "comments": "1228",
+          "published_at": "2027-01-01T17:00:37Z",
+          "url": "https://www.youtube.com/watch?v=xHE-vEor3os"
         },
         {
           "source": "youtube_trending_eg",
           "title": "من شارع الزرازير ( حبيت وقولت ياريت ) حمو الطيخا و ميسو ميسرة - توزيع قط كرموز",
           "channel": "حمو الطيخا - Hamo Eltekha",
           "category_id": "10",
-          "views": "63692",
-          "likes": "3267",
-          "comments": "315",
+          "views": "83383",
+          "likes": "3827",
+          "comments": "358",
           "published_at": "2026-12-31T16:43:11Z",
           "url": "https://www.youtube.com/watch?v=vAvZOol6UpY"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "رحلة البحث عن افضل اللاعبين في التاريخ🤯عودة الجوهرة السمراء🔥 |efootbal 2027",
-          "channel": "TONY GAMING",
-          "category_id": "20",
-          "views": "325288",
-          "likes": "22767",
-          "comments": "1323",
-          "published_at": "2026-12-31T19:59:08Z",
-          "url": "https://www.youtube.com/watch?v=wXcGufnrkX8"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "HUSAYN - Napoleon Ft. Abyusif |  حُسين - نابليون مع ابيوسف",
-          "channel": "HUSAYN - حُسَين",
-          "category_id": "10",
-          "views": "53860",
-          "likes": "2957",
-          "comments": "208",
-          "published_at": "2026-12-31T16:10:10Z",
-          "url": "https://www.youtube.com/watch?v=sH272y05Ve4"
         },
         {
           "source": "youtube_trending_eg",
           "title": "واخيرا بلعت كوكب الارض ب الكامل واكلت مصر والسعوديه وكل العالم (النهايه صدمه ) 😱 | eat the earth",
           "channel": "Abdo Mando - عبده ماندو",
           "category_id": "20",
-          "views": "62796",
-          "likes": "4973",
-          "comments": "290",
+          "views": "100676",
+          "likes": "6392",
+          "comments": "357",
           "published_at": "2027-01-01T13:01:24Z",
           "url": "https://www.youtube.com/watch?v=kzP22A70j7c"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Tamer Hosny - Fe El Alb Enta (Acoustic Version) 2026 تامر حسني - في القلب إنت (من ألبوم مش هتكرر)",
-          "channel": "Tamer Hosny",
+          "title": "HUSAYN - Napoleon Ft. Abyusif |  حُسين - نابليون مع ابيوسف",
+          "channel": "HUSAYN - حُسَين",
           "category_id": "10",
-          "views": "123993",
-          "likes": "3723",
-          "comments": "305",
-          "published_at": "2026-12-31T16:36:02Z",
-          "url": "https://www.youtube.com/watch?v=Yh8fYUy3SGM"
+          "views": "66374",
+          "likes": "3266",
+          "comments": "228",
+          "published_at": "2026-12-31T16:10:10Z",
+          "url": "https://www.youtube.com/watch?v=sH272y05Ve4"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "اشهر ضحايا المستفز |  ببجى موبايل ستريم سنايب",
-          "channel": "مستفز / Mostafz",
+          "title": "رحلة البحث عن الأسطوره رومنيجي🤯عودة الجوهره الفرنسيه🔥 |efootbal 2027",
+          "channel": "TONY GAMING",
           "category_id": "20",
-          "views": "196573",
-          "likes": "15203",
-          "comments": "764",
-          "published_at": "2026-12-31T20:07:44Z",
-          "url": "https://www.youtube.com/watch?v=s8XnLRZkAFc"
+          "views": "118458",
+          "likes": "12514",
+          "comments": "542",
+          "published_at": "2027-01-01T20:48:57Z",
+          "url": "https://www.youtube.com/watch?v=-yyYkHOob_c"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "MARWAN MOUSSA - SALEK | مروان موسى - سالك",
-          "channel": "Marwan Moussa",
+          "title": "Haytham Shaker - Mo2zy  (Official Lyric Video) 2027  | هيثم شاكر - مؤذي",
+          "channel": "Haytham Shaker - هيثم شاكر",
           "category_id": "10",
-          "views": "59183",
-          "likes": "3123",
-          "comments": "328",
-          "published_at": "2026-12-31T20:24:02Z",
-          "url": "https://www.youtube.com/watch?v=ChFV6e8wGvE"
+          "views": "55397",
+          "likes": "2074",
+          "comments": "129",
+          "published_at": "2027-01-01T14:00:07Z",
+          "url": "https://www.youtube.com/watch?v=K01BhOpKERU"
         },
         {
           "source": "youtube_trending_eg",
           "title": "صرفت كل فلوسي على بكج رأس السنة الجديد🤯💰 تفجير بكج رومانيجي وبيليه 🔥 eFootball 27",
           "channel": "HERO GAMING",
           "category_id": "20",
-          "views": "86226",
-          "likes": "10190",
-          "comments": "892",
+          "views": "131218",
+          "likes": "12910",
+          "comments": "1054",
           "published_at": "2027-01-01T12:00:00Z",
           "url": "https://www.youtube.com/watch?v=chyfG4gScTM"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "Assala - Illa Kol Al Nas | Lyrics Video 2026 | أصالة - إلى كل الناس",
-          "channel": "Assala Nasri",
+          "title": "مهرجان  الدنيا جاحده | حمو بيكا و اسلام كابونجا 2027 | توزيع فيجو الدخلاوي | مهرجانات 2027",
+          "channel": "Hamo Bika - حمو بيكا",
           "category_id": "10",
-          "views": "287064",
-          "likes": "10553",
-          "comments": "1739",
-          "published_at": "2026-12-31T14:35:53Z",
-          "url": "https://www.youtube.com/watch?v=bAxRSo29VIY"
+          "views": "24154",
+          "likes": "581",
+          "comments": "38",
+          "published_at": "2027-01-01T16:00:07Z",
+          "url": "https://www.youtube.com/watch?v=BP60SFUivRU"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "كونامي اتجننت ونزلت اقوي باك في تاريخ اللعبة !! 🤯🔥 اسطورة من اول 500 كوينز أخيرا ☠️😍|| eFootball 27",
-          "channel": "OKATO GO",
+          "title": "اشهر ضحايا المستفز |  ببجى موبايل ستريم سنايب",
+          "channel": "مستفز / Mostafz",
           "category_id": "20",
-          "views": "147572",
-          "likes": "9572",
-          "comments": "532",
-          "published_at": "2026-12-31T23:30:15Z",
-          "url": "https://www.youtube.com/watch?v=LS5tuzSM2Cg"
+          "views": "253237",
+          "likes": "17423",
+          "comments": "851",
+          "published_at": "2026-12-31T20:07:44Z",
+          "url": "https://www.youtube.com/watch?v=s8XnLRZkAFc"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Tamer Hosny - Fe El Alb Enta (Acoustic Version) 2026 تامر حسني - في القلب إنت (من ألبوم مش هتكرر)",
+          "channel": "Tamer Hosny",
+          "category_id": "10",
+          "views": "150812",
+          "likes": "4071",
+          "comments": "315",
+          "published_at": "2026-12-31T16:36:02Z",
+          "url": "https://www.youtube.com/watch?v=Yh8fYUy3SGM"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "تحدى اكل كوكب الارض 😱 eat the earth",
+          "channel": "Aslano",
+          "category_id": "20",
+          "views": "27753",
+          "likes": "740",
+          "comments": "9",
+          "published_at": "2027-01-01T16:36:58Z",
+          "url": "https://www.youtube.com/watch?v=CJj6JIzPqug"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "MARWAN MOUSSA - SALEK | مروان موسى - سالك",
+          "channel": "Marwan Moussa",
+          "category_id": "10",
+          "views": "71424",
+          "likes": "3440",
+          "comments": "349",
+          "published_at": "2026-12-31T20:24:02Z",
+          "url": "https://www.youtube.com/watch?v=ChFV6e8wGvE"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "جربت بديل بيليه نسخة رأس السنة المجاني 😂 ",
+          "channel": "EL7AREEF",
+          "category_id": "20",
+          "views": "75065",
+          "likes": "5819",
+          "comments": "355",
+          "published_at": "2027-01-01T17:42:49Z",
+          "url": "https://www.youtube.com/watch?v=_1dhdzS6Tbk"
         },
         {
           "source": "youtube_trending_eg",
           "title": "عصام صاصا مولع الدنيا | محكمة ودخلنا على المفرمة | افتري وعوجلي شعره لورا | مهرجان جديد 2027",
           "channel": "Ahmed Nabil",
           "category_id": "10",
-          "views": "15182",
-          "likes": "57",
-          "comments": "0",
+          "views": "22036",
+          "likes": "76",
+          "comments": "2",
           "published_at": "2026-12-31T20:00:25Z",
           "url": "https://www.youtube.com/watch?v=1VdxE_oOaLo"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "تفجير أقوى بكج رأس السنة كامل 🥶🔥 عودة بيليه وأنا هعتزل ولا إيه؟! 😂😭 | eFootball 2027",
-          "channel": "JIGGSo_ar",
+          "title": "ختمت بكج رأس السنة التاريخي.!💀 بيليه بيج تايم ورومينيجي وبلاتيني🔥eFootball 2027",
+          "channel": "نينجا جيمنج NINJA Gaming l",
           "category_id": "20",
-          "views": "134500",
-          "likes": "12796",
-          "comments": "3616",
-          "published_at": "2026-12-31T18:52:23Z",
-          "url": "https://www.youtube.com/watch?v=rhrOUDG7UqY"
+          "views": "98624",
+          "likes": "6901",
+          "comments": "359",
+          "published_at": "2027-01-01T12:18:19Z",
+          "url": "https://www.youtube.com/watch?v=wEpjSv8JfwU"
         },
         {
           "source": "youtube_trending_eg",
           "title": "اخوك جن مصور ( م الصفر انا جاي )  حمو المرشدي - توزيع حمو التيفا - حصرياً 2027",
           "channel": "Hamo ELMorshdy - حمو المرشدي",
           "category_id": "10",
-          "views": "34749",
-          "likes": "935",
-          "comments": "108",
+          "views": "45756",
+          "likes": "1127",
+          "comments": "114",
           "published_at": "2026-12-31T20:51:04Z",
           "url": "https://www.youtube.com/watch?v=i83JpK_445E"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "جربت كل لاعبين عقد اختيار هدية رأس السنة !! 🤯🔥لازم تجيب اللاعب دا ☠️😍 || eFootball 27",
+          "channel": "OKATO GO",
+          "category_id": "20",
+          "views": "81372",
+          "likes": "5052",
+          "comments": "203",
+          "published_at": "2027-01-01T19:03:58Z",
+          "url": "https://www.youtube.com/watch?v=tvgd12zu2Oc"
+        },
+        {
+          "source": "youtube_trending_eg",
+          "title": "Assala - Illa Kol Al Nas | Lyrics Video 2026 | أصالة - إلى كل الناس",
+          "channel": "Assala Nasri",
+          "category_id": "10",
+          "views": "319217",
+          "likes": "10883",
+          "comments": "1804",
+          "published_at": "2026-12-31T14:35:53Z",
+          "url": "https://www.youtube.com/watch?v=bAxRSo29VIY"
         },
         {
           "source": "youtube_trending_eg",
           "title": "إنقاذ العالم من المهرج الشرير في رأس السنة 2027 في GTA 5 !",
           "channel": "Ahmed Aslan",
           "category_id": "20",
-          "views": "22194",
-          "likes": "672",
-          "comments": "28",
+          "views": "40836",
+          "likes": "944",
+          "comments": "39",
           "published_at": "2027-01-01T13:58:16Z",
           "url": "https://www.youtube.com/watch?v=qQFi_bQPwgs"
         },
@@ -253,98 +297,54 @@
           "title": "سايق الفرارى طاير علي الصداره ( ابويا الي في ظهري -  مجروح ومش بلاقي ) حمو المرشدي",
           "channel": "Karizma Production",
           "category_id": "22",
-          "views": "49584",
-          "likes": "961",
+          "views": "61995",
+          "likes": "1081",
           "comments": "108",
           "published_at": "2026-12-31T15:05:21Z",
           "url": "https://www.youtube.com/watch?v=psngJKt5Beg"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "ختمت بكج رأس السنة التاريخي.!💀 بيليه بيج تايم ورومينيجي وبلاتيني🔥eFootball 2027",
-          "channel": "نينجا جيمنج NINJA Gaming l",
+          "title": "نهاية البداية | Bodycam",
+          "channel": "Karim Yl3b",
           "category_id": "20",
-          "views": "65865",
-          "likes": "5467",
-          "comments": "318",
-          "published_at": "2027-01-01T12:18:19Z",
-          "url": "https://www.youtube.com/watch?v=wEpjSv8JfwU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "أغاني سهرة راس السنة ❄️",
-          "channel": "Sony Music Middle East",
-          "category_id": "10",
-          "views": "301837",
-          "likes": "1101",
-          "comments": "26",
-          "published_at": "2026-12-29T16:00:27Z",
-          "url": "https://www.youtube.com/watch?v=vf-qOogc-NU"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "وأخيراًا صفقه للتاريخ Pelé بيج تيم + رومانيجي دبل ب 500 كوينز 🔥🤯!",
-          "channel": "MessiGaming10",
-          "category_id": "20",
-          "views": "309206",
-          "likes": "17112",
-          "comments": "1409",
-          "published_at": "2026-12-31T22:28:46Z",
-          "url": "https://www.youtube.com/watch?v=_tAr11k6UVU"
+          "views": "56867",
+          "likes": "2861",
+          "comments": "131",
+          "published_at": "2027-01-01T16:06:57Z",
+          "url": "https://www.youtube.com/watch?v=NYz10U_1MRI"
         },
         {
           "source": "youtube_trending_eg",
           "title": "اعمل عبيط وخش نام",
           "channel": "MAHMOUD TEKA - Topic",
           "category_id": "10",
-          "views": "6561",
-          "likes": "64",
-          "comments": "3",
+          "views": "9842",
+          "likes": "86",
+          "comments": "4",
           "published_at": "2026-12-30T22:28:13Z",
           "url": "https://www.youtube.com/watch?v=gILZ4ruCr8M"
         },
         {
           "source": "youtube_trending_eg",
-          "title": "رسميا اخر تفجير بكدجات في فيفا ٢٠٢٦🔥🤯",
-          "channel": "HikaSIU",
+          "title": "تفجير أقوى بكج رأس السنة كامل 🥶🔥 عودة بيليه وأنا هعتزل ولا إيه؟! 😂😭 | eFootball 2027",
+          "channel": "JIGGSo_ar",
           "category_id": "20",
-          "views": "125256",
-          "likes": "10136",
-          "comments": "402",
-          "published_at": "2026-12-31T14:48:34Z",
-          "url": "https://www.youtube.com/watch?v=lwsBfbjXHvM"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "محمود الليثي 2027 | مجننهم ( وحرقهم - كدة كدة هووو ) Mahmoud Ellithy 2027 | Maganenhom ",
-          "channel": "عم المجال للانتاج الفني ",
-          "category_id": "10",
-          "views": "40961",
-          "likes": "721",
-          "comments": "23",
-          "published_at": "2026-12-31T16:00:07Z",
-          "url": "https://www.youtube.com/watch?v=3sJy4skkHOc"
-        },
-        {
-          "source": "youtube_trending_eg",
-          "title": "تحدى اكل كوكب الارض 😱 eat the earth",
-          "channel": "Aslano",
-          "category_id": "20",
-          "views": "9059",
-          "likes": "398",
-          "comments": "7",
-          "published_at": "2027-01-01T16:36:58Z",
-          "url": "https://www.youtube.com/watch?v=CJj6JIzPqug"
+          "views": "149200",
+          "likes": "13431",
+          "comments": "3830",
+          "published_at": "2026-12-31T18:52:23Z",
+          "url": "https://www.youtube.com/watch?v=rhrOUDG7UqY"
         }
       ]
     },
     {
-      "collected_at": "2027-01-01T19:38:26.643002+00:00",
+      "collected_at": "2027-01-02T05:33:55.670010+00:00",
       "platform": "reddit",
       "items": []
     },
     {
-      "collected_at": "2027-01-01T19:38:26.948977+00:00",
+      "collected_at": "2027-01-02T05:33:55.952700+00:00",
       "platform": "tiktok",
       "items": []
     }
